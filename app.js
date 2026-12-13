@@ -1,0 +1,334 @@
+/* ==========================================================================
+   깨알줍줍 — 앱 로직 (의존성 없음)
+   ========================================================================== */
+(function () {
+  'use strict';
+
+  const DATA = (window.KKAEAL_DATA && Array.isArray(window.KKAEAL_DATA.events))
+    ? window.KKAEAL_DATA
+    : { updated: '', total: 0, events: [] };
+
+  const PAGE = 24;
+  const MS_DAY = 86400000;
+
+  const $ = (sel, root) => (root || document).querySelector(sel);
+  const gridEl = $('#grid');
+  const emptyEl = $('#empty');
+  const moreEl = $('#more');
+  const resultEl = $('#result');
+  const updatedEl = $('#updated');
+  const searchEl = $('#search');
+  const searchClearEl = $('#searchClear');
+  const sortEl = $('#sort');
+  const chipsEl = $('#chips');
+
+  const TYPE_LABEL = { quiz: '퀴즈·설문', sns: 'SNS·댓글', contest: '공모', trial: '체험단' };
+
+  const state = { filter: 'all', q: '', sort: 'deadline', shown: PAGE };
+
+  /* ---------- helpers ---------- */
+  function todayStart() {
+    const d = new Date();
+    d.setHours(0, 0, 0, 0);
+    return d;
+  }
+
+  function parseDate(iso) {
+    const [y, m, d] = iso.split('-').map(Number);
+    return new Date(y, m - 1, d);
+  }
+
+  function daysLeft(iso) {
+    return Math.round((parseDate(iso) - todayStart()) / MS_DAY);
+  }
+
+  function esc(s) {
+    return String(s == null ? '' : s).replace(/[&<>"']/g, (c) => (
+      { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]
+    ));
+  }
+
+  function norm(s) {
+    return String(s || '').toLowerCase().replace(/\s+/g, '').replace(/[()[\]{}·・,.]/g, '');
+  }
+
+  function ddayText(n) {
+    if (n < 0) return '마감';
+    if (n === 0) return 'D-DAY';
+    return 'D-' + n;
+  }
+
+  function ddayClass(n) {
+    if (n < 0) return 'd-closed';
+    if (n === 0) return 'd-today';
+    if (n <= 3) return 'd-soon';
+    if (n <= 7) return 'd-week';
+    return '';
+  }
+
+  function typeTag(type) {
+    const label = TYPE_LABEL[type] || '이벤트';
+    return `<span class="tag t-${esc(type)}">${esc(label)}</span>`;
+  }
+
+  function loginTag(ev) {
+    const cls = ev.login === 'no' ? 't-no' : ev.login === 'yes' ? 't-yes' : 't-check';
+    return `<span class="tag ${cls}">${esc(ev.loginLabel || '참여 방식 확인')}</span>`;
+  }
+
+  /* ---------- filtering ---------- */
+  function matchFilter(ev, f, n) {
+    switch (f) {
+      case 'today': return n === 0;
+      case 'nologin': return ev.login === 'no';
+      case 'sns': return ev.type === 'sns';
+      case 'quiz': return ev.type === 'quiz';
+      case 'contest': return ev.type === 'contest' || ev.type === 'trial';
+      default: return true;
+    }
+  }
+
+  function filtered() {
+    const q = norm(state.q);
+    const out = [];
+
+    for (const ev of DATA.events) {
+      const n = daysLeft(ev.deadline);
+      if (!matchFilter(ev, state.filter, n)) continue;
+      if (q) {
+        const hay = norm([ev.title, ev.org, ev.reward, ev.method, TYPE_LABEL[ev.type]].join(' '));
+        if (!hay.includes(q)) continue;
+      }
+      out.push({ ev, n });
+    }
+
+    if (state.sort === 'latest') {
+      out.sort((a, b) => {
+        const ax = a.ev.added || '';
+        const bx = b.ev.added || '';
+        if (ax !== bx) return bx.localeCompare(ax);       // 최근 등록 우선, 미상은 뒤로
+        return a.ev.deadline.localeCompare(b.ev.deadline);
+      });
+    } else {
+      out.sort((a, b) => {
+        if (a.n !== b.n) {
+          if (a.n < 0) return 1;                          // 마감된 건 맨 뒤
+          if (b.n < 0) return -1;
+          return a.n - b.n;
+        }
+        return a.ev.title.localeCompare(b.ev.title, 'ko');
+      });
+    }
+    return out;
+  }
+
+  /* ---------- rendering ---------- */
+  function cardHTML(ev, n) {
+    const closed = n < 0;
+    const cls = ['card'];
+    if (n === 0) cls.push('is-today');
+    if (closed) cls.push('is-closed');
+
+    const announce = ev.announce
+      ? `<span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>${esc(ev.announce)}</span>`
+      : `<span class="announce">발표일 미정</span>`;
+
+    return `
+      <a class="${cls.join(' ')}" href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer"
+         aria-label="${esc(ev.title)} — ${esc(ev.org)} 원문 열기">
+        <div class="card-top">
+          <span class="org">${esc(ev.org)}</span>
+          <span class="dday ${ddayClass(n)}">${ddayText(n)}</span>
+        </div>
+        <h3 class="card-title">${esc(ev.title)}</h3>
+        <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>${esc(ev.reward)}</span></p>
+        <div class="tags">
+          ${typeTag(ev.type)}
+          ${loginTag(ev)}
+          <span class="tag">약 ${ev.minutes}분</span>
+        </div>
+        <div class="card-foot">
+          ${announce}
+          <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+        </div>
+      </a>`;
+  }
+
+  function render() {
+    const rows = filtered();
+    const visible = rows.slice(0, state.shown);
+
+    gridEl.innerHTML = visible.map(({ ev, n }) => cardHTML(ev, n)).join('');
+    emptyEl.hidden = rows.length > 0;
+    moreEl.hidden = rows.length <= state.shown;
+    if (!moreEl.hidden) {
+      moreEl.textContent = `더 보기 (${rows.length - state.shown}개 남음)`;
+    }
+
+    const filterName = {
+      all: '전체 이벤트', today: '오늘 마감', nologin: '로그인 없이 참여',
+      sns: 'SNS·댓글', quiz: '퀴즈·설문', contest: '공모·체험단',
+    }[state.filter];
+
+    let label = `<b>${rows.length}</b>개 ${esc(filterName)}`;
+    if (state.q) label += ` · <span class="q">‘${esc(state.q)}’</span> 검색 결과`;
+    resultEl.innerHTML = label;
+
+    document.title = state.filter === 'all' && !state.q
+      ? '깨알줍줍 — 오늘 참여할 수 있는 경품 이벤트만'
+      : `${filterName} ${rows.length}개 · 깨알줍줍`;
+  }
+
+  function renderCounts() {
+    const defs = [
+      ['all', () => true],
+      ['today', (ev, n) => n === 0],
+      ['nologin', (ev) => ev.login === 'no'],
+      ['sns', (ev) => ev.type === 'sns'],
+      ['quiz', (ev) => ev.type === 'quiz'],
+      ['contest', (ev) => ev.type === 'contest' || ev.type === 'trial'],
+    ];
+    const counts = {};
+    for (const ev of DATA.events) {
+      const n = daysLeft(ev.deadline);
+      for (const [key, fn] of defs) if (fn(ev, n)) counts[key] = (counts[key] || 0) + 1;
+    }
+    for (const btn of chipsEl.querySelectorAll('.chip')) {
+      const b = btn.querySelector('b');
+      if (b) b.textContent = counts[btn.dataset.filter] || 0;
+    }
+    const week = DATA.events.filter((ev) => {
+      const n = daysLeft(ev.deadline);
+      return n >= 0 && n <= 7;
+    }).length;
+    const stats = { all: DATA.events.length, today: counts.today, nologin: counts.nologin, week };
+    for (const [k, v] of Object.entries(stats)) {
+      const el = document.querySelector(`[data-stat="${k}"]`);
+      if (el) el.innerHTML = `${v}<small>개</small>`;
+    }
+  }
+
+  function renderPick() {
+    const listEl = $('#pickList');
+    const headEl = $('#pickCount');
+    if (!listEl) return;
+    const rows = DATA.events
+      .map((ev) => ({ ev, n: daysLeft(ev.deadline) }))
+      .filter((x) => x.n >= 0)
+      .sort((a, b) => a.n - b.n)
+      .slice(0, 3);
+    const todayCount = DATA.events.filter((ev) => daysLeft(ev.deadline) === 0).length;
+    if (headEl) headEl.textContent = todayCount ? `${todayCount}건` : '';
+    listEl.innerHTML = rows.map(({ ev, n }) => `
+      <li>
+        <a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">
+          <span class="p-org">${esc(ev.org)}</span>
+          <span class="p-title">${esc(ev.title)}</span>
+          <span class="p-dday">${ddayText(n)}</span>
+        </a>
+      </li>`).join('');
+  }
+
+  /* ---------- interactions ---------- */
+  function setFilter(f, opts) {
+    state.filter = f;
+    state.shown = PAGE;
+    for (const btn of chipsEl.querySelectorAll('.chip')) {
+      const on = btn.dataset.filter === f;
+      btn.classList.toggle('is-active', on);
+      btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    }
+    if (!opts || opts.hash !== false) {
+      const hash = f === 'all' ? '' : '#' + f;
+      history.replaceState(null, '', location.pathname + location.search + hash);
+    }
+    render();
+  }
+
+  chipsEl.addEventListener('click', (e) => {
+    const btn = e.target.closest('.chip');
+    if (!btn) return;
+    setFilter(btn.dataset.filter);
+    const bar = document.querySelector('.filterbar');
+    const offset = (bar ? bar.offsetHeight : 110) + 10;
+    const y = document.querySelector('#list').getBoundingClientRect().top + window.scrollY - offset;
+    if (window.scrollY > y) window.scrollTo({ top: Math.max(0, y), behavior: 'smooth' });
+  });
+
+  document.querySelectorAll('[data-quick]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      setFilter(btn.dataset.quick);
+      document.querySelector('#list').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    });
+  });
+
+  let t;
+  searchEl.addEventListener('input', () => {
+    state.q = searchEl.value;
+    state.shown = PAGE;
+    searchClearEl.hidden = !searchEl.value;
+    clearTimeout(t);
+    t = setTimeout(render, 90);
+  });
+
+  searchClearEl.addEventListener('click', () => {
+    searchEl.value = '';
+    state.q = '';
+    state.shown = PAGE;
+    searchClearEl.hidden = true;
+    render();
+    searchEl.focus();
+  });
+
+  sortEl.addEventListener('change', () => {
+    state.sort = sortEl.value;
+    state.shown = PAGE;
+    render();
+  });
+
+  moreEl.addEventListener('click', () => {
+    state.shown += PAGE;
+    render();
+  });
+
+  $('#reset').addEventListener('click', () => {
+    searchEl.value = '';
+    state.q = '';
+    searchClearEl.hidden = true;
+    sortEl.value = 'deadline';
+    state.sort = 'deadline';
+    setFilter('all');
+  });
+
+  document.addEventListener('keydown', (e) => {
+    if (e.key === '/' && document.activeElement !== searchEl) {
+      e.preventDefault();
+      searchEl.focus();
+    } else if (e.key === 'Escape' && document.activeElement === searchEl) {
+      searchEl.blur();
+    }
+  });
+
+  /* ---------- init ---------- */
+  function init() {
+    const updated = DATA.updated || '';
+    if (updated) {
+      const [y, m, d] = updated.split('-');
+      const label = `${y}.${m}.${d}`;
+      updatedEl.textContent = `${label} 기준`;
+      const foot = $('#footDate');
+      if (foot) foot.textContent = label;
+    }
+
+    renderCounts();
+    renderPick();
+    const fromHash = location.hash.replace('#', '');
+    if (['today', 'nologin', 'sns', 'quiz', 'contest'].includes(fromHash)) {
+      setFilter(fromHash, { hash: false });
+    } else {
+      setFilter('all', { hash: false });
+    }
+  }
+
+  init();
+})();
