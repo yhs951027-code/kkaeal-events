@@ -309,6 +309,73 @@
     }
   });
 
+  /* ---------- AD SLOT 2 · 초대코드 복사 ---------- */
+  function initInviteCopy() {
+    const btn = $('#museCode');
+    if (!btn) return;
+
+    const code = (btn.getAttribute('data-copy') || btn.textContent || '').trim();
+    const hint = $('.muse-code-hint', btn);
+    const baseHint = hint ? hint.textContent : '';
+    let hintTimer = 0;
+
+    function toast(msg) {
+      let el = $('.toast');
+      if (!el) {
+        el = document.createElement('p');
+        el.className = 'toast';
+        el.setAttribute('role', 'status');
+        el.setAttribute('aria-live', 'polite');
+        document.body.appendChild(el);
+      }
+      el.textContent = msg;
+      // 재시작해서 연속 클릭에도 잔상이 남지 않게 한다
+      el.classList.remove('is-on');
+      void el.offsetWidth;
+      el.classList.add('is-on');
+      clearTimeout(el._t);
+      el._t = setTimeout(() => el.classList.remove('is-on'), 1900);
+    }
+
+    function legacyCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text;
+      ta.setAttribute('readonly', '');
+      ta.style.position = 'fixed';
+      ta.style.top = '-1000px';
+      ta.style.opacity = '0';
+      document.body.appendChild(ta);
+      ta.select();
+      let ok = false;
+      try { ok = document.execCommand('copy'); } catch (e) { ok = false; }
+      ta.remove();
+      return ok;
+    }
+
+    function feedback(ok) {
+      btn.classList.toggle('is-copied', ok);
+      if (hint) {
+        hint.textContent = ok ? '복사됨!' : '길게 눌러 선택';
+        clearTimeout(hintTimer);
+        hintTimer = setTimeout(() => {
+          hint.textContent = baseHint;
+          btn.classList.remove('is-copied');
+        }, 1900);
+      }
+      toast(ok ? `초대코드 ${code} 복사했어요` : '복사가 안 됐어요. 코드를 직접 선택해 주세요');
+    }
+
+    btn.addEventListener('click', () => {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(code)
+          .then(() => feedback(true))
+          .catch(() => feedback(legacyCopy(code)));
+      } else {
+        feedback(legacyCopy(code));
+      }
+    });
+  }
+
   /* ---------- init ---------- */
   function init() {
     const nbClose = $('#noticeBarClose');
@@ -330,6 +397,7 @@
 
     renderCounts();
     renderPick();
+    initInviteCopy();
     const fromHash = location.hash.replace('#', '');
     if (['today', 'nologin', 'sns', 'quiz', 'contest'].includes(fromHash)) {
       setFilter(fromHash, { hash: false });
