@@ -10,15 +10,24 @@
 ## 구성
 
 ```
-index.html   # 화면 구조
+index.html   # 화면 구조 · 광고주 모집 슬롯 · 참여 가이드
+about.html   # 소개 · 이벤트 검수 기준 · 광고·제휴 안내
+privacy.html # 개인정보처리방침 (쿠키 · Google AdSense)
+contact.html # 광고·제보 문의
 styles.css   # 디자인 · 반응형 · 다크 모드
 app.js       # 필터 · 검색 · 정렬 · D-day 계산 · 더 보기
 data.js      # 이벤트 데이터 (window.KKAEAL_DATA)
+sitemap.xml  # 색인 URL (index · about · contact · privacy)
 og.png       # SNS 공유 미리보기 이미지
 .nojekyll    # GitHub Pages에서 Jekyll 처리 없이 배포
 ```
 
 빌드 도구 없이 위 파일만으로 동작하며, `main` 브랜치 루트를 그대로 GitHub Pages로 배포합니다.
+
+## 광고
+
+- `AD SLOT 1`(상단 고정) · `AD SLOT 2`(목록 인근) — 인스타 DM `@kkaeal.news` 또는 이메일 `yhs951027@gmail.com`로 문의.
+- 애드센스: `index.html`의 `<!-- AdSense Slot: … -->` 자리에 승인 후 광고 단위 코드를 넣으면 됩니다. 넣기 전에는 화면에서 접혀 보이지 않습니다.
 
 ## 데이터
 

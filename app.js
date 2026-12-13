@@ -311,6 +311,14 @@
 
   /* ---------- init ---------- */
   function init() {
+    const nbClose = $('#noticeBarClose');
+    if (nbClose) {
+      nbClose.addEventListener('click', () => {
+        const bar = $('#noticeBar');
+        if (bar) bar.hidden = true;
+      });
+    }
+
     const updated = DATA.updated || '';
     if (updated) {
       const [y, m, d] = updated.split('-');
