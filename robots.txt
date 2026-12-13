@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://yhs951027-code.github.io/kkaeal-events/sitemap.xml
+Sitemap: https://kkaeal.xyz/sitemap.xml

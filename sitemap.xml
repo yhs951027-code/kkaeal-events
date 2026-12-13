@@ -1,25 +1,25 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://yhs951027-code.github.io/kkaeal-events/</loc>
+    <loc>https://kkaeal.xyz/</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
   </url>
   <url>
-    <loc>https://yhs951027-code.github.io/kkaeal-events/about.html</loc>
+    <loc>https://kkaeal.xyz/about.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
   </url>
   <url>
-    <loc>https://yhs951027-code.github.io/kkaeal-events/contact.html</loc>
+    <loc>https://kkaeal.xyz/contact.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
   </url>
   <url>
-    <loc>https://yhs951027-code.github.io/kkaeal-events/privacy.html</loc>
+    <loc>https://kkaeal.xyz/privacy.html</loc>
     <lastmod>2026-12-13</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>

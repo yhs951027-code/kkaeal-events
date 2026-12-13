@@ -3,7 +3,8 @@
 깨알뉴스(@kkaeal.news)가 운영하는 **경품·쌀먹 이벤트 모음** 정적 사이트입니다.
 지자체·공공기관·브랜드가 받고 있는 이벤트를 마감 임박순으로 정리합니다.
 
-- 공개 주소: https://yhs951027-code.github.io/kkaeal-events/
+- 공개 주소: **https://kkaeal.xyz/** — 커스텀 도메인 · GitHub Pages(`main` 루트, `CNAME`)
+  (기본 주소 `https://yhs951027-code.github.io/kkaeal-events/` 는 `kkaeal.xyz` 로 리다이렉트)
 - 인스타그램: https://www.instagram.com/kkaeal.news/
 - 쓰레드: https://www.threads.net/@kkaeal.news
 
@@ -18,6 +19,7 @@ styles.css   # 디자인 · 반응형 · 다크 모드
 app.js       # 필터 · 검색 · 정렬 · D-day 계산 · 더 보기
 data.js      # 이벤트 데이터 (window.KKAEAL_DATA)
 sitemap.xml  # 색인 URL (index · about · contact · privacy)
+CNAME        # 커스텀 도메인 kkaeal.xyz
 og.png       # SNS 공유 미리보기 이미지
 .nojekyll    # GitHub Pages에서 Jekyll 처리 없이 배포
 ```
