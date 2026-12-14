@@ -453,6 +453,16 @@
       });
     }
 
+    /* 상단 클린 배너: 닫으면 같은 세션에서는 다시 뜨지 않음 */
+    const cbClose = $('#cleanBarClose');
+    if (cbClose) {
+      cbClose.addEventListener('click', () => {
+        const bar = $('#cleanBar');
+        if (bar) bar.hidden = true;
+        try { sessionStorage.setItem('kkj-clean-bar-dismissed', '1'); } catch (e) {}
+      });
+    }
+
     const updated = DATA.updated || '';
     if (updated) {
       const [y, m, d] = updated.split('-');

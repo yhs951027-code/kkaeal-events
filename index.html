@@ -30,9 +30,30 @@
   gtag('js', new Date());
   gtag('config', 'G-JWBC90PJ47');
 </script>
+<script>
+  /* 상단 클린 배너: 이 세션에서 닫은 적이 있으면 첫 페인트 전에 숨겨 깜빡임을 막는다 */
+  try {
+    if (sessionStorage.getItem('kkj-clean-bar-dismissed') === '1') {
+      document.documentElement.classList.add('is-clean-bar-off');
+    }
+  } catch (e) { /* 저장소 차단 환경에서는 배너를 그대로 보여준다 */ }
+</script>
 </head>
 <body>
 <a class="skip-link" href="#list">이벤트 목록으로 바로가기</a>
+
+<!-- 상단 클린 배너: 외부 제휴·악성 코드 없음 안내. X로 닫으면 같은 세션에서는 다시 뜨지 않는다 -->
+<aside class="clean-bar" id="cleanBar" aria-label="깨알줍줍 운영 안내">
+  <div class="wrap clean-bar-inner">
+    <p class="clean-bar-text">
+      <span class="cb-emoji" aria-hidden="true">✨</span>
+      <span>깨알줍줍은 <b>악성 코드·숨겨진 제휴 링크 없이</b> 순수 100% 이벤트·공모전 정보만 정리해 드립니다.</span>
+    </p>
+    <button class="cb-close" id="cleanBarClose" type="button" aria-label="배너 닫기">
+      <span aria-hidden="true">×</span>
+    </button>
+  </div>
+</aside>
 
 <header class="site-header">
   <div class="wrap header-inner">

@@ -348,6 +348,36 @@ b { font-weight: 700; }
   background: var(--ok-ink); opacity: .8;
 }
 
+/* ---------- 상단 클린 배너 (순수 정보 사이트 안내) ---------- */
+html.is-clean-bar-off .clean-bar { display: none; }
+
+.clean-bar {
+  background: var(--brand-soft);
+  border-bottom: 1px solid color-mix(in srgb, var(--brand) 38%, var(--line));
+  color: var(--brand-ink);
+}
+.clean-bar-inner {
+  display: flex; align-items: center; gap: 8px;
+  min-height: 34px; padding-top: 6px; padding-bottom: 6px;
+}
+.clean-bar-text {
+  display: flex; align-items: flex-start; gap: 6px;
+  flex: 1 1 auto; min-width: 0;
+  font-size: 12.5px; font-weight: 600; line-height: 1.45;
+  letter-spacing: -0.01em;
+}
+.clean-bar-text b { font-weight: 800; }
+.cb-emoji { flex: none; font-size: 12px; line-height: 1.45; }
+.cb-close {
+  flex: none; display: grid; place-items: center;
+  width: 24px; height: 24px; padding: 0;
+  border: 0; border-radius: 7px; background: none; cursor: pointer;
+  font-size: 16px; line-height: 1;
+  color: color-mix(in srgb, var(--brand-ink) 62%, transparent);
+  transition: background .15s ease, color .15s ease;
+}
+.cb-close:hover { background: color-mix(in srgb, var(--brand) 22%, transparent); color: var(--brand-ink); }
+
 /* ---------- notice bar (자체 이벤트) ---------- */
 .notice-bar { background: var(--ink); color: var(--bg); }
 .notice-bar-inner {
@@ -1137,6 +1167,10 @@ b { font-weight: 700; }
   .nb-sub { display: none; }
   .nb-cta { font-size: 12px; }
 
+  .clean-bar-inner { gap: 6px; padding-top: 7px; padding-bottom: 7px; }
+  .clean-bar-text { font-size: 12px; line-height: 1.42; }
+  .cb-close { width: 28px; height: 28px; }
+
   .guide { padding: 4px 0 40px; }
   .guide-title { font-size: 21px; }
   .checks { padding: 17px; }
@@ -1197,7 +1231,7 @@ b { font-weight: 700; }
 }
 
 @media print {
-  .site-header, .filterbar, .ads, .hero-actions, .more-wrap, .site-footer { display: none; }
+  .site-header, .filterbar, .ads, .hero-actions, .more-wrap, .site-footer, .clean-bar { display: none; }
   .card { break-inside: avoid; box-shadow: none; }
 }
 
