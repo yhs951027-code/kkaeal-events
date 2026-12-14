@@ -1299,3 +1299,8 @@ b { font-weight: 700; }
   .col-home .col-card-more { flex-direction: column; align-items: flex-start; }
   .col-home .col-card-more span:last-child { margin-left: 0; }
 }
+
+.col-pager.is-single { grid-template-columns: 1fr; }
+@media (max-width: 720px) {
+  .col-pager.is-single .col-pager-link.is-next { text-align: left; }
+}
