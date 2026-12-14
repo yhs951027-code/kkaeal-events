@@ -10339,6 +10339,21 @@ window.KKAEAL_DATA = {
    "id": "ev689"
   },
   {
+   "org": "한국자산관리공사(캠코)",
+   "title": "코로나 피해 소상공인 특별채무조정 프로그램 정식 명칭 공모",
+   "reward": "최우수 200만원(1명) · 우수 20만원(3명) · 커피쿠폰 100명",
+   "deadline": "2026-12-29",
+   "announce": "1/20 발표",
+   "type": "contest",
+   "login": "yes",
+   "loginLabel": "네이버 로그인",
+   "method": "네이버폼",
+   "minutes": 10,
+   "url": "https://form.naver.com/response/EvI2yz9ZKV7",
+   "added": "",
+   "id": "ev690"
+  },
+  {
    "org": "서울특별시의회",
    "title": "월간 <서울의회> 웹진 vol.290 가로세로 낱말퀴즈",
    "reward": "투썸플레이스 떠먹는 아박+아메리카노 10명",
@@ -10351,7 +10366,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
    "added": "",
-   "id": "ev690"
+   "id": "ev691"
   },
   {
    "org": "서울특별시의회",
@@ -10366,21 +10381,6 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
    "added": "2026-12-14",
-   "id": "ev691"
-  },
-  {
-   "org": "한국자산관리공사(캠코)",
-   "title": "코로나 피해 소상공인 특별채무조정 프로그램 정식 명칭 공모",
-   "reward": "최우수 200만원(1명) · 우수 20만원(3명) · 커피쿠폰 100명",
-   "deadline": "2026-12-30",
-   "announce": "1/20 발표",
-   "type": "contest",
-   "login": "yes",
-   "loginLabel": "네이버 로그인",
-   "method": "네이버폼",
-   "minutes": 10,
-   "url": "https://form.naver.com/response/EvI2yz9ZKV7",
-   "added": "",
    "id": "ev692"
   },
   {
