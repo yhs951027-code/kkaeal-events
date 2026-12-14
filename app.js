@@ -78,12 +78,16 @@
 
   /* ---------- filtering ---------- */
   function matchFilter(ev, f, n) {
+    if (f === 'global') return ev.scope === 'global';
+    // 유형 필터(퀴즈·SNS·공모)는 국내 이벤트만 본다. 글로벌은 자기 칩(🌐)에서 따로 본다.
+    // 오늘 마감·무로그인은 성격이 달라 글로벌도 함께 걸린다.
+    const domestic = ev.scope !== 'global';
     switch (f) {
       case 'today': return n === 0;
       case 'nologin': return ev.login === 'no';
-      case 'sns': return ev.type === 'sns';
-      case 'quiz': return ev.type === 'quiz';
-      case 'contest': return ev.type === 'contest' || ev.type === 'trial';
+      case 'sns': return domestic && ev.type === 'sns';
+      case 'quiz': return domestic && ev.type === 'quiz';
+      case 'contest': return domestic && (ev.type === 'contest' || ev.type === 'trial');
       default: return true;
     }
   }
@@ -125,9 +129,18 @@
   /* ---------- rendering ---------- */
   function cardHTML(ev, n) {
     const closed = n < 0;
+    const isGlobal = ev.scope === 'global';
     const cls = ['card'];
     if (n === 0) cls.push('is-today');
     if (closed) cls.push('is-closed');
+    if (isGlobal) cls.push('is-global');
+
+    const glBadge = isGlobal
+      ? `<span class="badge-global" title="${esc([ev.region, ev.caution].filter(Boolean).join(' · ') || '해외 사이트 디지털 경품')}">🌐 글로벌</span>`
+      : '';
+    const glMeta = isGlobal
+      ? `<p class="gl-meta"><span class="gl-region"><span class="gl-ico" aria-hidden="true">🌍</span><span class="gl-txt">${esc(ev.region || '지역 제한은 공지 확인')}</span></span><span class="gl-code">디지털 코드</span></p>`
+      : '';
 
     const announce = ev.announce
       ? `<span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>${esc(ev.announce)}</span>`
@@ -138,10 +151,12 @@
          aria-label="${esc(ev.title)} — ${esc(ev.org)} 원문 열기">
         <div class="card-top">
           <span class="org">${esc(ev.org)}</span>
+          ${glBadge}
           <span class="dday ${ddayClass(n)}">${ddayText(n)}</span>
         </div>
         <h3 class="card-title">${esc(ev.title)}</h3>
-        <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>${esc(ev.reward)}</span></p>
+        <p class="reward"><span class="ico" aria-hidden="true">${isGlobal ? '🎟️' : '🎁'}</span><span>${esc(ev.reward)}</span></p>
+        ${glMeta}
         <div class="tags">
           ${typeTag(ev.type)}
           ${loginTag(ev)}
@@ -168,6 +183,7 @@
     const filterName = {
       all: '전체 이벤트', today: '오늘 마감', nologin: '로그인 없이 참여',
       sns: 'SNS·댓글', quiz: '퀴즈·설문', contest: '공모·체험단',
+      global: '글로벌 디지털 경품',
     }[state.filter];
 
     let label = `<b>${rows.length}</b>개 ${esc(filterName)}`;
@@ -184,9 +200,10 @@
       ['all', () => true],
       ['today', (ev, n) => n === 0],
       ['nologin', (ev) => ev.login === 'no'],
-      ['sns', (ev) => ev.type === 'sns'],
-      ['quiz', (ev) => ev.type === 'quiz'],
-      ['contest', (ev) => ev.type === 'contest' || ev.type === 'trial'],
+      ['sns', (ev) => ev.scope !== 'global' && ev.type === 'sns'],
+      ['quiz', (ev) => ev.scope !== 'global' && ev.type === 'quiz'],
+      ['contest', (ev) => ev.scope !== 'global' && (ev.type === 'contest' || ev.type === 'trial')],
+      ['global', (ev) => ev.scope === 'global'],
     ];
     const counts = {};
     for (const ev of DATA.events) {
@@ -450,7 +467,7 @@
     initInviteCopy();
     initVisitorCount();
     const fromHash = location.hash.replace('#', '');
-    if (['today', 'nologin', 'sns', 'quiz', 'contest'].includes(fromHash)) {
+    if (['today', 'nologin', 'sns', 'quiz', 'contest', 'global'].includes(fromHash)) {
       setFilter(fromHash, { hash: false });
     } else {
       setFilter('all', { hash: false });

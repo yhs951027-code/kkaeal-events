@@ -31,6 +31,8 @@
   --contest-ink: #8f5600;
   --trial-bg: #e6f6f6;
   --trial-ink: #0a686d;
+  --gl-bg: #e6f3fb;
+  --gl-ink: #0b5b83;
 
   --radius-lg: 18px;
   --radius: 14px;
@@ -69,6 +71,8 @@
     --contest-ink: #f5c477;
     --trial-bg: #102e2f;
     --trial-ink: #7fd9de;
+    --gl-bg: #0d2a39;
+    --gl-ink: #8bd2ef;
 
     --shadow-1: 0 1px 2px rgba(0, 0, 0, .3), 0 4px 14px rgba(0, 0, 0, .25);
     --shadow-2: 0 10px 30px rgba(0, 0, 0, .45);
@@ -638,6 +642,19 @@ b { font-weight: 700; }
 }
 .chip.is-active b { color: color-mix(in srgb, var(--bg) 70%, transparent); }
 
+/* 글로벌 칩: 다른 필터와 섞이지 않게 역할 색(바다색)을 옅게 쓸어둔다 */
+.chip.chip-global {
+  border-color: color-mix(in srgb, var(--gl-ink) 24%, var(--line-strong));
+  color: var(--gl-ink);
+  background: color-mix(in srgb, var(--gl-bg) 62%, var(--surface));
+}
+.chip.chip-global b { color: color-mix(in srgb, var(--gl-ink) 76%, transparent); }
+.chip.chip-global:hover { border-color: color-mix(in srgb, var(--gl-ink) 52%, var(--line-strong)); }
+.chip.chip-global.is-active {
+  background: var(--gl-ink); border-color: var(--gl-ink); color: var(--bg);
+}
+.chip.chip-global.is-active b { color: color-mix(in srgb, var(--bg) 72%, transparent); }
+
 /* ---------- list ---------- */
 .list-wrap { padding: 22px 0 8px; scroll-margin-top: 130px; }
 #ad, #filters { scroll-margin-top: 8px; }
@@ -739,6 +756,46 @@ b { font-weight: 700; }
 .tag.t-sns { background: var(--sns-bg); color: var(--sns-ink); }
 .tag.t-contest { background: var(--contest-bg); color: var(--contest-ink); }
 .tag.t-trial { background: var(--trial-bg); color: var(--trial-ink); }
+
+/* ---------- 글로벌(해외 디지털 경품) 카드 ---------- */
+.card.is-global {
+  border-color: color-mix(in srgb, var(--gl-ink) 20%, var(--line));
+  background: linear-gradient(180deg,
+    color-mix(in srgb, var(--gl-bg) 44%, var(--surface)) 0,
+    var(--surface) 120px);
+}
+.badge-global {
+  flex: none;
+  display: inline-flex; align-items: center; gap: 2px;
+  font-size: 10px; font-weight: 800; letter-spacing: -.01em;
+  padding: 2px 6px; border-radius: 6px;
+  border: 1px solid color-mix(in srgb, var(--gl-ink) 20%, transparent);
+  background: var(--gl-bg); color: var(--gl-ink);
+  white-space: nowrap;
+}
+.gl-meta {
+  display: flex; align-items: center; gap: 6px;
+  margin: -4px 0 0;
+  font-size: 11.5px; font-weight: 600; color: var(--gl-ink);
+  min-width: 0;
+}
+.gl-meta .gl-region {
+  display: flex; align-items: center; gap: 4px;
+  flex: 1 1 auto; min-width: 0; overflow: hidden;
+}
+.gl-meta .gl-ico { flex: none; }
+.gl-meta .gl-txt {
+  min-width: 0; overflow: hidden;
+  text-overflow: ellipsis; white-space: nowrap;
+}
+.gl-meta .gl-code {
+  flex: none; margin-left: auto;
+  padding: 1px 6px; border-radius: 5px;
+  background: color-mix(in srgb, var(--gl-bg) 80%, var(--surface));
+  color: var(--gl-ink);
+  font-size: 10px; font-weight: 800;
+  border: 1px solid color-mix(in srgb, var(--gl-ink) 14%, transparent);
+}
 
 .card-foot {
   display: flex; align-items: center; justify-content: space-between; gap: 10px;

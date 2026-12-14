@@ -16,7 +16,7 @@ about.html   # 소개 · 이벤트 검수 기준 · 광고·제휴 안내
 privacy.html # 개인정보처리방침 (쿠키 · Google AdSense)
 contact.html # 광고·제보 문의
 styles.css   # 디자인 · 반응형 · 다크 모드
-app.js       # 필터 · 검색 · 정렬 · D-day 계산 · 더 보기
+app.js       # 필터 · 검색 · 정렬 · D-day 계산 · 더 보기 · 🌐 글로벌 배지
 data.js      # 이벤트 데이터 (window.KKAEAL_DATA)
 columns/     # 칼럼·가이드 (/columns/ 목록 + /columns/{slug}/ 상세 17편)
 sitemap.xml  # 색인 URL (index · about · contact · privacy · columns 18개)
@@ -51,9 +51,16 @@ og.png       # SNS 공유 미리보기 이미지
   method: "네이버폼",
   minutes: 2,
   url: "https://…",
-  added: "2026-12-13"
+  added: "2026-12-13",
+  scope: "global",               // 글로벌(해외 디지털 경품)만. 국내 건은 없음
+  region: "Worldwide (18+)",     // 글로벌: 응모 가능 지역
+  caution: "마감 12/22 00:50 KST" // 글로벌: 유의사항(배지 툴팀)
 }
 ```
+
+필터는 `전체 · 오늘 마감 · 로그인 없이 · SNS·댓글 · 퀴즈·설문 · 공모·체험단 · 🌐 글로벌`입니다.
+`🌐 글로벌`은 해외 사이트가 이메일로 보내주는 디지털 경품(정품 라이선스 키·기프트카드·게임 코드)만 따로 모은 칩입니다.
+국내 목록은 `event_portal/_build/global_events.json`에서 매일 자동으로 합쳐집니다.
 
 개인정보(이름·연락처·이메일·접수번호)는 싣지 않습니다. 각 이벤트의 응모 조건·경품·일정은
 주최 기관의 공지가 우선합니다.
