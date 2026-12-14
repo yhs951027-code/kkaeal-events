@@ -376,6 +376,56 @@
     });
   }
 
+  /* ---------- 오늘 방문 횟수 (실제 카운터 API) ---------- */
+  // GitHub Pages는 정적 사이트라 서버 집계가 없다. 무료 공개 카운터 Abacus
+  // (abacus.jasoncameron.dev, CORS 허용)로 한국 시간 기준 하루 방문 횟수를 센다.
+  //  - 이 세션에서 아직 안 셌으면 /hit 으로 1 증가, 이미 셌으면 /get 으로 값만 읽는다.
+  //  - 응답이 없거나 숫자가 아니면 배지를 그대로 숨긴다(깨진 숫자·'-' 표시 없음).
+  function initVisitorCount() {
+    const badge = $('#visitBadge');
+    const countEl = $('#visitCount');
+    if (!badge || !countEl) return;
+
+    const NS = 'kkaeal-xyz';
+    const API = 'https://abacus.jasoncameron.dev';
+    const SKEY = 'kkaeal-visit-day';
+
+    function kstDay() {
+      try {
+        return new Intl.DateTimeFormat('en-CA', {
+          timeZone: 'Asia/Seoul', year: 'numeric', month: '2-digit', day: '2-digit'
+        }).format(new Date()).replace(/-/g, '');
+      } catch (e) {
+        return '';
+      }
+    }
+
+    const day = kstDay();
+    if (!day) return;
+
+    let counted = '';
+    try { counted = sessionStorage.getItem(SKEY) || ''; } catch (e) {}
+    const inc = counted !== day;
+
+    const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 6000) : null;
+
+    fetch(`${API}/${inc ? 'hit' : 'get'}/${NS}/d-${day}`, {
+      cache: 'no-store',
+      signal: ctrl ? ctrl.signal : undefined
+    })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((json) => {
+        const n = json && json.value;
+        if (typeof n !== 'number' || !isFinite(n) || n < 0) return;
+        countEl.textContent = n.toLocaleString('ko-KR');
+        badge.hidden = false;
+        if (inc) { try { sessionStorage.setItem(SKEY, day); } catch (e) {} }
+      })
+      .catch(() => { /* 실패 시 배지 숨김 유지 */ })
+      .then(() => { if (timer) clearTimeout(timer); });
+  }
+
   /* ---------- init ---------- */
   function init() {
     const nbClose = $('#noticeBarClose');
@@ -398,6 +448,7 @@
     renderCounts();
     renderPick();
     initInviteCopy();
+    initVisitorCount();
     const fromHash = location.hash.replace('#', '');
     if (['today', 'nologin', 'sns', 'quiz', 'contest'].includes(fromHash)) {
       setFilter(fromHash, { hash: false });

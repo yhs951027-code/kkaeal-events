@@ -85,6 +85,11 @@
         <div class="stat"><dt>이번 주 마감</dt><dd data-stat="week">—</dd></div>
       </dl>
 
+      <!-- 오늘 방문 횟수: 실제 카운터 API 값이 올 때만 보입니다(실패 시 숨김) -->
+      <p class="visit-badge" id="visitBadge" hidden title="오늘(한국 시간) 이 사이트를 방문한 횟수입니다.">
+        <span class="visit-dot" aria-hidden="true"></span><span>오늘 방문 <b id="visitCount">–</b>명</span>
+      </p>
+
       <aside class="hero-pick" aria-label="오늘 마감 이벤트">
         <div class="pick">
           <p class="pick-head"><span class="live" aria-hidden="true"></span>오늘 마감 <b id="pickCount"></b></p>
