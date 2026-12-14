@@ -18,8 +18,8 @@ contact.html # 광고·제보 문의
 styles.css   # 디자인 · 반응형 · 다크 모드
 app.js       # 필터 · 검색 · 정렬 · D-day 계산 · 더 보기 · 🌐 글로벌 배지
 data.js      # 이벤트 데이터 (window.KKAEAL_DATA)
-columns/     # 칼럼·가이드 (/columns/ 목록 + /columns/{slug}/ 상세 18편)
-sitemap.xml  # 색인 URL (index · about · contact · privacy · columns 19개)
+columns/     # 칼럼·가이드 (/columns/ 목록 + /columns/{slug}/ 상세 19편)
+sitemap.xml  # 색인 URL (index · about · contact · privacy · columns 20개)
 CNAME        # 커스텀 도메인 kkaeal.xyz
 og.png       # SNS 공유 미리보기 이미지
 .nojekyll    # GitHub Pages에서 Jekyll 처리 없이 배포
