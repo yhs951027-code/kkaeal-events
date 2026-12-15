@@ -832,7 +832,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgtXrhciSVv/",
-   "added": "",
+   "added": "2026-12-15",
    "id": "ev055"
   },
   {
@@ -4165,7 +4165,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dg6QvNsyw5v/",
-   "added": "",
+   "added": "2026-12-15",
    "id": "ev277"
   },
   {
@@ -8671,7 +8671,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dg6NmJayP3Z/",
-   "added": "",
+   "added": "2026-12-15",
    "id": "ev576"
   },
   {
