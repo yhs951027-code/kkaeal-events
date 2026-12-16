@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://kkaeal.xyz/columns/</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -153,6 +153,18 @@
   <url>
     <loc>https://kkaeal.xyz/columns/week-8-events-1656/</loc>
     <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kkaeal.xyz/columns/reply-quiz-8-events-322/</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kkaeal.xyz/columns/weekend-large-surveys-3060/</loc>
+    <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
