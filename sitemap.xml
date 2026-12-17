@@ -2,173 +2,145 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://kkaeal.xyz/</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/about.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.7</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/contact.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.6</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/privacy.html</loc>
-    <lastmod>2026-12-16</lastmod>
+    <lastmod>2026-12-17</lastmod>
     <changefreq>yearly</changefreq>
     <priority>0.4</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/december-week3-no-login-events-8/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/5-minute-survey-roundup-december/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/year-end-contest-guide-december/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/instagram-comment-event-guide-december/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/local-vote-event-guide/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/december-end-deadline-calendar/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/december-midmonth-quiz-answers/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/december-late-quiz-answers/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/korean-word-quiz-answers-december/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/sns-comment-quiz-answers-december/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/comment-event-writing-formula/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/survey-open-question-tips/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/sns-proof-capture-mistakes/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/prize-contact-info-mistakes/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/winner-announcement-guide/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/contest-judging-copyright-checklist/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/slogan-writing-formula/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/follow-comment-quiz-events-3min-7/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/christmas-week-8-events-790/</loc>
     <lastmod>2026-12-14</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/safe-event-guide-no-hidden-links/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/week-8-events-1656/</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/reply-quiz-8-events-322/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/weekend-large-surveys-3060/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
-  </url>
-  <url>
+  </url><url>
     <loc>https://kkaeal.xyz/columns/year-end-8-events-1543/</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
