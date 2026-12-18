@@ -4882,9 +4882,9 @@ window.KKAEAL_DATA = {
    "type": "quiz",
    "login": "no",
    "loginLabel": "로그인 없이",
-   "method": "네이버폼 OX 퀴즈",
+   "method": "누리집 OX 퀴즈",
    "minutes": 4,
-   "url": "https://form.naver.com/response/GPydxAZDVPH",
+   "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
    "added": "2026-12-18",
    "id": "ev324"
   },
