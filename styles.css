@@ -409,6 +409,45 @@ html.is-clean-bar-off .clean-bar { display: none; }
 }
 .nb-close:hover { color: var(--bg); }
 
+/* ---------- @kkaeal.news 팔로우 CTA (상단 고정 바 · 역깔때기 유입) ---------- */
+.follow-strip {
+  background:
+    linear-gradient(90deg, var(--surface) 0%, color-mix(in srgb, var(--brand) 24%, var(--surface)) 100%);
+  border-bottom: 1px solid color-mix(in srgb, var(--brand) 44%, var(--line));
+  color: var(--ink);
+}
+.follow-strip-inner {
+  display: flex; align-items: center; justify-content: space-between;
+  gap: 8px 16px; flex-wrap: wrap;
+  padding-top: 9px; padding-bottom: 9px;
+}
+.follow-strip-text {
+  display: flex; align-items: center; gap: 8px; flex-wrap: wrap;
+  flex: 1 1 320px; min-width: 0;
+  font-size: 13px; font-weight: 600; line-height: 1.45;
+  letter-spacing: -0.01em; color: var(--ink);
+}
+.follow-strip-text b { font-weight: 800; }
+.fs-tag {
+  flex: none;
+  font-size: 10.5px; font-weight: 800; letter-spacing: .03em;
+  padding: 2px 7px; border-radius: 5px;
+  background: var(--brand); color: #2a1c00;
+}
+.follow-strip-actions { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.fs-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+  border: 1px solid transparent; border-radius: 999px;
+  padding: 7px 14px;
+  font-size: 12.5px; font-weight: 800; letter-spacing: -0.01em; white-space: nowrap;
+  transition: transform .15s ease, box-shadow .15s ease, border-color .15s ease;
+}
+.fs-btn svg { width: 14px; height: 14px; flex: none; }
+.fs-btn-ig { background: var(--ink); color: var(--bg); }
+.fs-btn-ig:hover { transform: translateY(-1px); box-shadow: var(--shadow-2); }
+.fs-btn-th { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+.fs-btn-th:hover { border-color: var(--ink); transform: translateY(-1px); }
+
 /* ---------- ads / 광고주 모집 ---------- */
 .ads { padding: 24px 0 4px; }
 .ads-head {
@@ -1171,6 +1210,16 @@ html.is-clean-bar-off .clean-bar { display: none; }
   .clean-bar-text { font-size: 12px; line-height: 1.42; }
   .cb-close { width: 28px; height: 28px; }
 
+  .follow-strip-inner { gap: 7px 10px; padding-top: 9px; padding-bottom: 10px; }
+  .follow-strip-text { flex-basis: 100%; font-size: 12.5px; gap: 6px; }
+  .follow-strip-actions { width: 100%; }
+  .fs-btn { flex: 1 1 0; padding: 9px 10px; font-size: 12.5px; }
+
+  .follow-banner { padding: 18px 17px; gap: 12px; margin-top: 22px; }
+  .fb-title { font-size: 16px; }
+  .fb-actions { width: 100%; }
+  .fb-actions .btn { flex: 1 1 0; padding: 11px 12px; font-size: 13px; }
+
   .guide { padding: 4px 0 40px; }
   .guide-title { font-size: 21px; }
   .checks { padding: 17px; }
@@ -1324,6 +1373,38 @@ html.is-clean-bar-off .clean-bar { display: none; }
   font-size: 13px; color: var(--ink-2); line-height: 1.7;
 }
 .col-note b { color: var(--ink); }
+
+/* 칼럼 하단 @kkaeal.news 팔로우 CTA 배너 */
+.follow-banner {
+  display: flex; align-items: center; justify-content: space-between;
+  flex-wrap: wrap; gap: 14px 22px;
+  margin: 26px 0 0; padding: 22px 22px;
+  border: 1px solid color-mix(in srgb, var(--brand) 55%, var(--line));
+  border-radius: var(--radius-lg);
+  background:
+    radial-gradient(110% 150% at 100% 0%, color-mix(in srgb, var(--brand) 34%, transparent) 0%, transparent 62%),
+    var(--surface);
+  box-shadow: var(--shadow-1);
+}
+.fb-copy { flex: 1 1 300px; min-width: 0; }
+.fb-kicker {
+  display: flex; align-items: center; gap: 6px;
+  font-size: 11.5px; font-weight: 800; letter-spacing: .01em; color: var(--brand-ink);
+}
+.fb-title {
+  margin-top: 8px;
+  font-size: 17.5px; font-weight: 800; line-height: 1.42; letter-spacing: -0.03em; color: var(--ink);
+}
+.fb-title b { font-weight: 800; color: var(--brand-ink); }
+.fb-sub { margin-top: 6px; font-size: 13px; color: var(--ink-2); line-height: 1.65; }
+.fb-actions { display: flex; flex-wrap: wrap; gap: 8px; flex: none; }
+.prose .follow-banner a.btn { text-decoration: none; box-shadow: none; }
+.prose .follow-banner a.fb-btn-ig { background: var(--ink); color: var(--bg); border-color: transparent; }
+.prose .follow-banner a.fb-btn-ig:hover { color: var(--bg); }
+.prose .follow-banner a.fb-btn-th { background: var(--surface); color: var(--ink); border-color: var(--line-strong); }
+.prose .follow-banner a.fb-btn-th:hover { color: var(--ink); border-color: var(--ink); }
+.fb-btn-ig svg { width: 15px; height: 15px; flex: none; }
+.fb-btn:hover { transform: translateY(-1px); box-shadow: var(--shadow-2); }
 
 /* 상세 */
 .col-hero-pill { display: flex; align-items: center; gap: 10px; margin-top: 16px; }
