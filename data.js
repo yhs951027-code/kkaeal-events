@@ -1,132 +1,9 @@
 /* 깨알줍줍 이벤트 데이터 — build_data.py가 생성. 직접 수정해도 됩니다. */
 window.KKAEAL_DATA = {
- "updated": "2026-12-19",
- "total": 420,
- "globalTotal": 14,
+ "updated": "2026-12-20",
+ "total": 424,
+ "globalTotal": 13,
  "events": [
-  {
-   "org": "(사)대한어머니회중앙회",
-   "title": "계란 공급·안전관리·가격 인식조사 설문 이벤트",
-   "reward": "3,000원 기프티콘 (선착순 800명 + 추첨 200명)",
-   "deadline": "2026-12-19",
-   "announce": "발표 12/29",
-   "type": "quiz",
-   "login": "no",
-   "loginLabel": "로그인 없이",
-   "method": "구글폼 32문항(로그인 불필요)",
-   "minutes": 12,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSflt9B2Tdy_DjK0qUqZIw4R7YQPcEzkNZV6sGl6FqLWhj8KQw/viewform",
-   "added": "2026-12-15",
-   "id": "ev001"
-  },
-  {
-   "org": "Velron Games",
-   "title": "미스터리 스팀 게임키 500개 선착순",
-   "reward": "랜덤 Steam 게임키 1개 즉시 (500명)",
-   "deadline": "2026-12-19",
-   "announce": "즉시 수령",
-   "type": "trial",
-   "login": "yes",
-   "loginLabel": "Steam·디스코드 필요",
-   "method": "Gleam",
-   "minutes": 40,
-   "url": "https://gleam.io/hSwwN/free-mystery-steam-keys-500-random-games",
-   "added": "2026-12-14",
-   "scope": "global",
-   "region": "Worldwide (18+)",
-   "caution": "위시리스트 5개·데모 0.5시간·디스코드 2곳 등 과제 10개 — 소진 시 조기 종료",
-   "id": "ev002"
-  },
-  {
-   "org": "광주환경공단",
-   "title": "SNS 이용 만족도 설문하고 커피쿠폰 받아가자 이벤트!!",
-   "reward": "모바일 커피쿠폰 (40명)",
-   "deadline": "2026-12-19",
-   "announce": "",
-   "type": "quiz",
-   "login": "no",
-   "loginLabel": "로그인 없이",
-   "method": "구글폼",
-   "minutes": 4,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLScI7sdMZ9F9cwUbOLk0XOLB9KFsLIz9JpUIKHdvoY1fS7m1NA/viewform",
-   "added": "2026-12-13",
-   "id": "ev003"
-  },
-  {
-   "org": "내추럴발란스",
-   "title": "반려동물 사진과 사연 올리고 오즈모 포켓4 타자",
-   "reward": "오즈모 포켓4 (1명) · 벳글로벌 10만원 이용권 (1명) · 네이버페이 포인트 1만원권 (10명)",
-   "deadline": "2026-12-19",
-   "announce": "",
-   "type": "sns",
-   "login": "yes",
-   "loginLabel": "인스타 계정",
-   "method": "인스타그램",
-   "minutes": 3,
-   "url": "https://www.instagram.com/p/Dgwic6WzDer/",
-   "added": "2026-12-19",
-   "id": "ev004"
-  },
-  {
-   "org": "유성구소년수련관",
-   "title": "방탈출 제작소 참여하고 치킨 받자",
-   "reward": "치킨 상품권 (10명)",
-   "deadline": "2026-12-19",
-   "announce": "",
-   "type": "quiz",
-   "login": "check",
-   "loginLabel": "누리집 참여",
-   "method": "누리집",
-   "minutes": 2,
-   "url": "https://happy-you.kr/86/?bmode=view&idx=176037794",
-   "added": "2026-12-19",
-   "id": "ev005"
-  },
-  {
-   "org": "킨텍스",
-   "title": "비템포 기대 프로그램 적고 관람권 얻자",
-   "reward": "비템포 코리아 2026 일반 관람권 1매 (30명)",
-   "deadline": "2026-12-19",
-   "announce": "",
-   "type": "sns",
-   "login": "yes",
-   "loginLabel": "인스타 계정",
-   "method": "인스타그램",
-   "minutes": 3,
-   "url": "https://www.instagram.com/thehyundai_kintex/",
-   "added": "2026-12-19",
-   "id": "ev006"
-  },
-  {
-   "org": "푸르메재단",
-   "title": "크리스마스 캠페인 소문내고 투썸 케이크 받자",
-   "reward": "투썸플레이스 떠먹는 스트로베리 초콜릿 생크림+HOT 아메리카노 R (10명)",
-   "deadline": "2026-12-19",
-   "announce": "",
-   "type": "sns",
-   "login": "yes",
-   "loginLabel": "네이버 로그인",
-   "method": "네이버 블로그",
-   "minutes": 3,
-   "url": "https://blog.naver.com/purmefoundation2005/224508777071",
-   "added": "2026-12-19",
-   "id": "ev007"
-  },
-  {
-   "org": "한국고용정보원",
-   "title": "로봇 관련 직업 맞히고 갤럭시워치 받자",
-   "reward": "갤럭시워치9 블루투스 40mm (1명) · 에어팟 프로3 (2명) · 네이버페이 포인트 5천원 (150명)",
-   "deadline": "2026-12-19",
-   "announce": "",
-   "type": "quiz",
-   "login": "yes",
-   "loginLabel": "인스타 계정",
-   "method": "인스타그램",
-   "minutes": 2,
-   "url": "https://www.instagram.com/worknet_keis/",
-   "added": "2026-12-19",
-   "id": "ev008"
-  },
   {
    "org": "1Q ETF",
    "title": "1Q 200커버드콜액티브 ETF 퀴즈",
@@ -140,7 +17,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/BHYVR6InSQX",
    "added": "",
-   "id": "ev009"
+   "id": "ev001"
   },
   {
    "org": "2027 논산세계딸기산업엑스포",
@@ -154,8 +31,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dggh5vxElhX/",
-   "added": "2026-12-19",
-   "id": "ev010"
+   "added": "2026-12-20",
+   "id": "ev002"
   },
   {
    "org": "ACE ETF",
@@ -169,8 +46,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/aceetf/224490973101",
-   "added": "2026-12-19",
-   "id": "ev011"
+   "added": "2026-12-20",
+   "id": "ev003"
   },
   {
    "org": "ACE ETF",
@@ -184,8 +61,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/aceetf/224490976156",
-   "added": "2026-12-19",
-   "id": "ev012"
+   "added": "2026-12-20",
+   "id": "ev004"
   },
   {
    "org": "EBSi",
@@ -199,8 +76,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgwXdyDPEaW/",
-   "added": "2026-12-19",
-   "id": "ev013"
+   "added": "2026-12-20",
+   "id": "ev005"
   },
   {
    "org": "GS25",
@@ -214,8 +91,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgrT6ZoPft4/",
-   "added": "2026-12-19",
-   "id": "ev014"
+   "added": "2026-12-20",
+   "id": "ev006"
   },
   {
    "org": "JDC면세점",
@@ -229,8 +106,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/jdcdutyfree1/224502338415",
-   "added": "2026-12-19",
-   "id": "ev015"
+   "added": "2026-12-20",
+   "id": "ev007"
   },
   {
    "org": "KB증권",
@@ -245,7 +122,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6VDVhCv2I/",
    "added": "2026-12-19",
-   "id": "ev016"
+   "id": "ev008"
   },
   {
    "org": "SAPPHIRE Technology",
@@ -263,7 +140,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "전 세계(일부 국가 제외)",
    "caution": "Gleam 응모 후 contest@sapphiretech.com 으로 2026년 가장 좋았던 순간을 50단어 이상 영어로 보내야 응모가 확정됩니다. Gleam에 넣은 이메일과 같은 주소로 보내야 합니다.",
-   "id": "ev017"
+   "id": "ev009"
   },
   {
    "org": "YBM북샘",
@@ -278,7 +155,7 @@ window.KKAEAL_DATA = {
    "minutes": 120,
    "url": "https://www.ybmbooksam.com/s/i9l",
    "added": "2026-12-18",
-   "id": "ev018"
+   "id": "ev010"
   },
   {
    "org": "강남라이프",
@@ -293,7 +170,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://gangnam.go.kr/gangnamlife/2026/html/vol376/sub02_06.html",
    "added": "2026-12-13",
-   "id": "ev019"
+   "id": "ev011"
   },
   {
    "org": "강릉시",
@@ -307,8 +184,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgen0f7oB4p/",
-   "added": "2026-12-19",
-   "id": "ev020"
+   "added": "2026-12-20",
+   "id": "ev012"
   },
   {
    "org": "강원특별자치도",
@@ -322,8 +199,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/gwdoraeyo/224504126819",
-   "added": "2026-12-19",
-   "id": "ev021"
+   "added": "2026-12-20",
+   "id": "ev013"
   },
   {
    "org": "거제시",
@@ -337,8 +214,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/geojecity/224511233213",
-   "added": "2026-12-19",
-   "id": "ev022"
+   "added": "2026-12-20",
+   "id": "ev014"
   },
   {
    "org": "경기녹색구매지원센터",
@@ -353,7 +230,22 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://forms.gle/RABoxpNSYbvgFeNg7",
    "added": "2026-12-19",
-   "id": "ev023"
+   "id": "ev015"
+  },
+  {
+   "org": "경기도",
+   "title": "경기도 온라인 여론조사 신규 패널 가입 이벤트",
+   "reward": "GS25 모바일 상품권 3,000원권 (1,000명)",
+   "deadline": "2026-12-20",
+   "announce": "발표 12/28",
+   "type": "quiz",
+   "login": "yes",
+   "loginLabel": "회원가입·본인인증 필요",
+   "method": "경기도 여론조사 홈페이지 신규 패널 가입",
+   "minutes": 10,
+   "url": "https://survey.gg.go.kr",
+   "added": "2026-12-20",
+   "id": "ev016"
   },
   {
    "org": "경상남도교육청",
@@ -367,8 +259,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/gne_education/224501468199",
-   "added": "2026-12-19",
-   "id": "ev024"
+   "added": "2026-12-20",
+   "id": "ev017"
   },
   {
    "org": "고양문화재단",
@@ -383,7 +275,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg69dRckcX1",
    "added": "2026-12-15",
-   "id": "ev025"
+   "id": "ev018"
   },
   {
    "org": "고양산업진흥원",
@@ -397,8 +289,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/gipagipa/224510919630",
-   "added": "2026-12-19",
-   "id": "ev026"
+   "added": "2026-12-20",
+   "id": "ev019"
   },
   {
    "org": "공공디자인 종합정보시스템",
@@ -413,7 +305,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScYElu26Ul6edLGlHMtM34BigwtiXm6VQPHvNdOB5JoGN6fDQ/viewform",
    "added": "2026-12-18",
-   "id": "ev027"
+   "id": "ev020"
   },
   {
    "org": "공주시",
@@ -427,8 +319,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgwAPCcj18A/",
-   "added": "2026-12-19",
-   "id": "ev028"
+   "added": "2026-12-20",
+   "id": "ev021"
   },
   {
    "org": "관광상주",
@@ -442,8 +334,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgv5PChn1F7/",
-   "added": "2026-12-19",
-   "id": "ev029"
+   "added": "2026-12-20",
+   "id": "ev022"
   },
   {
    "org": "광주교통공사",
@@ -458,7 +350,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.grtc.co.kr/subway/poll/poll136",
    "added": "2026-12-18",
-   "id": "ev030"
+   "id": "ev023"
   },
   {
    "org": "구리시",
@@ -473,7 +365,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgOkwdBxBg2/",
    "added": "",
-   "id": "ev031"
+   "id": "ev024"
   },
   {
    "org": "구리시",
@@ -488,7 +380,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgg3ODkB0NP/",
    "added": "2026-12-13",
-   "id": "ev032"
+   "id": "ev025"
   },
   {
    "org": "구몬학습",
@@ -503,7 +395,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6660XjDFq",
    "added": "2026-12-15",
-   "id": "ev033"
+   "id": "ev026"
   },
   {
    "org": "국립박물관문화재단",
@@ -518,7 +410,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/5HP56RXqhUO",
    "added": "",
-   "id": "ev034"
+   "id": "ev027"
   },
   {
    "org": "국립항공박물관",
@@ -532,8 +424,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/aviationmuseum/224509912377",
-   "added": "2026-12-19",
-   "id": "ev035"
+   "added": "2026-12-20",
+   "id": "ev028"
   },
   {
    "org": "국립해양생물자원관",
@@ -547,8 +439,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/mabik/224509990823",
-   "added": "2026-12-19",
-   "id": "ev036"
+   "added": "2026-12-20",
+   "id": "ev029"
   },
   {
    "org": "국민참여재판",
@@ -562,8 +454,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 3,
    "url": "https://xn--3e0b39ycphhxbiwjool.kr/notices/cheerup_event/",
-   "added": "2026-12-19",
-   "id": "ev037"
+   "added": "2026-12-20",
+   "id": "ev030"
   },
   {
    "org": "국민참여재판(대법원)",
@@ -578,7 +470,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://bizformplus.kakao.com/?formId=MA-5209",
    "added": "",
-   "id": "ev038"
+   "id": "ev031"
   },
   {
    "org": "군인공제회",
@@ -593,7 +485,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.instagram.com/p/DgZR4AJmcPX",
    "added": "2026-12-13",
-   "id": "ev039"
+   "id": "ev032"
   },
   {
    "org": "금정구가족센터",
@@ -607,8 +499,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/gjfc2131/",
-   "added": "2026-12-19",
-   "id": "ev040"
+   "added": "2026-12-20",
+   "id": "ev033"
   },
   {
    "org": "기후에너지환경부",
@@ -622,8 +514,8 @@ window.KKAEAL_DATA = {
    "method": "유튜브",
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=ovm0kY4mDGM",
-   "added": "2026-12-19",
-   "id": "ev041"
+   "added": "2026-12-20",
+   "id": "ev034"
   },
   {
    "org": "김해시",
@@ -637,8 +529,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/gimhae4you/224511215715",
-   "added": "2026-12-19",
-   "id": "ev042"
+   "added": "2026-12-20",
+   "id": "ev035"
   },
   {
    "org": "깨알뉴스 (@kkaeal.news)",
@@ -653,7 +545,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.threads.com/@kkaeal.news/post/Dg40NG6mhnA",
    "added": "2026-12-14",
-   "id": "ev043"
+   "id": "ev036"
   },
   {
    "org": "깨알뉴스 × @nogadamaster_",
@@ -668,7 +560,22 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.threads.com/@kkaeal.news/post/Dg4n5JbGkBl",
    "added": "2026-12-14",
-   "id": "ev044"
+   "id": "ev037"
+  },
+  {
+   "org": "농림수산식품교육문화정보원(농정원 EPIS LAB)",
+   "title": "2026 농정원 EPIS LAB 인스타그램 채널 만족도 조사",
+   "reward": "네이버페이 1,000원권 (300명) · 파리바게뜨 위싱트리 케이크 (5명)",
+   "deadline": "2026-12-20",
+   "announce": "발표 12/23",
+   "type": "survey",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "네이버폼 6페이지 약 5분 (휴대전화번호 입력)",
+   "minutes": 5,
+   "url": "https://form.naver.com/response/5Hz0mOuPEx2",
+   "added": "2026-12-20",
+   "id": "ev038"
   },
   {
    "org": "당진장애인후원회",
@@ -682,8 +589,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgoICvYk5Fu/",
-   "added": "2026-12-19",
-   "id": "ev045"
+   "added": "2026-12-20",
+   "id": "ev039"
   },
   {
    "org": "대구광역시",
@@ -698,7 +605,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.daegu.go.kr/front/quiz/responseQuiz.do?round=383",
    "added": "2026-12-11",
-   "id": "ev046"
+   "id": "ev040"
   },
   {
    "org": "대전 대덕구",
@@ -713,7 +620,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/6bPFs7yGQOI",
    "added": "",
-   "id": "ev047"
+   "id": "ev041"
   },
   {
    "org": "대전광역시 동구",
@@ -727,8 +634,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgrhTwRD_1l/",
-   "added": "2026-12-19",
-   "id": "ev048"
+   "added": "2026-12-20",
+   "id": "ev042"
   },
   {
    "org": "대전광역시 동구",
@@ -743,7 +650,22 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/djdonggu/224507426604",
    "added": "2026-12-19",
-   "id": "ev049"
+   "id": "ev043"
+  },
+  {
+   "org": "대전시설관리공단",
+   "title": "2026년 대전시설관리공단 시민참여 이벤트 — 올해의 5대 뉴스 시민투표",
+   "reward": "스타벅스 모바일 기프티콘 (10명)",
+   "deadline": "2026-12-20",
+   "announce": "발표 12/21",
+   "type": "survey",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "구글폼 뉴스 3개 선택 + 이름·연락처",
+   "minutes": 2,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLScr-tGt-EFD78IUS63Uc8-L-0wYa1Z2YDwimwp7WDzdCnXBJg/viewform",
+   "added": "2026-12-20",
+   "id": "ev044"
   },
   {
    "org": "대한민국 구석구석",
@@ -757,8 +679,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/korea_diary/224508632906",
-   "added": "2026-12-19",
-   "id": "ev050"
+   "added": "2026-12-20",
+   "id": "ev045"
   },
   {
    "org": "대한민국 국가어항",
@@ -772,8 +694,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgZfzyiE1Wr/",
-   "added": "2026-12-19",
-   "id": "ev051"
+   "added": "2026-12-20",
+   "id": "ev046"
   },
   {
    "org": "대한민국 정부",
@@ -787,8 +709,8 @@ window.KKAEAL_DATA = {
    "method": "유튜브",
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=puGIoK3RWOw",
-   "added": "2026-12-19",
-   "id": "ev052"
+   "added": "2026-12-20",
+   "id": "ev047"
   },
   {
    "org": "대한민국 정부",
@@ -802,8 +724,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DfEQrBLNse8/",
-   "added": "2026-12-19",
-   "id": "ev053"
+   "added": "2026-12-20",
+   "id": "ev048"
   },
   {
    "org": "대한적십자사",
@@ -817,8 +739,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/knredcross/224501555646",
-   "added": "2026-12-19",
-   "id": "ev054"
+   "added": "2026-12-20",
+   "id": "ev049"
   },
   {
    "org": "대한체육회",
@@ -833,7 +755,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/@KSOCTV/posts",
    "added": "2026-12-19",
-   "id": "ev055"
+   "id": "ev050"
   },
   {
    "org": "동행복권",
@@ -847,8 +769,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/donghanglottery1004/224506850484",
-   "added": "2026-12-19",
-   "id": "ev056"
+   "added": "2026-12-20",
+   "id": "ev051"
   },
   {
    "org": "리브로가구",
@@ -862,8 +784,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgYqUfdgWdL/",
-   "added": "2026-12-19",
-   "id": "ev057"
+   "added": "2026-12-20",
+   "id": "ev052"
   },
   {
    "org": "맥도날드",
@@ -877,8 +799,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgWOrnOD7rY/",
-   "added": "2026-12-19",
-   "id": "ev058"
+   "added": "2026-12-20",
+   "id": "ev053"
   },
   {
    "org": "멕시카나",
@@ -892,8 +814,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgyVB3xzuVE/",
-   "added": "2026-12-19",
-   "id": "ev059"
+   "added": "2026-12-20",
+   "id": "ev054"
   },
   {
    "org": "모던하우스",
@@ -908,7 +830,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.mhmall.co.kr/m/roulette.html?id=76",
    "added": "2026-12-13",
-   "id": "ev060"
+   "id": "ev055"
   },
   {
    "org": "벨킨 코리아",
@@ -922,8 +844,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgwrK9sBeDe/",
-   "added": "2026-12-19",
-   "id": "ev061"
+   "added": "2026-12-20",
+   "id": "ev056"
   },
   {
    "org": "봉스글램핑",
@@ -938,7 +860,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6erBihHHh",
    "added": "2026-12-15",
-   "id": "ev062"
+   "id": "ev057"
   },
   {
    "org": "부산광역시교육청 션이",
@@ -952,8 +874,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgjE74lCFU8/",
-   "added": "2026-12-19",
-   "id": "ev063"
+   "added": "2026-12-20",
+   "id": "ev058"
   },
   {
    "org": "부천시(생생부천)",
@@ -968,7 +890,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/7f6ZRebqA34",
    "added": "",
-   "id": "ev064"
+   "id": "ev059"
   },
   {
    "org": "부천시청",
@@ -983,7 +905,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "http://www.bucheon.go.kr/site/program/board/basicboard/view?menuid=148002001001&boardtypeid=26736&encid=JsWT5fAzn1Dd6zLGeZmnQQ==",
    "added": "2026-12-13",
-   "id": "ev065"
+   "id": "ev060"
   },
   {
    "org": "사천시",
@@ -997,8 +919,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dfje3k5E2XL/",
-   "added": "2026-12-19",
-   "id": "ev066"
+   "added": "2026-12-20",
+   "id": "ev061"
   },
   {
    "org": "새만금개발공사",
@@ -1013,7 +935,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://form.naver.com/response/JwRc40jOXhC",
    "added": "2026-12-12",
-   "id": "ev067"
+   "id": "ev062"
   },
   {
    "org": "새만금개발공사",
@@ -1028,7 +950,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://form.naver.com/response/HZwQYgDCD8g",
    "added": "2026-12-15",
-   "id": "ev068"
+   "id": "ev063"
   },
   {
    "org": "새만금개발공사",
@@ -1042,8 +964,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/sdco123/224512098527",
-   "added": "2026-12-19",
-   "id": "ev069"
+   "added": "2026-12-20",
+   "id": "ev064"
   },
   {
    "org": "서울 중구",
@@ -1058,7 +980,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/1LECB8YvJHR",
    "added": "",
-   "id": "ev070"
+   "id": "ev065"
   },
   {
    "org": "서울AI재단",
@@ -1073,7 +995,22 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://mediahub.seoul.go.kr/missions/2000320",
    "added": "2026-12-13",
-   "id": "ev071"
+   "id": "ev066"
+  },
+  {
+   "org": "서울AI재단",
+   "title": "말하면척척 신규 가입·친구 추천 이벤트",
+   "reward": "커피 기프티콘 5,000원 (선착순 1,000명) + 추천 기프티콘 1만원 (200명)",
+   "deadline": "2026-12-20",
+   "announce": "발표 12/24",
+   "type": "quiz",
+   "login": "yes",
+   "loginLabel": "앱 가입 필요",
+   "method": "안드로이드 앱 설치·신규 회원가입",
+   "minutes": 5,
+   "url": "https://mediahub.seoul.go.kr/missions/2000320",
+   "added": "2026-12-20",
+   "id": "ev067"
   },
   {
    "org": "서울교통공사",
@@ -1088,7 +1025,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/ILvbAn4zlZu",
    "added": "",
-   "id": "ev072"
+   "id": "ev068"
   },
   {
    "org": "서울교통공사",
@@ -1102,8 +1039,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/seoulmetro01/224492734804",
-   "added": "2026-12-19",
-   "id": "ev073"
+   "added": "2026-12-20",
+   "id": "ev069"
   },
   {
    "org": "서울노동권익센터",
@@ -1117,8 +1054,23 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgWFfbHhfmT/",
-   "added": "2026-12-19",
-   "id": "ev074"
+   "added": "2026-12-20",
+   "id": "ev070"
+  },
+  {
+   "org": "서울청년센터 광진",
+   "title": "2026년 하반기 서울청년센터 광진 수요조사(2027 수요조사)",
+   "reward": "GS25 모바일 상품권 3,000원권 (300명)",
+   "deadline": "2026-12-20",
+   "announce": "",
+   "type": "quiz",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "구글폼 약 2분",
+   "minutes": 2,
+   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform?fbzx=-8942962556356238856",
+   "added": "2026-12-13",
+   "id": "ev071"
   },
   {
    "org": "서울청년센터 광진",
@@ -1132,8 +1084,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgomumbuOLp/",
-   "added": "2026-12-19",
-   "id": "ev075"
+   "added": "2026-12-20",
+   "id": "ev072"
   },
   {
    "org": "서울특별시 서초구",
@@ -1148,7 +1100,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.seocho.go.kr/site/seocho/ex/poll/PollUserFForm.do?searchType=S&plIdx=PL00000250",
    "added": "2026-12-18",
-   "id": "ev076"
+   "id": "ev073"
   },
   {
    "org": "서울특별시 중구",
@@ -1163,22 +1115,22 @@ window.KKAEAL_DATA = {
    "minutes": 8,
    "url": "https://form.naver.com/response/LAkb7Ymy3v9",
    "added": "2026-12-18",
-   "id": "ev077"
+   "id": "ev074"
   },
   {
-   "org": "서점ON 만족도",
-   "title": "설문조사",
-   "reward": "다이소 5,000원 상당 100명",
+   "org": "서울특별시 중구",
+   "title": "충무로프렌즈 이순신·고복희 삼행시 짓기 이벤트",
+   "reward": "투썸플레이스 아메리카노 (500명)",
    "deadline": "2026-12-20",
    "announce": "",
    "type": "quiz",
    "login": "no",
    "loginLabel": "로그인 없이",
-   "method": "구글폼",
-   "minutes": 4,
-   "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/formResponse",
-   "added": "2026-12-13",
-   "id": "ev078"
+   "method": "네이버폼 삼행시 + 이름·연락처",
+   "minutes": 3,
+   "url": "https://form.naver.com/response/4WIzE1Ik6q0",
+   "added": "2026-12-20",
+   "id": "ev075"
   },
   {
    "org": "서천군",
@@ -1192,8 +1144,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/seocheon.korea/",
-   "added": "2026-12-19",
-   "id": "ev079"
+   "added": "2026-12-20",
+   "id": "ev076"
   },
   {
    "org": "성남시의회",
@@ -1207,8 +1159,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/sncouncil/224508620402",
-   "added": "2026-12-19",
-   "id": "ev080"
+   "added": "2026-12-20",
+   "id": "ev077"
   },
   {
    "org": "성평등가족부",
@@ -1223,7 +1175,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://forms.gle/qBqAYrDdLrEm7ANK9",
    "added": "",
-   "id": "ev081"
+   "id": "ev078"
   },
   {
    "org": "성평등가족부",
@@ -1238,7 +1190,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.mogef.go.kr/cp/ocp/cp_ocp_s001d.do",
    "added": "2026-12-13",
-   "id": "ev082"
+   "id": "ev079"
   },
   {
    "org": "세종사이버대학교",
@@ -1253,7 +1205,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://www.sjcu.ac.kr/aispark/main/index.asp",
    "added": "2026-12-15",
-   "id": "ev083"
+   "id": "ev080"
   },
   {
    "org": "세종사이버대학교",
@@ -1268,7 +1220,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=W6xLem1886U",
    "added": "2026-12-19",
-   "id": "ev084"
+   "id": "ev081"
   },
   {
    "org": "세종사이버대학교",
@@ -1283,7 +1235,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=P37Ve0XM_gc",
    "added": "2026-12-19",
-   "id": "ev085"
+   "id": "ev082"
   },
   {
    "org": "수원이",
@@ -1297,8 +1249,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgG1k-CH1z6/",
-   "added": "2026-12-19",
-   "id": "ev086"
+   "added": "2026-12-20",
+   "id": "ev083"
   },
   {
    "org": "안성시 청년",
@@ -1313,7 +1265,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6TZH3s69L/",
    "added": "2026-12-19",
-   "id": "ev087"
+   "id": "ev084"
   },
   {
    "org": "알바천국 X 카카오뱅크",
@@ -1328,7 +1280,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://event.alba.co.kr/event/722",
    "added": "2026-12-13",
-   "id": "ev088"
+   "id": "ev085"
   },
   {
    "org": "양주시",
@@ -1342,8 +1294,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/yangju_familycenter/",
-   "added": "2026-12-19",
-   "id": "ev089"
+   "added": "2026-12-20",
+   "id": "ev086"
   },
   {
    "org": "양평군",
@@ -1357,8 +1309,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgrROL0zOM-/",
-   "added": "2026-12-19",
-   "id": "ev090"
+   "added": "2026-12-20",
+   "id": "ev087"
   },
   {
    "org": "어식백세",
@@ -1372,8 +1324,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/korfish01/224494301743",
-   "added": "2026-12-19",
-   "id": "ev091"
+   "added": "2026-12-20",
+   "id": "ev088"
   },
   {
    "org": "에히메현",
@@ -1387,8 +1339,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgWxGthvpxb/",
-   "added": "2026-12-19",
-   "id": "ev092"
+   "added": "2026-12-20",
+   "id": "ev089"
   },
   {
    "org": "연구개발특구진흥재단",
@@ -1402,8 +1354,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DfyHy3sD28Y/",
-   "added": "2026-12-19",
-   "id": "ev093"
+   "added": "2026-12-20",
+   "id": "ev090"
   },
   {
    "org": "용인시 청년e랑",
@@ -1418,7 +1370,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://www.instagram.com/p/Dg7BgISpjT5/",
    "added": "2026-12-19",
-   "id": "ev094"
+   "id": "ev091"
   },
   {
    "org": "우체국쇼핑",
@@ -1432,8 +1384,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/wcgsp/224504253935",
-   "added": "2026-12-19",
-   "id": "ev095"
+   "added": "2026-12-20",
+   "id": "ev092"
   },
   {
    "org": "울산광역시",
@@ -1447,8 +1399,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/ulsan_nuri/224511405924",
-   "added": "2026-12-19",
-   "id": "ev096"
+   "added": "2026-12-20",
+   "id": "ev093"
   },
   {
    "org": "웅진씽크빅",
@@ -1463,7 +1415,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6ytJQkkIN/",
    "added": "2026-12-19",
-   "id": "ev097"
+   "id": "ev094"
   },
   {
    "org": "의성군",
@@ -1477,8 +1429,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgodFNYP11w/",
-   "added": "2026-12-19",
-   "id": "ev098"
+   "added": "2026-12-20",
+   "id": "ev095"
   },
   {
    "org": "인천관광공사",
@@ -1493,7 +1445,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.instagram.com/p/Dgg50b_tQJg",
    "added": "2026-12-13",
-   "id": "ev099"
+   "id": "ev096"
   },
   {
    "org": "인천광역시의회",
@@ -1508,7 +1460,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/KRqtEgoJqgw",
    "added": "2026-12-13",
-   "id": "ev100"
+   "id": "ev097"
   },
   {
    "org": "인천광역시의회",
@@ -1523,7 +1475,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgtuwwdMnGz/",
    "added": "2026-12-13",
-   "id": "ev101"
+   "id": "ev098"
   },
   {
    "org": "인천교통공사",
@@ -1538,7 +1490,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/K4liT8zzC51",
    "added": "2026-12-13",
-   "id": "ev102"
+   "id": "ev099"
   },
   {
    "org": "인천교통공사",
@@ -1553,7 +1505,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgycCpaBSPO/",
    "added": "2026-12-19",
-   "id": "ev103"
+   "id": "ev100"
   },
   {
    "org": "재정경제부",
@@ -1568,7 +1520,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/mofe_korea/224515515499",
    "added": "2026-12-19",
-   "id": "ev104"
+   "id": "ev101"
   },
   {
    "org": "전남광주통합특별시",
@@ -1582,8 +1534,23 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/jeonnam-gwangju-city/224484426077",
-   "added": "2026-12-19",
-   "id": "ev105"
+   "added": "2026-12-20",
+   "id": "ev102"
+  },
+  {
+   "org": "전남문화재단",
+   "title": "전남문화재단 SNS 구독 & 설문조사 이벤트",
+   "reward": "네이버페이 1만원권 (100명)",
+   "deadline": "2026-12-20",
+   "announce": "",
+   "type": "sns",
+   "login": "yes",
+   "loginLabel": "인스타그램 계정",
+   "method": "인스타그램 구독 + 설문 응답",
+   "minutes": 4,
+   "url": "https://www.instagram.com/p/Dg6RoBtEmQD/",
+   "added": "2026-12-20",
+   "id": "ev103"
   },
   {
    "org": "정관장",
@@ -1597,8 +1564,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://www.jungkwanjang.co.kr/news-event/events.do",
-   "added": "2026-12-19",
-   "id": "ev106"
+   "added": "2026-12-20",
+   "id": "ev104"
   },
   {
    "org": "정보통신정책연구원(KISDI)",
@@ -1613,7 +1580,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://www.kisdi.re.kr/bbs/view.do?key=m2101113055944&bbsSn=115246",
    "added": "2026-12-15",
-   "id": "ev107"
+   "id": "ev105"
   },
   {
    "org": "주최 미확인",
@@ -1628,7 +1595,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdIvNcy4cWzKbQ2arJKsKiT1SoMTA5BWM5B-rzerEYkbArwhQ/viewform",
    "added": "2026-12-13",
-   "id": "ev108"
+   "id": "ev106"
   },
   {
    "org": "주최 미확인",
@@ -1643,7 +1610,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScsPORw5jOQpU-550RnYmsZPq7d8dQxYnexRyBFoxMiyy3XjQ/viewform?fbzx=1023418245811925013",
    "added": "2026-12-13",
-   "id": "ev109"
+   "id": "ev107"
   },
   {
    "org": "주최 미확인",
@@ -1658,7 +1625,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc51Z5hKoo-V91X-IIIMLtzxcB3a8NHiPCa_t75WMttOJDPHA/viewform?fbzx=4692544757759187055",
    "added": "2026-12-13",
-   "id": "ev110"
+   "id": "ev108"
   },
   {
    "org": "주최 미확인",
@@ -1673,7 +1640,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://forms.gle/ZaUJdXnJFSnS8FQKA",
    "added": "2026-12-13",
-   "id": "ev111"
+   "id": "ev109"
   },
   {
    "org": "주최 미확인",
@@ -1688,22 +1655,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeVzWqwR_9O8xfRAh4SFOA7FMWEg2QGO7jH2JaQkglrbQtlsA/viewform?fbzx=-4965328162645082947",
    "added": "2026-12-13",
-   "id": "ev112"
-  },
-  {
-   "org": "주최 미확인",
-   "title": "서울청년센터 광진 공간 이용자 의견 설문 이벤트",
-   "reward": "편의점 상품권 추첨 경품",
-   "deadline": "2026-12-20",
-   "announce": "",
-   "type": "quiz",
-   "login": "no",
-   "loginLabel": "로그인 없이",
-   "method": "구글폼",
-   "minutes": 2,
-   "url": "https://docs.google.com/forms/d/e/1FAIpQLSdw1MO8UU1xZbDE5AbsFvyz7ybyQtkCpvOvVpexszvQLqPmBQ/viewform?fbzx=-8942962556356238856",
-   "added": "2026-12-13",
-   "id": "ev113"
+   "id": "ev110"
   },
   {
    "org": "주최 미확인",
@@ -1718,7 +1670,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://kor.galaxiametaverse.com/moneyclub-event-2611?utm_source=galaxiabox&utm_medium=banner&utm_campaign=moneyclub_event_2611",
    "added": "2026-12-13",
-   "id": "ev114"
+   "id": "ev111"
   },
   {
    "org": "주최 미확인",
@@ -1733,7 +1685,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://moaform.com/q/ggMoV0",
    "added": "2026-12-13",
-   "id": "ev115"
+   "id": "ev112"
   },
   {
    "org": "주최 미확인",
@@ -1748,7 +1700,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://naver.me/GXFrKoBP",
    "added": "2026-12-13",
-   "id": "ev116"
+   "id": "ev113"
   },
   {
    "org": "주최 미확인",
@@ -1763,7 +1715,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdW8lknoK1f_QI-dXixYcrGBynTn0U5dSN-knnHc-1Qi7ZjIw/viewform?fbzx=1723722605047689082",
    "added": "2026-12-13",
-   "id": "ev117"
+   "id": "ev114"
   },
   {
    "org": "주최 미확인",
@@ -1778,7 +1730,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeo82craizMOCtQS21Vx37ewcH2zdgXcuqIfHuTItg6TfPUgw/viewform?fbzx=2407247390067711753",
    "added": "2026-12-13",
-   "id": "ev118"
+   "id": "ev115"
   },
   {
    "org": "지방시대위원회",
@@ -1793,7 +1745,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://forms.gle/y8seVd2prmHmaRTo9",
    "added": "",
-   "id": "ev119"
+   "id": "ev116"
   },
   {
    "org": "창원관광",
@@ -1807,8 +1759,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgZN9kqiafb/",
-   "added": "2026-12-19",
-   "id": "ev120"
+   "added": "2026-12-20",
+   "id": "ev117"
   },
   {
    "org": "청송군",
@@ -1823,7 +1775,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgobGnWpYfV/",
    "added": "2026-12-13",
-   "id": "ev121"
+   "id": "ev118"
   },
   {
    "org": "충남문화관광재단",
@@ -1837,8 +1789,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/cnctf_official/224498262948",
-   "added": "2026-12-19",
-   "id": "ev122"
+   "added": "2026-12-20",
+   "id": "ev119"
   },
   {
    "org": "충남사회적경제지원센터",
@@ -1852,8 +1804,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgwQn9bgIE1/",
-   "added": "2026-12-19",
-   "id": "ev123"
+   "added": "2026-12-20",
+   "id": "ev120"
   },
   {
    "org": "충남평생교육진흥원",
@@ -1868,7 +1820,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgo771Cjz-S/",
    "added": "2026-12-13",
-   "id": "ev124"
+   "id": "ev121"
   },
   {
    "org": "충남평생교육진흥원",
@@ -1883,7 +1835,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://blog.naver.com/cile2018/224507412566",
    "added": "2026-12-16",
-   "id": "ev125"
+   "id": "ev122"
   },
   {
    "org": "충청북도(충북나드리)",
@@ -1898,7 +1850,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/1PveSPNEAyY",
    "added": "",
-   "id": "ev126"
+   "id": "ev123"
   },
   {
    "org": "코레일 대구본부",
@@ -1912,8 +1864,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgv2LGAk1sS/",
-   "added": "2026-12-19",
-   "id": "ev127"
+   "added": "2026-12-20",
+   "id": "ev124"
   },
   {
    "org": "쿡에버",
@@ -1927,8 +1879,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgd5iz-ClCa/",
-   "added": "2026-12-19",
-   "id": "ev128"
+   "added": "2026-12-20",
+   "id": "ev125"
   },
   {
    "org": "투다리",
@@ -1942,8 +1894,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgwSL3MSrNg/",
-   "added": "2026-12-19",
-   "id": "ev129"
+   "added": "2026-12-20",
+   "id": "ev126"
   },
   {
    "org": "평택보건소",
@@ -1958,7 +1910,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/1u1DMUGeT0IahIqojxt0N7Nxww7zmHhAjxa_I-yA5xv8/viewform",
    "added": "",
-   "id": "ev130"
+   "id": "ev127"
   },
   {
    "org": "프렐린",
@@ -1972,8 +1924,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgwrMnrEZr_/",
-   "added": "2026-12-19",
-   "id": "ev131"
+   "added": "2026-12-20",
+   "id": "ev128"
   },
   {
    "org": "프뢰벨",
@@ -1987,8 +1939,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/froebel_official/",
-   "added": "2026-12-19",
-   "id": "ev132"
+   "added": "2026-12-20",
+   "id": "ev129"
   },
   {
    "org": "한국건강가정진흥원 가족친화지원센터",
@@ -2003,7 +1955,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://naver.me/xPYos8hV",
    "added": "2026-12-19",
-   "id": "ev133"
+   "id": "ev130"
   },
   {
    "org": "한국공예·디자인문화진흥원",
@@ -2018,7 +1970,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://publicdesign.kr/brd/board/767/L/menu/1157/?bbIdx=1360&brdType=R",
    "added": "2026-12-15",
-   "id": "ev134"
+   "id": "ev131"
   },
   {
    "org": "한국교통안전공단",
@@ -2033,7 +1985,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://forms.gle/AYVrmojXWCR1jXyDA",
    "added": "",
-   "id": "ev135"
+   "id": "ev132"
   },
   {
    "org": "한국교통안전공단",
@@ -2048,7 +2000,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.instagram.com/p/DgbN4vihy8p",
    "added": "2026-12-13",
-   "id": "ev136"
+   "id": "ev133"
   },
   {
    "org": "한국농어촌공사",
@@ -2063,7 +2015,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.instagram.com/p/DgY37_MH44z",
    "added": "2026-12-13",
-   "id": "ev137"
+   "id": "ev134"
   },
   {
    "org": "한국도로교통공단",
@@ -2078,7 +2030,22 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6QRwmh4VX/",
    "added": "2026-12-19",
-   "id": "ev138"
+   "id": "ev135"
+  },
+  {
+   "org": "한국문화예술교육진흥원",
+   "title": "인문360 카카오 채널 구독 이벤트",
+   "reward": "문화상품권 기프티카드 (10명)",
+   "deadline": "2026-12-20",
+   "announce": "",
+   "type": "sns",
+   "login": "yes",
+   "loginLabel": "카카오톡 채널",
+   "method": "인문360 카카오 플러스 친구 추가 후 '구독 이벤트' 응답",
+   "minutes": 2,
+   "url": "https://pf.kakao.com/_dGgYu",
+   "added": "2026-12-20",
+   "id": "ev136"
   },
   {
    "org": "한국산림복지진흥원",
@@ -2092,8 +2059,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/k-fowi/224508585595",
-   "added": "2026-12-19",
-   "id": "ev139"
+   "added": "2026-12-20",
+   "id": "ev137"
   },
   {
    "org": "한국서점연합회",
@@ -2108,7 +2075,22 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.instagram.com/p/DgglPLKD4A5",
    "added": "2026-12-13",
-   "id": "ev140"
+   "id": "ev138"
+  },
+  {
+   "org": "한국서점연합회(서점ON)",
+   "title": "서점ON 2026 서비스 이용자(일반회원) 만족도 조사",
+   "reward": "다이소 모바일 상품권 5,000원권 (100명)",
+   "deadline": "2026-12-20",
+   "announce": "",
+   "type": "quiz",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "구글폼",
+   "minutes": 4,
+   "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSextsK-IyWnNwUEPnyl4WN-xvSpbR5g2QPeaGyZHaxthWstCg/formResponse",
+   "added": "2026-12-13",
+   "id": "ev139"
   },
   {
    "org": "한국우편사업진흥원 (우체국쇼핑)",
@@ -2123,7 +2105,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=a8d4cb77f0d147daa1d104cc8f253916",
    "added": "2026-12-13",
-   "id": "ev141"
+   "id": "ev140"
   },
   {
    "org": "한국은행",
@@ -2137,8 +2119,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgtRPiruwiL/",
-   "added": "2026-12-19",
-   "id": "ev142"
+   "added": "2026-12-20",
+   "id": "ev141"
   },
   {
    "org": "한국은행",
@@ -2153,7 +2135,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgtRPiruwiL/",
    "added": "2026-12-19",
-   "id": "ev143"
+   "id": "ev142"
   },
   {
    "org": "한국의료기기안전정보원",
@@ -2168,7 +2150,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/nids_md/224515966117",
    "added": "2026-12-19",
-   "id": "ev144"
+   "id": "ev143"
   },
   {
    "org": "한국잡월드",
@@ -2183,7 +2165,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://forms.gle/MuyzeYMAJNfoFamU7",
    "added": "",
-   "id": "ev145"
+   "id": "ev144"
   },
   {
    "org": "한국장애인개발원",
@@ -2197,8 +2179,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DghH0D0jwSA/",
-   "added": "2026-12-19",
-   "id": "ev146"
+   "added": "2026-12-20",
+   "id": "ev145"
   },
   {
    "org": "한국장애인문화예술원",
@@ -2213,7 +2195,7 @@ window.KKAEAL_DATA = {
    "minutes": 7,
    "url": "https://moaform.com/q/mqPDbZ",
    "added": "2026-12-18",
-   "id": "ev147"
+   "id": "ev146"
   },
   {
    "org": "한국토지주택공사",
@@ -2227,8 +2209,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/bloglh/224510088800",
-   "added": "2026-12-19",
-   "id": "ev148"
+   "added": "2026-12-20",
+   "id": "ev147"
   },
   {
    "org": "한국호야렌즈",
@@ -2242,8 +2224,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Df6f3hrkR19/",
-   "added": "2026-12-19",
-   "id": "ev149"
+   "added": "2026-12-20",
+   "id": "ev148"
   },
   {
    "org": "해양에너지",
@@ -2258,7 +2240,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgZiOvHBu63/",
    "added": "",
-   "id": "ev150"
+   "id": "ev149"
   },
   {
    "org": "해양에너지",
@@ -2272,8 +2254,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/reel/DgZiOvHBu63/",
-   "added": "2026-12-19",
-   "id": "ev151"
+   "added": "2026-12-20",
+   "id": "ev150"
   },
   {
    "org": "해양환경공단",
@@ -2287,8 +2269,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/koempr/224511358810",
-   "added": "2026-12-19",
-   "id": "ev152"
+   "added": "2026-12-20",
+   "id": "ev151"
   },
   {
    "org": "해커스경찰",
@@ -2302,8 +2284,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/sting248/224481908629",
-   "added": "2026-12-19",
-   "id": "ev153"
+   "added": "2026-12-20",
+   "id": "ev152"
   },
   {
    "org": "행정안전부 · 다음",
@@ -2318,7 +2300,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://campaign.daum-kg.net/2026sse/",
    "added": "2026-12-18",
-   "id": "ev154"
+   "id": "ev153"
   },
   {
    "org": "현대자동차 × 롯데렌터카 G car",
@@ -2333,7 +2315,7 @@ window.KKAEAL_DATA = {
    "minutes": 10,
    "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-avante-free-test-drive-pass-2612",
    "added": "2026-12-13",
-   "id": "ev155"
+   "id": "ev154"
   },
   {
    "org": "호텔패스",
@@ -2347,8 +2329,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgbhVRPj8Oa/",
-   "added": "2026-12-19",
-   "id": "ev156"
+   "added": "2026-12-20",
+   "id": "ev155"
   },
   {
    "org": "휴롬",
@@ -2362,8 +2344,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgtFJTMtg3O/",
-   "added": "2026-12-19",
-   "id": "ev157"
+   "added": "2026-12-20",
+   "id": "ev156"
   },
   {
    "org": "JB금융그룹",
@@ -2378,7 +2360,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg7FPnTQU1i",
    "added": "2026-12-15",
-   "id": "ev158"
+   "id": "ev157"
   },
   {
    "org": "경기도",
@@ -2393,7 +2375,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.gg.go.kr/myggd_hot/user/event26.do",
    "added": "",
-   "id": "ev159"
+   "id": "ev158"
   },
   {
    "org": "경기도",
@@ -2407,8 +2389,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/gyeonggi_gov/224498383493",
-   "added": "2026-12-19",
-   "id": "ev160"
+   "added": "2026-12-20",
+   "id": "ev159"
   },
   {
    "org": "경기도농수산진흥원",
@@ -2423,7 +2405,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSf9y29lrsF2QpPkBiu3j5f0kwpPaRRD6vOjMYAcI4tF80yqEg/viewform",
    "added": "2026-12-18",
-   "id": "ev161"
+   "id": "ev160"
   },
   {
    "org": "교육부 · EBS 함께학교",
@@ -2438,7 +2420,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://forms.gle/SUYaGLNx97i1nQwBA",
    "added": "2026-12-18",
-   "id": "ev162"
+   "id": "ev161"
   },
   {
    "org": "교육부 재외교육기관포털",
@@ -2453,7 +2435,7 @@ window.KKAEAL_DATA = {
    "minutes": 7,
    "url": "https://forms.gle/7E2p7QyroFnoGQvT9",
    "added": "2026-12-18",
-   "id": "ev163"
+   "id": "ev162"
   },
   {
    "org": "국립중앙도서관",
@@ -2468,7 +2450,7 @@ window.KKAEAL_DATA = {
    "minutes": 10,
    "url": "https://forms.gle/cV9t8FCJhVwjMgQj8",
    "added": "2026-12-19",
-   "id": "ev164"
+   "id": "ev163"
   },
   {
    "org": "나비닭",
@@ -2482,8 +2464,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgoHBwEk5XY/",
-   "added": "2026-12-19",
-   "id": "ev165"
+   "added": "2026-12-20",
+   "id": "ev164"
   },
   {
    "org": "남원",
@@ -2498,7 +2480,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://docs.google.com/forms/u/0/d/e/1FAIpQLSfBu5zyvQTdu1umH9byqRknjWbYyJOuUHhq6Mm-Q6PMef2qoA/formResponse",
    "added": "2026-12-13",
-   "id": "ev166"
+   "id": "ev165"
   },
   {
    "org": "남원시",
@@ -2512,8 +2494,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/goodnamwon/224498577055",
-   "added": "2026-12-19",
-   "id": "ev167"
+   "added": "2026-12-20",
+   "id": "ev166"
   },
   {
    "org": "남원시",
@@ -2527,8 +2509,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/goodnamwon/224512223790",
-   "added": "2026-12-19",
-   "id": "ev168"
+   "added": "2026-12-20",
+   "id": "ev167"
   },
   {
    "org": "대구광역시 교육청",
@@ -2542,8 +2524,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgrZ7Egnybm/",
-   "added": "2026-12-19",
-   "id": "ev169"
+   "added": "2026-12-20",
+   "id": "ev168"
   },
   {
    "org": "물자연그리고사람",
@@ -2558,7 +2540,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/kwater_magazine/224500043674",
    "added": "2026-12-19",
-   "id": "ev170"
+   "id": "ev169"
   },
   {
    "org": "부산영어방송 (BeFM)",
@@ -2573,7 +2555,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSevGmzGUZfY7jrhma-7IF3nOha7YJpZ1MGTUp_BwIatFcnBTw/viewform",
    "added": "2026-12-18",
-   "id": "ev171"
+   "id": "ev170"
   },
   {
    "org": "산업교육연구소",
@@ -2588,7 +2570,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.kiei.com/education/schedule_view?t=schedule_01&num=&esn=1196",
    "added": "2026-12-13",
-   "id": "ev172"
+   "id": "ev171"
   },
   {
    "org": "서울특별시 서대문구",
@@ -2602,8 +2584,8 @@ window.KKAEAL_DATA = {
    "method": "유튜브",
    "minutes": 2,
    "url": "https://www.youtube.com/watch?v=oQboTqwNVqg",
-   "added": "2026-12-19",
-   "id": "ev173"
+   "added": "2026-12-20",
+   "id": "ev172"
   },
   {
    "org": "서울특별시 정원도시국",
@@ -2618,7 +2600,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/IA1tV0IbRxU",
    "added": "",
-   "id": "ev174"
+   "id": "ev173"
   },
   {
    "org": "써마지",
@@ -2632,8 +2614,8 @@ window.KKAEAL_DATA = {
    "method": "유튜브",
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=XH0MNv7fbhg",
-   "added": "2026-12-19",
-   "id": "ev175"
+   "added": "2026-12-20",
+   "id": "ev174"
   },
   {
    "org": "용인시 조아용TV",
@@ -2648,7 +2630,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=fEbivPlXakE",
    "added": "2026-12-19",
-   "id": "ev176"
+   "id": "ev175"
   },
   {
    "org": "울산광역시 울주군",
@@ -2662,8 +2644,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgpEsCREjS9/",
-   "added": "2026-12-19",
-   "id": "ev177"
+   "added": "2026-12-20",
+   "id": "ev176"
   },
   {
    "org": "인천도시공사",
@@ -2677,8 +2659,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgoQ8JrGY-K/",
-   "added": "2026-12-19",
-   "id": "ev178"
+   "added": "2026-12-20",
+   "id": "ev177"
   },
   {
    "org": "자담치킨",
@@ -2693,7 +2675,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dg9koaqAJsy/",
    "added": "2026-12-16",
-   "id": "ev179"
+   "id": "ev178"
   },
   {
    "org": "장수돌침대",
@@ -2707,8 +2689,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/jangsoodol_official/",
-   "added": "2026-12-19",
-   "id": "ev180"
+   "added": "2026-12-20",
+   "id": "ev179"
   },
   {
    "org": "전통시장육성재단",
@@ -2722,8 +2704,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgoXKjnE-TC/",
-   "added": "2026-12-19",
-   "id": "ev181"
+   "added": "2026-12-20",
+   "id": "ev180"
   },
   {
    "org": "정원도시 서울",
@@ -2737,8 +2719,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://parks.seoul.go.kr/healinggarden/list.do?key=2609110002",
-   "added": "2026-12-19",
-   "id": "ev182"
+   "added": "2026-12-20",
+   "id": "ev181"
   },
   {
    "org": "주최 미확인",
@@ -2753,7 +2735,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeJeCvItLe2e84-L-1ZJRR6XsyDR6tLZBBoAOO_Y_wXcShyKA/viewform?fbzx=-4474438380993583633",
    "added": "2026-12-13",
-   "id": "ev183"
+   "id": "ev182"
   },
   {
    "org": "주최 미확인",
@@ -2768,7 +2750,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSfFcv42jkpT_1tfNNpvexH_jhwuLymR94bBZ_iGCf9ujWDrNg/viewform?usp=send_form",
    "added": "2026-12-13",
-   "id": "ev184"
+   "id": "ev183"
   },
   {
    "org": "주최 미확인",
@@ -2783,7 +2765,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSc_zi7J_Lg_Kg5v2UCPvkKQgMfQmz_Yf6zvNFMhDle4_f143A/viewform?fbzx=4743209982321294658",
    "added": "2026-12-13",
-   "id": "ev185"
+   "id": "ev184"
   },
   {
    "org": "주최 미확인",
@@ -2798,7 +2780,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://forms.gle/pcnhPEvCL5RNvHuJ7",
    "added": "2026-12-13",
-   "id": "ev186"
+   "id": "ev185"
   },
   {
    "org": "통계청",
@@ -2813,7 +2795,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.mediastat.or.kr/kor/event/EventPage.html",
    "added": "",
-   "id": "ev187"
+   "id": "ev186"
   },
   {
    "org": "한국건강가정진흥원",
@@ -2828,7 +2810,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://forms.gle/pa4QU1EJc1RRc55D7",
    "added": "2026-12-19",
-   "id": "ev188"
+   "id": "ev187"
   },
   {
    "org": "한국국제보건의료재단",
@@ -2842,8 +2824,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgquZqrvofZ/",
-   "added": "2026-12-19",
-   "id": "ev189"
+   "added": "2026-12-20",
+   "id": "ev188"
   },
   {
    "org": "한국도로공사",
@@ -2857,8 +2839,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgcFzcBPCxu/",
-   "added": "2026-12-19",
-   "id": "ev190"
+   "added": "2026-12-20",
+   "id": "ev189"
   },
   {
    "org": "한국수산회",
@@ -2873,7 +2855,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://form.naver.com/response/Ef8ra5T0wH",
    "added": "2026-12-18",
-   "id": "ev191"
+   "id": "ev190"
   },
   {
    "org": "한국장애인고용공단",
@@ -2888,7 +2870,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/5ICuoJLc9MS",
    "added": "2026-12-09",
-   "id": "ev192"
+   "id": "ev191"
   },
   {
    "org": "한국체육산업개발 분당올림픽스포츠센터",
@@ -2903,7 +2885,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/JP2bBVAwEOb",
    "added": "",
-   "id": "ev193"
+   "id": "ev192"
   },
   {
    "org": "한일전기",
@@ -2917,8 +2899,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/hanil_kr/",
-   "added": "2026-12-19",
-   "id": "ev194"
+   "added": "2026-12-20",
+   "id": "ev193"
   },
   {
    "org": "한화리조트 설악 워터피아",
@@ -2933,7 +2915,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg7H9JZsxcs",
    "added": "2026-12-15",
-   "id": "ev195"
+   "id": "ev194"
   },
   {
    "org": "핫둘핫둘서울",
@@ -2947,8 +2929,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/hot2hot2seoul/224511410147",
-   "added": "2026-12-19",
-   "id": "ev196"
+   "added": "2026-12-20",
+   "id": "ev195"
   },
   {
    "org": "핫둘핫둘서울",
@@ -2963,7 +2945,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeJeCvItLe2e84-L-1ZJRR6XsyDR6tLZBBoAOO_Y_wXcShyKA/viewform",
    "added": "2026-12-16",
-   "id": "ev197"
+   "id": "ev196"
   },
   {
    "org": "현대자동차",
@@ -2978,7 +2960,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://www.hyundai.com/kr/ko/event/event-hyundai-roulette-2611-event",
    "added": "2026-12-13",
-   "id": "ev198"
+   "id": "ev197"
   },
   {
    "org": "CU편의점",
@@ -2992,8 +2974,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgZEqultKTG/",
-   "added": "2026-12-19",
-   "id": "ev199"
+   "added": "2026-12-20",
+   "id": "ev198"
   },
   {
    "org": "GS25",
@@ -3007,8 +2989,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DguXnOHqWUT/",
-   "added": "2026-12-19",
-   "id": "ev200"
+   "added": "2026-12-20",
+   "id": "ev199"
   },
   {
    "org": "KNCAP × 기아",
@@ -3023,7 +3005,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://newsletter1.cafe24.com/kncap/",
    "added": "2026-12-16",
-   "id": "ev201"
+   "id": "ev200"
   },
   {
    "org": "Vast",
@@ -3041,7 +3023,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "Worldwide (13+)",
    "caution": "이메일 인증만 하면 응모 완료, 뉴스레터 구독 없음. 마감 12/21 15:50 UTC = 12/22 00:50 KST",
-   "id": "ev202"
+   "id": "ev201"
   },
   {
    "org": "가톨릭꽃동네대학교(교육부 후원)",
@@ -3056,7 +3038,7 @@ window.KKAEAL_DATA = {
    "minutes": 60,
    "url": "https://www.kkot.ac.kr/base/board/read?boardManagementNo=1261&boardNo=26640&menuLevel=3&menuNo=60",
    "added": "2026-12-18",
-   "id": "ev203"
+   "id": "ev202"
   },
   {
    "org": "경기도자원봉사센터",
@@ -3071,7 +3053,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/DhCvwDaklB4/",
    "added": "2026-12-19",
-   "id": "ev204"
+   "id": "ev203"
   },
   {
    "org": "국가보훈부",
@@ -3086,7 +3068,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://culture.mpva.go.kr/actv/cult/198",
    "added": "2026-12-18",
-   "id": "ev205"
+   "id": "ev204"
   },
   {
    "org": "국가유산돌봄",
@@ -3101,7 +3083,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgeP6m3hEqG/",
    "added": "2026-12-13",
-   "id": "ev206"
+   "id": "ev205"
   },
   {
    "org": "국가유산돌봄",
@@ -3115,8 +3097,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/khs_dolbom/224502576266",
-   "added": "2026-12-19",
-   "id": "ev207"
+   "added": "2026-12-20",
+   "id": "ev206"
   },
   {
    "org": "국립민속박물관",
@@ -3131,7 +3113,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/tnfmk/224519096868",
    "added": "2026-12-19",
-   "id": "ev208"
+   "id": "ev207"
   },
   {
    "org": "독립기념관",
@@ -3146,7 +3128,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://form.naver.com/response/BYiOG26JTJ9",
    "added": "2026-12-19",
-   "id": "ev209"
+   "id": "ev208"
   },
   {
    "org": "문화포털",
@@ -3160,8 +3142,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/kcis_/224509802844",
-   "added": "2026-12-19",
-   "id": "ev210"
+   "added": "2026-12-20",
+   "id": "ev209"
   },
   {
    "org": "밀양시",
@@ -3175,7 +3157,22 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgquY2xH0CY/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
+   "id": "ev210"
+  },
+  {
+   "org": "보건복지부·한국건강증진개발원",
+   "title": "제16차 미래 건강전략 포럼 사전등록 이벤트",
+   "reward": "태블릿PC 1명 · 디지털 혈압계 1명 · 기프트카드 1만원권 5명 · 커피쿠폰 50명",
+   "deadline": "2026-12-22",
+   "announce": "",
+   "type": "survey",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "모아폼 사전등록 신청 (약 2분)",
+   "minutes": 2,
+   "url": "https://answer.moaform.com/answers/MPx30D",
+   "added": "2026-12-20",
    "id": "ev211"
   },
   {
@@ -3205,7 +3202,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/suncheonsi/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev213"
   },
   {
@@ -3220,7 +3217,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgei6gyNvr1/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev214"
   },
   {
@@ -3250,7 +3247,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/any_1st/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev216"
   },
   {
@@ -3280,7 +3277,7 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/yicf2012/224504228430",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev218"
   },
   {
@@ -3355,7 +3352,7 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/high1blog/224509973421",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev223"
   },
   {
@@ -3400,7 +3397,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgromY4kUTk",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev226"
   },
   {
@@ -3415,7 +3412,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgq4hthtSI6/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev227"
   },
   {
@@ -3526,7 +3523,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DguIL41BP2l/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev234"
   },
   {
@@ -3541,7 +3538,7 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DguIqdjkUlR/",
-   "added": "2026-12-19",
+   "added": "2026-12-20",
    "id": "ev235"
   },
   {
@@ -3560,6 +3557,36 @@ window.KKAEAL_DATA = {
    "id": "ev236"
   },
   {
+   "org": "한국소비자원",
+   "title": "2026년 KCA 혁신과제 국민 체감도 조사",
+   "reward": "디지털 온누리상품권 2만원권 (60명)",
+   "deadline": "2026-12-23",
+   "announce": "",
+   "type": "survey",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "네이버폼 5점 척도 39문항 약 10분",
+   "minutes": 10,
+   "url": "https://form.naver.com/response/78Jo0sCkMwQ",
+   "added": "2026-12-20",
+   "id": "ev237"
+  },
+  {
+   "org": "한국소비자원",
+   "title": "2026년 KCA 국정과제 국민체감도 설문조사",
+   "reward": "디지털 온누리상품권 2만원권 (50명)",
+   "deadline": "2026-12-23",
+   "announce": "",
+   "type": "survey",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "네이버폼 약 5~6분",
+   "minutes": 6,
+   "url": "https://form.naver.com/response/IT7o18tHJUg",
+   "added": "2026-12-20",
+   "id": "ev238"
+  },
+  {
    "org": "함소아",
    "title": "아이와의 추억 댓글로 올리브영 상품권 받자",
    "reward": "올리브영 1만원 교환권 (5명)",
@@ -3571,8 +3598,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/hamsoapharm/",
-   "added": "2026-12-19",
-   "id": "ev237"
+   "added": "2026-12-20",
+   "id": "ev239"
   },
   {
    "org": "행정안전부",
@@ -3586,8 +3613,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://www.epeople.go.kr/idea/mois/1AE-2612-0000113/detail.npaid",
-   "added": "2026-12-19",
-   "id": "ev238"
+   "added": "2026-12-20",
+   "id": "ev240"
   },
   {
    "org": "국가유산진흥원",
@@ -3602,7 +3629,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/DhFbs8vkVkB/",
    "added": "2026-12-19",
-   "id": "ev239"
+   "id": "ev241"
   },
   {
    "org": "국민체육진흥공단 경륜경정",
@@ -3616,8 +3643,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgypTh7GwTO/",
-   "added": "2026-12-19",
-   "id": "ev240"
+   "added": "2026-12-20",
+   "id": "ev242"
   },
   {
    "org": "기획예산처",
@@ -3632,7 +3659,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://mpb.opentest.kr/",
    "added": "2026-12-18",
-   "id": "ev241"
+   "id": "ev243"
   },
   {
    "org": "당진시",
@@ -3647,7 +3674,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.facebook.com/dangjin/posts/pfbid02xWkB2gGFaT3AW2wrSvH4HPtzpgjfCVhnAtFndxjbXT8KMud63H9ga8q3eeEx2VCDl",
    "added": "2026-12-15",
-   "id": "ev242"
+   "id": "ev244"
   },
   {
    "org": "루마버텍스(LLumar)",
@@ -3662,7 +3689,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://walla.my/a/YT",
    "added": "2026-12-18",
-   "id": "ev243"
+   "id": "ev245"
   },
   {
    "org": "부산광역시 동래구",
@@ -3676,8 +3703,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgwlDQCzCCl/",
-   "added": "2026-12-19",
-   "id": "ev244"
+   "added": "2026-12-20",
+   "id": "ev246"
   },
   {
    "org": "부산광역시(부산시보)",
@@ -3692,7 +3719,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.busan.go.kr/news/event/EVTView?event_gubun=SITE&prgcode=EVT_00000000001&srchIdx=1836",
    "added": "",
-   "id": "ev245"
+   "id": "ev247"
   },
   {
    "org": "사랑의장기기증운동본부",
@@ -3706,8 +3733,23 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/donororkr/",
-   "added": "2026-12-19",
-   "id": "ev246"
+   "added": "2026-12-20",
+   "id": "ev248"
+  },
+  {
+   "org": "서울주택도시개발공사(SH)",
+   "title": "SH 청렴일보 도전! 시민 팩트체커 퀴즈",
+   "reward": "커피 기프티콘 (100명)",
+   "deadline": "2026-12-24",
+   "announce": "",
+   "type": "quiz",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "네이버폼 청렴 퀴즈 3문항 + 정책투표 1문항",
+   "minutes": 3,
+   "url": "https://form.naver.com/response/IMG7wP92VsG",
+   "added": "2026-12-20",
+   "id": "ev249"
   },
   {
    "org": "수도권대기환경청",
@@ -3722,7 +3764,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/blueskymamo/224510905986",
    "added": "2026-12-19",
-   "id": "ev247"
+   "id": "ev250"
   },
   {
    "org": "용인시",
@@ -3736,8 +3778,8 @@ window.KKAEAL_DATA = {
    "method": "유튜브",
    "minutes": 2,
    "url": "https://www.youtube.com/watch?v=VmqOQ45cItM",
-   "added": "2026-12-19",
-   "id": "ev248"
+   "added": "2026-12-20",
+   "id": "ev251"
   },
   {
    "org": "용인시 조아용TV",
@@ -3752,7 +3794,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=VmqOQ45cItM",
    "added": "2026-12-19",
-   "id": "ev249"
+   "id": "ev252"
   },
   {
    "org": "유한킴벌리 우푸",
@@ -3766,8 +3808,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/yk-story/224491178710",
-   "added": "2026-12-19",
-   "id": "ev250"
+   "added": "2026-12-20",
+   "id": "ev253"
   },
   {
    "org": "중소벤처기업부",
@@ -3782,7 +3824,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://linkareer.com/activity/369474",
    "added": "2026-12-15",
-   "id": "ev251"
+   "id": "ev254"
   },
   {
    "org": "티끌하나",
@@ -3796,8 +3838,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgY5UfisXOh/",
-   "added": "2026-12-19",
-   "id": "ev252"
+   "added": "2026-12-20",
+   "id": "ev255"
   },
   {
    "org": "한국산림복지진흥원 국립산림치유…",
@@ -3811,8 +3853,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgMiSDlH0o6/",
-   "added": "2026-12-19",
-   "id": "ev253"
+   "added": "2026-12-20",
+   "id": "ev256"
   },
   {
    "org": "한국청소년상담복지개발원",
@@ -3826,8 +3868,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgtT--oThXz/",
-   "added": "2026-12-19",
-   "id": "ev254"
+   "added": "2026-12-20",
+   "id": "ev257"
   },
   {
    "org": "한국콘텐츠진흥원",
@@ -3842,7 +3884,7 @@ window.KKAEAL_DATA = {
    "minutes": 8,
    "url": "http://s.kric.com/enbioydh",
    "added": "2026-12-18",
-   "id": "ev255"
+   "id": "ev258"
   },
   {
    "org": "CUBOT",
@@ -3860,7 +3902,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "전 세계",
    "caution": "크리스마스 위시를 고르고 응모하면 됩니다. 원하는 기종 선택은 당첨 기종을 정하지 않습니다.",
-   "id": "ev256"
+   "id": "ev259"
   },
   {
    "org": "Dragon Blogger",
@@ -3878,7 +3920,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "Worldwide (16+)",
    "caution": "뉴스레터 구독이 당첨 조건 — 해지하면 무효. 한국은 Amazon 선택 권장",
-   "id": "ev257"
+   "id": "ev260"
   },
   {
    "org": "KTX매거진",
@@ -3892,8 +3934,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgXG1Laj5I0/",
-   "added": "2026-12-19",
-   "id": "ev258"
+   "added": "2026-12-20",
+   "id": "ev261"
   },
   {
    "org": "국민연금공단",
@@ -3908,7 +3950,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.npswebzine.kr/html/vol206/event-02.php",
    "added": "2026-12-18",
-   "id": "ev259"
+   "id": "ev262"
   },
   {
    "org": "국민연금공단",
@@ -3923,7 +3965,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://www.npswebzine.kr/html/vol206/event-03.php",
    "added": "2026-12-18",
-   "id": "ev260"
+   "id": "ev263"
   },
   {
    "org": "국민연금공단",
@@ -3938,7 +3980,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://form.naver.com/response/Hm4WTfHaRAH",
    "added": "2026-12-18",
-   "id": "ev261"
+   "id": "ev264"
   },
   {
    "org": "동학농민혁명기념재단",
@@ -3953,7 +3995,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://form.naver.com/response/E0yiMdrUazm",
    "added": "2026-12-18",
-   "id": "ev262"
+   "id": "ev265"
   },
   {
    "org": "동학농민혁명기념재단",
@@ -3968,7 +4010,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.1894.or.kr/main/?menu=346",
    "added": "2026-12-18",
-   "id": "ev263"
+   "id": "ev266"
   },
   {
    "org": "삼성금거래소",
@@ -3982,8 +4024,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgGvnTOmG-3/",
-   "added": "2026-12-19",
-   "id": "ev264"
+   "added": "2026-12-20",
+   "id": "ev267"
   },
   {
    "org": "서천군",
@@ -3997,8 +4039,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 10,
    "url": "https://www.instagram.com/p/Dgr8ab0sfLI/",
-   "added": "2026-12-19",
-   "id": "ev265"
+   "added": "2026-12-20",
+   "id": "ev268"
   },
   {
    "org": "아트캠페인",
@@ -4012,8 +4054,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgE-V9LiVyb/",
-   "added": "2026-12-19",
-   "id": "ev266"
+   "added": "2026-12-20",
+   "id": "ev269"
   },
   {
    "org": "앤텔레콤",
@@ -4028,7 +4070,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg6PKgbhbPh",
    "added": "2026-12-15",
-   "id": "ev267"
+   "id": "ev270"
   },
   {
    "org": "영진사이버대학교",
@@ -4043,7 +4085,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://www.ycc.ac.kr/kor/CMS/Board/Board.do?mCode=MN198&mode=view&mgr_seq=31&board_seq=55600",
    "added": "2026-12-15",
-   "id": "ev268"
+   "id": "ev271"
   },
   {
    "org": "올림픽공원스포츠센터",
@@ -4057,8 +4099,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgwxq40loJT/",
-   "added": "2026-12-19",
-   "id": "ev269"
+   "added": "2026-12-20",
+   "id": "ev272"
   },
   {
    "org": "주최 미확인",
@@ -4073,7 +4115,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScN_HYGXQrI8CNnQCU7zVd4nVTwCvzFCwpv9J3-1Fo9ZurPgw/viewform?fbzx=242787744444528929",
    "added": "2026-12-13",
-   "id": "ev270"
+   "id": "ev273"
   },
   {
    "org": "주최 미확인",
@@ -4088,7 +4130,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.npswebzine.kr/html/vol206/index.php",
    "added": "2026-12-13",
-   "id": "ev271"
+   "id": "ev274"
   },
   {
    "org": "크리스피크림도넛",
@@ -4103,7 +4145,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgo-96-vMHb/",
    "added": "2026-12-13",
-   "id": "ev272"
+   "id": "ev275"
   },
   {
    "org": "팝마트",
@@ -4117,8 +4159,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgJf9-gD6u6/",
-   "added": "2026-12-19",
-   "id": "ev273"
+   "added": "2026-12-20",
+   "id": "ev276"
   },
   {
    "org": "한국건설기술연구원",
@@ -4133,7 +4175,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://blog.naver.com/feel_kict/224521861039",
    "added": "2026-12-19",
-   "id": "ev274"
+   "id": "ev277"
   },
   {
    "org": "데일리홈케어",
@@ -4147,8 +4189,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgdk94kkoRB/",
-   "added": "2026-12-19",
-   "id": "ev275"
+   "added": "2026-12-20",
+   "id": "ev278"
   },
   {
    "org": "BHC",
@@ -4162,8 +4204,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/bhc_chicken_official/",
-   "added": "2026-12-19",
-   "id": "ev276"
+   "added": "2026-12-20",
+   "id": "ev279"
   },
   {
    "org": "BHC",
@@ -4177,8 +4219,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgwx6_CH0yC/",
-   "added": "2026-12-19",
-   "id": "ev277"
+   "added": "2026-12-20",
+   "id": "ev280"
   },
   {
    "org": "강원특별자치도 비짓강원",
@@ -4193,7 +4235,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://form.naver.com/response/12Gs1ftPefJ",
    "added": "2026-12-18",
-   "id": "ev278"
+   "id": "ev281"
   },
   {
    "org": "교육부",
@@ -4207,8 +4249,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/moeblog/224498050739",
-   "added": "2026-12-19",
-   "id": "ev279"
+   "added": "2026-12-20",
+   "id": "ev282"
   },
   {
    "org": "교육부 (청년정책 캠페인)",
@@ -4223,7 +4265,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://campaign.daum-kg.net/shineyouth/",
    "added": "2026-12-18",
-   "id": "ev280"
+   "id": "ev283"
   },
   {
    "org": "국립세종도서관",
@@ -4237,8 +4279,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgdrz7EjxaA/",
-   "added": "2026-12-19",
-   "id": "ev281"
+   "added": "2026-12-20",
+   "id": "ev284"
   },
   {
    "org": "국립해양생물자원관",
@@ -4253,7 +4295,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/mabik/224518760490",
    "added": "2026-12-19",
-   "id": "ev282"
+   "id": "ev285"
   },
   {
    "org": "굿윌치과병원",
@@ -4267,8 +4309,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgoMzzQktdj/",
-   "added": "2026-12-19",
-   "id": "ev283"
+   "added": "2026-12-20",
+   "id": "ev286"
   },
   {
    "org": "기후에너지환경부",
@@ -4282,8 +4324,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgJWRcDI02s/",
-   "added": "2026-12-19",
-   "id": "ev284"
+   "added": "2026-12-20",
+   "id": "ev287"
   },
   {
    "org": "남북하나재단",
@@ -4298,7 +4340,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/post/Ugkx0f1dGZ_AkS1usha-Tpm4yE-HlcuGgqRf",
    "added": "2026-12-19",
-   "id": "ev285"
+   "id": "ev288"
   },
   {
    "org": "놀자대게",
@@ -4312,8 +4354,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgpApmxIa8i/",
-   "added": "2026-12-19",
-   "id": "ev286"
+   "added": "2026-12-20",
+   "id": "ev289"
   },
   {
    "org": "러븀",
@@ -4327,8 +4369,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgo7uN0k-mD/",
-   "added": "2026-12-19",
-   "id": "ev287"
+   "added": "2026-12-20",
+   "id": "ev290"
   },
   {
    "org": "사이버한국외국어대학교",
@@ -4342,8 +4384,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgo61bZEjbB/",
-   "added": "2026-12-19",
-   "id": "ev288"
+   "added": "2026-12-20",
+   "id": "ev291"
   },
   {
    "org": "서울특별시 송파구",
@@ -4357,8 +4399,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgzPs72PReQ/",
-   "added": "2026-12-19",
-   "id": "ev289"
+   "added": "2026-12-20",
+   "id": "ev292"
   },
   {
    "org": "세종문화예술회관",
@@ -4373,7 +4415,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dg6NmJayP3Z/",
    "added": "2026-12-15",
-   "id": "ev290"
+   "id": "ev293"
   },
   {
    "org": "송파구청",
@@ -4388,7 +4430,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScd-Q_1BJffJ058ey7tcuOZix8VOCuq-JB87OQN3c_7ONnDvA/viewform",
    "added": "2026-12-13",
-   "id": "ev291"
+   "id": "ev294"
   },
   {
    "org": "수협중앙회",
@@ -4402,8 +4444,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/suhyup_nf/224506936525",
-   "added": "2026-12-19",
-   "id": "ev292"
+   "added": "2026-12-20",
+   "id": "ev295"
   },
   {
    "org": "에쓰오일 세븐",
@@ -4417,8 +4459,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgpCrP_Kwd9/",
-   "added": "2026-12-19",
-   "id": "ev293"
+   "added": "2026-12-20",
+   "id": "ev296"
   },
   {
    "org": "인천국제공항",
@@ -4432,8 +4474,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgvc3O1zWK0/",
-   "added": "2026-12-19",
-   "id": "ev294"
+   "added": "2026-12-20",
+   "id": "ev297"
   },
   {
    "org": "제주관광공사",
@@ -4448,7 +4490,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://form.naver.com/response/6HNYBNx9kx1",
    "added": "2026-12-18",
-   "id": "ev295"
+   "id": "ev298"
   },
   {
    "org": "주최 미확인",
@@ -4463,7 +4505,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://naver.me/F2LAJLla",
    "added": "2026-12-13",
-   "id": "ev296"
+   "id": "ev299"
   },
   {
    "org": "킨도",
@@ -4477,8 +4519,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgeAaodnAka/",
-   "added": "2026-12-19",
-   "id": "ev297"
+   "added": "2026-12-20",
+   "id": "ev300"
   },
   {
    "org": "한국마늘연합회",
@@ -4492,8 +4534,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgeHGyVEktL/",
-   "added": "2026-12-19",
-   "id": "ev298"
+   "added": "2026-12-20",
+   "id": "ev301"
   },
   {
    "org": "한국중부발전",
@@ -4507,8 +4549,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/komipo_official/224508763940",
-   "added": "2026-12-19",
-   "id": "ev299"
+   "added": "2026-12-20",
+   "id": "ev302"
   },
   {
    "org": "한국중부발전",
@@ -4523,7 +4565,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://blog.naver.com/komipo_official/224508763940",
    "added": "2026-12-16",
-   "id": "ev300"
+   "id": "ev303"
   },
   {
    "org": "한국지능정보사회진흥원",
@@ -4538,7 +4580,7 @@ window.KKAEAL_DATA = {
    "minutes": 1,
    "url": "https://modu.go.kr/front/qustnrNew/qustnrNewFrontView.do?menu_id=421&qustnr_id=ccebaa36cd5f4636a2c7e82a4d7f9714",
    "added": "2026-12-13",
-   "id": "ev301"
+   "id": "ev304"
   },
   {
    "org": "한국지능정보사회진흥원",
@@ -4553,7 +4595,7 @@ window.KKAEAL_DATA = {
    "minutes": 10,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScRb7gTeoVK-5d10OwS96I7W-TPrBMXVC0_FqEi05XZP7iPaQ/viewform",
    "added": "2026-12-18",
-   "id": "ev302"
+   "id": "ev305"
   },
   {
    "org": "한국지식재산보호원",
@@ -4568,7 +4610,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/koipa_ip/224521286596",
    "added": "2026-12-19",
-   "id": "ev303"
+   "id": "ev306"
   },
   {
    "org": "해양수산과학기술진흥원",
@@ -4583,7 +4625,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/DhFHBk7D9yh/",
    "added": "2026-12-19",
-   "id": "ev304"
+   "id": "ev307"
   },
   {
    "org": "EBS",
@@ -4597,8 +4639,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556",
-   "added": "2026-12-19",
-   "id": "ev305"
+   "added": "2026-12-20",
+   "id": "ev308"
   },
   {
    "org": "경상남도",
@@ -4612,8 +4654,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgZg5DAkrpZ/",
-   "added": "2026-12-19",
-   "id": "ev306"
+   "added": "2026-12-20",
+   "id": "ev309"
   },
   {
    "org": "경상일보",
@@ -4627,8 +4669,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Df9DyRwktBY/",
-   "added": "2026-12-19",
-   "id": "ev307"
+   "added": "2026-12-20",
+   "id": "ev310"
   },
   {
    "org": "교보문고",
@@ -4643,7 +4685,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=0SOhN7nvyc0",
    "added": "2026-12-19",
-   "id": "ev308"
+   "id": "ev311"
   },
   {
    "org": "국가유산청",
@@ -4658,7 +4700,7 @@ window.KKAEAL_DATA = {
    "minutes": 20,
    "url": "https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113151",
    "added": "2026-12-15",
-   "id": "ev309"
+   "id": "ev312"
   },
   {
    "org": "국립울산검역소",
@@ -4673,7 +4715,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.instagram.com/p/DeInSqfzOnR/",
    "added": "2026-12-13",
-   "id": "ev310"
+   "id": "ev313"
   },
   {
    "org": "두원공과대학교",
@@ -4688,7 +4730,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/doowontechuniv/224521937142",
    "added": "2026-12-19",
-   "id": "ev311"
+   "id": "ev314"
   },
   {
    "org": "삼천리",
@@ -4702,8 +4744,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "http://sabo.samchully.co.kr/202612/event.php",
-   "added": "2026-12-19",
-   "id": "ev312"
+   "added": "2026-12-20",
+   "id": "ev315"
   },
   {
    "org": "서울특별시 교육청",
@@ -4717,8 +4759,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgod42PjWbi/",
-   "added": "2026-12-19",
-   "id": "ev313"
+   "added": "2026-12-20",
+   "id": "ev316"
   },
   {
    "org": "원광대학교 앵커사업단",
@@ -4733,7 +4775,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://linkareer.com/activity/369897",
    "added": "2026-12-15",
-   "id": "ev314"
+   "id": "ev317"
   },
   {
    "org": "원주시",
@@ -4747,8 +4789,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/wonju_city/224506793048",
-   "added": "2026-12-19",
-   "id": "ev315"
+   "added": "2026-12-20",
+   "id": "ev318"
   },
   {
    "org": "주최 미확인",
@@ -4763,7 +4805,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeulJIoydG1be1OM_QYCGIg2qKo1_g6w5oAV1M3Dnx4rqRPWA/viewform?fbzx=2680091321166470116",
    "added": "2026-12-13",
-   "id": "ev316"
+   "id": "ev319"
   },
   {
    "org": "달쑤",
@@ -4777,8 +4819,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgcL38YE88a/",
-   "added": "2026-12-19",
-   "id": "ev317"
+   "added": "2026-12-20",
+   "id": "ev320"
   },
   {
    "org": "소상공인시장진흥공단",
@@ -4792,8 +4834,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/marketagency/224509633817",
-   "added": "2026-12-19",
-   "id": "ev318"
+   "added": "2026-12-20",
+   "id": "ev321"
   },
   {
    "org": "한국벤처투자",
@@ -4808,7 +4850,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://linkareer.com/activity/368502",
    "added": "2026-12-15",
-   "id": "ev319"
+   "id": "ev322"
   },
   {
    "org": "한국자산관리공사(캠코)",
@@ -4823,7 +4865,7 @@ window.KKAEAL_DATA = {
    "minutes": 10,
    "url": "https://form.naver.com/response/EvI2yz9ZKV7",
    "added": "",
-   "id": "ev320"
+   "id": "ev323"
   },
   {
    "org": "해양환경공단",
@@ -4838,7 +4880,7 @@ window.KKAEAL_DATA = {
    "minutes": 6,
    "url": "https://form.naver.com/response/AfJ4VwFUBhq",
    "added": "2026-12-18",
-   "id": "ev321"
+   "id": "ev324"
   },
   {
    "org": "서울특별시의회",
@@ -4853,7 +4895,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
    "added": "",
-   "id": "ev322"
+   "id": "ev325"
   },
   {
    "org": "서울특별시의회",
@@ -4867,8 +4909,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://webzine.smc.seoul.kr/2026/12/event.html",
-   "added": "2026-12-19",
-   "id": "ev323"
+   "added": "2026-12-20",
+   "id": "ev326"
   },
   {
    "org": "ABP.IO (Volosoft)",
@@ -4886,7 +4928,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "지역 제한 없음 (약관 명시)",
    "caution": "개발자용. 마감 12/31 15:00(시간대 미표기)",
-   "id": "ev324"
+   "id": "ev327"
   },
   {
    "org": "ACE ETF",
@@ -4901,7 +4943,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.aceetf.co.kr/cs/notice/7544",
    "added": "2026-12-11",
-   "id": "ev325"
+   "id": "ev328"
   },
   {
    "org": "DB손해보험",
@@ -4915,8 +4957,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/dbins_promy/224507551969",
-   "added": "2026-12-19",
-   "id": "ev326"
+   "added": "2026-12-20",
+   "id": "ev329"
   },
   {
    "org": "KB국민은행·HUG",
@@ -4931,7 +4973,7 @@ window.KKAEAL_DATA = {
    "minutes": 20,
    "url": "https://www.sapiens.or.kr/zero/",
    "added": "2026-12-15",
-   "id": "ev327"
+   "id": "ev330"
   },
   {
    "org": "KCC 스위첸",
@@ -4945,8 +4987,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dgv3a3-Io1H/",
-   "added": "2026-12-19",
-   "id": "ev328"
+   "added": "2026-12-20",
+   "id": "ev331"
   },
   {
    "org": "KCC 창호",
@@ -4960,8 +5002,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DYlTVZEk1E_/",
-   "added": "2026-12-19",
-   "id": "ev329"
+   "added": "2026-12-20",
+   "id": "ev332"
   },
   {
    "org": "Mrwhosetheboss",
@@ -4979,7 +5021,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "전 세계(법으로 금지된 지역 제외)",
    "caution": "SNS 계정을 팔로우할 때마다 응모권이 하나씩 늘어납니다. 마감 12/31, 당첨자는 마감 며칠 뒤 X와 이메일로 발표합니다.",
-   "id": "ev330"
+   "id": "ev333"
   },
   {
    "org": "NH농협은행",
@@ -4993,8 +5035,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/nhcard.official/",
-   "added": "2026-12-19",
-   "id": "ev331"
+   "added": "2026-12-20",
+   "id": "ev334"
   },
   {
    "org": "NH농협카드",
@@ -5008,8 +5050,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://nhpay-action.kr/",
-   "added": "2026-12-19",
-   "id": "ev332"
+   "added": "2026-12-20",
+   "id": "ev335"
   },
   {
    "org": "NH아문디자산운용",
@@ -5023,8 +5065,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgoMy3qExoA/",
-   "added": "2026-12-19",
-   "id": "ev333"
+   "added": "2026-12-20",
+   "id": "ev336"
   },
   {
    "org": "Promo2day / AweSun",
@@ -5042,7 +5084,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "Worldwide",
    "caution": "마감 2026-12-30 23:59 PST = 12/31 16:59 KST",
-   "id": "ev334"
+   "id": "ev337"
   },
   {
    "org": "RackNerd · LowEndBox",
@@ -5060,7 +5102,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "전 세계(법으로 금지된 곳 제외)",
    "caution": "방문·시청 미션만 해도 응모됩니다. 미국 외 수령자는 배송비 때문에 계정 크레딧으로 대체될 수 있다고 안내돼 있습니다.",
-   "id": "ev335"
+   "id": "ev338"
   },
   {
    "org": "Sh수협은행",
@@ -5074,8 +5116,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgZLbUJAWSq/",
-   "added": "2026-12-19",
-   "id": "ev336"
+   "added": "2026-12-20",
+   "id": "ev339"
   },
   {
    "org": "경남청년",
@@ -5089,8 +5131,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/gn_youth/224500096243",
-   "added": "2026-12-19",
-   "id": "ev337"
+   "added": "2026-12-20",
+   "id": "ev340"
   },
   {
    "org": "교육부 (행복한 교육)",
@@ -5105,7 +5147,7 @@ window.KKAEAL_DATA = {
    "minutes": 4,
    "url": "https://happyedu.moe.go.kr/happy/happyEventPopup.do?nttId=44319",
    "added": "2026-12-18",
-   "id": "ev338"
+   "id": "ev341"
   },
   {
    "org": "국가철도공단",
@@ -5120,7 +5162,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://kr.enewsstory.com/131/sub3_8.html",
    "added": "",
-   "id": "ev339"
+   "id": "ev342"
   },
   {
    "org": "국민의힘",
@@ -5135,7 +5177,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://linkareer.com/activity/368093",
    "added": "2026-12-15",
-   "id": "ev340"
+   "id": "ev343"
   },
   {
    "org": "국회예산정책처",
@@ -5150,7 +5192,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.nabo.go.kr/ko/fiscalQuiz/quiz.do?key=2507040020",
    "added": "2026-12-14",
-   "id": "ev341"
+   "id": "ev344"
   },
   {
    "org": "기프트하다",
@@ -5165,7 +5207,7 @@ window.KKAEAL_DATA = {
    "minutes": 30,
    "url": "https://gifthada.kr/",
    "added": "2026-12-18",
-   "id": "ev342"
+   "id": "ev345"
   },
   {
    "org": "기획예산처 복권위원회",
@@ -5180,7 +5222,7 @@ window.KKAEAL_DATA = {
    "minutes": 60,
    "url": "http://www.bokgwon.go.kr/post/postView.do?boardSeq=6&seq=10276",
    "added": "2026-12-18",
-   "id": "ev343"
+   "id": "ev346"
   },
   {
    "org": "니콘이미징코리아",
@@ -5195,7 +5237,7 @@ window.KKAEAL_DATA = {
    "minutes": 8,
    "url": "https://www.nikc.nikon.com/event/ing/view/674",
    "added": "2026-12-13",
-   "id": "ev344"
+   "id": "ev347"
   },
   {
    "org": "대구신세계",
@@ -5209,8 +5251,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgghxmOH7Rg/",
-   "added": "2026-12-19",
-   "id": "ev345"
+   "added": "2026-12-20",
+   "id": "ev348"
   },
   {
    "org": "대한민국 정부",
@@ -5225,7 +5267,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://form.naver.com/response/ELzF1DEjgGU",
    "added": "",
-   "id": "ev346"
+   "id": "ev349"
   },
   {
    "org": "데이투",
@@ -5239,8 +5281,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgAPd68ydhS/",
-   "added": "2026-12-19",
-   "id": "ev347"
+   "added": "2026-12-20",
+   "id": "ev350"
   },
   {
    "org": "돌하루팡",
@@ -5254,8 +5296,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgY27cWGELn/",
-   "added": "2026-12-19",
-   "id": "ev348"
+   "added": "2026-12-20",
+   "id": "ev351"
   },
   {
    "org": "리로스쿨",
@@ -5269,8 +5311,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/rirosoft/224501198031",
-   "added": "2026-12-19",
-   "id": "ev349"
+   "added": "2026-12-20",
+   "id": "ev352"
   },
   {
    "org": "메디포스트",
@@ -5285,7 +5327,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://event.celltree.co.kr/celltree2608",
    "added": "2026-12-13",
-   "id": "ev350"
+   "id": "ev353"
   },
   {
    "org": "미래에셋자산운용",
@@ -5299,8 +5341,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgbwVTIoyPm/",
-   "added": "2026-12-19",
-   "id": "ev351"
+   "added": "2026-12-20",
+   "id": "ev354"
   },
   {
    "org": "밀리토피아호텔 바이 마린",
@@ -5314,8 +5356,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/Db4Y0a3hVe-/",
-   "added": "2026-12-19",
-   "id": "ev352"
+   "added": "2026-12-20",
+   "id": "ev355"
   },
   {
    "org": "바이온텍",
@@ -5329,8 +5371,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/biontech777/224499931837",
-   "added": "2026-12-19",
-   "id": "ev353"
+   "added": "2026-12-20",
+   "id": "ev356"
   },
   {
    "org": "버터샵",
@@ -5344,8 +5386,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgfPnGyPi32/",
-   "added": "2026-12-19",
-   "id": "ev354"
+   "added": "2026-12-20",
+   "id": "ev357"
   },
   {
    "org": "벅스",
@@ -5359,8 +5401,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/zoo_bugs1209/",
-   "added": "2026-12-19",
-   "id": "ev355"
+   "added": "2026-12-20",
+   "id": "ev358"
   },
   {
    "org": "비짓전남광주",
@@ -5374,8 +5416,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/gwangju_city/224508623022",
-   "added": "2026-12-19",
-   "id": "ev356"
+   "added": "2026-12-20",
+   "id": "ev359"
   },
   {
    "org": "산업통상부",
@@ -5390,7 +5432,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://forms.gle/XLTfK7MViU1tvqmx5",
    "added": "2026-12-13",
-   "id": "ev357"
+   "id": "ev360"
   },
   {
    "org": "산업통상부",
@@ -5404,8 +5446,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://tongsangnews.kr/common/post/event.html",
-   "added": "2026-12-19",
-   "id": "ev358"
+   "added": "2026-12-20",
+   "id": "ev361"
   },
   {
    "org": "서울특별시 · 다음",
@@ -5420,7 +5462,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://campaign.daum-kg.net/seoul24open",
    "added": "2026-12-14",
-   "id": "ev359"
+   "id": "ev362"
   },
   {
    "org": "서울특별시교육청×다음",
@@ -5435,7 +5477,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://campaign.daum-kg.net/edu4all/",
    "added": "2026-12-09",
-   "id": "ev360"
+   "id": "ev363"
   },
   {
    "org": "서울특별시교육청×다음",
@@ -5450,7 +5492,22 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://campaign.daum-kg.net/edu4all/",
    "added": "2026-12-09",
-   "id": "ev361"
+   "id": "ev364"
+  },
+  {
+   "org": "서울특별시교육청×다음",
+   "title": "「서울, 모두를 위한 기본교육」 캠페인 EVENT02 가나슈 케이크·아메리카노",
+   "reward": "뚜레쥬르 진한 가나슈 케이크 (15명) · 이디야 HOT 아메리카노 (150명)",
+   "deadline": "2026-12-31",
+   "announce": "발표 01/08",
+   "type": "quiz",
+   "login": "no",
+   "loginLabel": "로그인 없이",
+   "method": "캠페인 페이지 EVENT02 미션 후 이름·휴대전화번호 입력",
+   "minutes": 3,
+   "url": "https://campaign.daum-kg.net/edu4all/",
+   "added": "2026-12-20",
+   "id": "ev365"
   },
   {
    "org": "서천군",
@@ -5464,8 +5521,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgefPa4vzEh/",
-   "added": "2026-12-19",
-   "id": "ev362"
+   "added": "2026-12-20",
+   "id": "ev366"
   },
   {
    "org": "성인지통계",
@@ -5479,8 +5536,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://gsis.kwdi.re.kr/gsis/kr/event/EventView.html",
-   "added": "2026-12-19",
-   "id": "ev363"
+   "added": "2026-12-20",
+   "id": "ev367"
   },
   {
    "org": "세르프",
@@ -5494,8 +5551,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgY3cmTTSnH/",
-   "added": "2026-12-19",
-   "id": "ev364"
+   "added": "2026-12-20",
+   "id": "ev368"
   },
   {
    "org": "쉐보레",
@@ -5509,8 +5566,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/chevrolet_suwon/224482614173",
-   "added": "2026-12-19",
-   "id": "ev365"
+   "added": "2026-12-20",
+   "id": "ev369"
   },
   {
    "org": "스위트매거진",
@@ -5524,8 +5581,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgZX4YUJBwr/",
-   "added": "2026-12-19",
-   "id": "ev366"
+   "added": "2026-12-20",
+   "id": "ev370"
   },
   {
    "org": "스파오",
@@ -5539,8 +5596,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgAgyYWNQr9/",
-   "added": "2026-12-19",
-   "id": "ev367"
+   "added": "2026-12-20",
+   "id": "ev371"
   },
   {
    "org": "아소비",
@@ -5554,8 +5611,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/asobieducation/224498525398",
-   "added": "2026-12-19",
-   "id": "ev368"
+   "added": "2026-12-20",
+   "id": "ev372"
   },
   {
    "org": "예천군",
@@ -5569,8 +5626,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/ycgc6066/224502932303",
-   "added": "2026-12-19",
-   "id": "ev369"
+   "added": "2026-12-20",
+   "id": "ev373"
   },
   {
    "org": "오서니아",
@@ -5584,8 +5641,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgYigewsypA/",
-   "added": "2026-12-19",
-   "id": "ev370"
+   "added": "2026-12-20",
+   "id": "ev374"
   },
   {
    "org": "외교부",
@@ -5600,7 +5657,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScQ2TeN1-daJUhCVi9Ss4c9gDHqPTRHJ9nSBr27vkIeovv18g/viewform",
    "added": "2026-12-18",
-   "id": "ev371"
+   "id": "ev375"
   },
   {
    "org": "웅진프리드라이프",
@@ -5614,8 +5671,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/preedlife_official/224499442966",
-   "added": "2026-12-19",
-   "id": "ev372"
+   "added": "2026-12-20",
+   "id": "ev376"
   },
   {
    "org": "이화여자대학교 중앙도서관",
@@ -5630,7 +5687,7 @@ window.KKAEAL_DATA = {
    "minutes": 7,
    "url": "https://forms.cloud.microsoft/Pages/ResponsePage.aspx?id=o85MYYNX1k2UsHYT9oR3fn-FMYNMmBtDmLku5-y5A_1UQ0xNVVIyVk1YQkNYVkQzOFhHWUtBSlBOTy4u",
    "added": "2026-12-18",
-   "id": "ev373"
+   "id": "ev377"
   },
   {
    "org": "인사혁신처",
@@ -5644,8 +5701,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/mirae_saram/224511051337",
-   "added": "2026-12-19",
-   "id": "ev374"
+   "added": "2026-12-20",
+   "id": "ev378"
   },
   {
    "org": "재정경제부",
@@ -5660,7 +5717,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://www.instagram.com/p/DhEeUlHBOed/",
    "added": "2026-12-19",
-   "id": "ev375"
+   "id": "ev379"
   },
   {
    "org": "정식품",
@@ -5674,8 +5731,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/vegemilstory/224506830527",
-   "added": "2026-12-19",
-   "id": "ev376"
+   "added": "2026-12-20",
+   "id": "ev380"
   },
   {
    "org": "주최 미확인",
@@ -5690,7 +5747,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdUftMmmyKYg91gt0LIFfMqTEkKqSernbE6g6I6WUxpnVBu0Q/viewform?fbzx=4846818199248938763",
    "added": "2026-12-13",
-   "id": "ev377"
+   "id": "ev381"
   },
   {
    "org": "지냄",
@@ -5705,7 +5762,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://www.instagram.com/p/DfHLXlWAWtB/?utm_source=ig_web_copy_link&rpxt=MzRlODBiNWFlZA==&srtk=MzRlODBiNWFlZA==",
    "added": "2026-12-13",
-   "id": "ev378"
+   "id": "ev382"
   },
   {
    "org": "지냄",
@@ -5720,7 +5777,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://www.instagram.com/reel/De09d_iBGZK/?utm_source=ig_web_copy_link&srtk=MzRlODBiNWFlZA==",
    "added": "2026-12-13",
-   "id": "ev379"
+   "id": "ev383"
   },
   {
    "org": "진천군",
@@ -5734,8 +5791,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/jincheongun/",
-   "added": "2026-12-19",
-   "id": "ev380"
+   "added": "2026-12-20",
+   "id": "ev384"
   },
   {
    "org": "코레일유통",
@@ -5749,8 +5806,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 3,
    "url": "https://blog.naver.com/korailretail/224499473600",
-   "added": "2026-12-19",
-   "id": "ev381"
+   "added": "2026-12-20",
+   "id": "ev385"
   },
   {
    "org": "쿠우쿠우",
@@ -5764,8 +5821,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://www.qooqoo.co.kr/bbs/board.php?bo_table=promotion&wr_id=150",
-   "added": "2026-12-19",
-   "id": "ev382"
+   "added": "2026-12-20",
+   "id": "ev386"
   },
   {
    "org": "토요타",
@@ -5779,8 +5836,8 @@ window.KKAEAL_DATA = {
    "method": "누리집",
    "minutes": 2,
    "url": "https://www.toyota.co.kr/seasonal-event/2026-dec-testdrive/",
-   "added": "2026-12-19",
-   "id": "ev383"
+   "added": "2026-12-20",
+   "id": "ev387"
   },
   {
    "org": "파주시",
@@ -5795,7 +5852,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeEYrrZ_2rwYu4po2arQzzebjNNelo8KTmN0jok4DdItQEhtg/viewform",
    "added": "2026-12-18",
-   "id": "ev384"
+   "id": "ev388"
   },
   {
    "org": "한국교통안전공단",
@@ -5810,7 +5867,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSdgQQPmujJ7KgR00-Dz9VDljWS_rsOFtfe1noVprMLVuCxoXg/viewform",
    "added": "",
-   "id": "ev385"
+   "id": "ev389"
   },
   {
    "org": "한국교통안전공단",
@@ -5824,8 +5881,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/kotsa_kr/",
-   "added": "2026-12-19",
-   "id": "ev386"
+   "added": "2026-12-20",
+   "id": "ev390"
   },
   {
    "org": "한국여성정책연구원",
@@ -5840,7 +5897,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://gsis.kwdi.re.kr",
    "added": "",
-   "id": "ev387"
+   "id": "ev391"
   },
   {
    "org": "한국전력기술",
@@ -5855,7 +5912,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.instagram.com/p/Dg82iFDCSk6/",
    "added": "2026-12-19",
-   "id": "ev388"
+   "id": "ev392"
   },
   {
    "org": "한국중부발전",
@@ -5870,7 +5927,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://naver.me/GhwOuKni",
    "added": "2026-12-19",
-   "id": "ev389"
+   "id": "ev393"
   },
   {
    "org": "한국환경공단",
@@ -5885,7 +5942,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://www.airkorea.or.kr/web/eventPopup",
    "added": "2026-12-18",
-   "id": "ev390"
+   "id": "ev394"
   },
   {
    "org": "한촌설렁탕",
@@ -5899,8 +5956,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgY9bpukpCQ/",
-   "added": "2026-12-19",
-   "id": "ev391"
+   "added": "2026-12-20",
+   "id": "ev395"
   },
   {
    "org": "후퍼옵틱",
@@ -5914,8 +5971,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/03137kh/",
-   "added": "2026-12-19",
-   "id": "ev392"
+   "added": "2026-12-20",
+   "id": "ev396"
   },
   {
    "org": "Imaging Resource / Excire",
@@ -5933,7 +5990,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "이탈리아·포르투갈·스페인·브라질·퀘벡 제외 (한국 가능)",
    "caution": "마감 12/31 23:59 UK = 2027-01-01 08:59 KST",
-   "id": "ev393"
+   "id": "ev397"
   },
   {
    "org": "WiseCleaner",
@@ -5951,7 +6008,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "제한 없음",
    "caution": "제품별 3일 창이라 그날 열려 있는 항목만 받을 수 있음",
-   "id": "ev394"
+   "id": "ev398"
   },
   {
    "org": "화성시역사박물관",
@@ -5966,7 +6023,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://naver.me/GhwUB4i8",
    "added": "2026-12-13",
-   "id": "ev395"
+   "id": "ev399"
   },
   {
    "org": "라움클린",
@@ -5980,8 +6037,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgeHyp0SrPH/",
-   "added": "2026-12-19",
-   "id": "ev396"
+   "added": "2026-12-20",
+   "id": "ev400"
   },
   {
    "org": "삼성물산 상사부문",
@@ -5995,8 +6052,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DgY5DVMkgY3/",
-   "added": "2026-12-19",
-   "id": "ev397"
+   "added": "2026-12-20",
+   "id": "ev401"
   },
   {
    "org": "하이픈",
@@ -6010,8 +6067,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/Dgo0P0SBbHj/",
-   "added": "2026-12-19",
-   "id": "ev398"
+   "added": "2026-12-20",
+   "id": "ev402"
   },
   {
    "org": "국립창원대학교 남해캠퍼스",
@@ -6025,8 +6082,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgoYhPZEuNj/",
-   "added": "2026-12-19",
-   "id": "ev399"
+   "added": "2026-12-20",
+   "id": "ev403"
   },
   {
    "org": "부산관광공사",
@@ -6041,7 +6098,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://www.visitbusan.net/index.do?menuCd=DOM_000000204002001000&ueb_seq=733",
    "added": "",
-   "id": "ev400"
+   "id": "ev404"
   },
   {
    "org": "비짓부산",
@@ -6055,8 +6112,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/p/DgbRVgEn6Tc/",
-   "added": "2026-12-19",
-   "id": "ev401"
+   "added": "2026-12-20",
+   "id": "ev405"
   },
   {
    "org": "스파오",
@@ -6070,8 +6127,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/spaofriends/",
-   "added": "2026-12-19",
-   "id": "ev402"
+   "added": "2026-12-20",
+   "id": "ev406"
   },
   {
    "org": "유원대학교",
@@ -6085,8 +6142,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/u1univ/224506825094",
-   "added": "2026-12-19",
-   "id": "ev403"
+   "added": "2026-12-20",
+   "id": "ev407"
   },
   {
    "org": "Glarysoft",
@@ -6104,7 +6161,7 @@ window.KKAEAL_DATA = {
    "scope": "global",
    "region": "제한 문구 없음",
    "caution": "사람 확인 체크 1회 필요. 뉴욕시간 2027-01-08까지",
-   "id": "ev404"
+   "id": "ev408"
   },
   {
    "org": "한국건강증진개발원",
@@ -6118,8 +6175,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 2,
    "url": "https://www.instagram.com/k_health_promotion/",
-   "added": "2026-12-19",
-   "id": "ev405"
+   "added": "2026-12-20",
+   "id": "ev409"
   },
   {
    "org": "교보문고",
@@ -6134,7 +6191,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://www.youtube.com/watch?v=ir0T9IpP2bw",
    "added": "2026-12-19",
-   "id": "ev406"
+   "id": "ev410"
   },
   {
    "org": "주최 미확인",
@@ -6149,7 +6206,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLScegCOjMhpqLVftTn_2V9rj8RYOK_Ap7xNGoVOf4NPw7DsuIg/viewform",
    "added": "2026-12-13",
-   "id": "ev407"
+   "id": "ev411"
   },
   {
    "org": "사회복지공동모금회(사랑의열매)",
@@ -6164,7 +6221,7 @@ window.KKAEAL_DATA = {
    "minutes": 10,
    "url": "https://www.chest.or.kr",
    "added": "",
-   "id": "ev408"
+   "id": "ev412"
   },
   {
    "org": "상주시",
@@ -6179,7 +6236,7 @@ window.KKAEAL_DATA = {
    "minutes": 20,
    "url": "https://sangjufestival.com",
    "added": "2026-12-15",
-   "id": "ev409"
+   "id": "ev413"
   },
   {
    "org": "롯데웰푸드",
@@ -6193,8 +6250,8 @@ window.KKAEAL_DATA = {
    "method": "인스타그램",
    "minutes": 3,
    "url": "https://www.instagram.com/p/DfUBhKJAWQE/",
-   "added": "2026-12-19",
-   "id": "ev410"
+   "added": "2026-12-20",
+   "id": "ev414"
   },
   {
    "org": "한국표준과학연구원(KRISS)",
@@ -6209,7 +6266,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://linkareer.com/activity/370822",
    "added": "2026-12-15",
-   "id": "ev411"
+   "id": "ev415"
   },
   {
    "org": "강동경희대학교병원",
@@ -6224,7 +6281,7 @@ window.KKAEAL_DATA = {
    "minutes": 3,
    "url": "https://blog.naver.com/khnmc06/224508173988",
    "added": "2026-12-19",
-   "id": "ev412"
+   "id": "ev416"
   },
   {
    "org": "경기도의회",
@@ -6238,8 +6295,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/gassembly/224510163473",
-   "added": "2026-12-19",
-   "id": "ev413"
+   "added": "2026-12-20",
+   "id": "ev417"
   },
   {
    "org": "서울특별시의회",
@@ -6254,7 +6311,7 @@ window.KKAEAL_DATA = {
    "minutes": 10,
    "url": "https://form.naver.com",
    "added": "",
-   "id": "ev414"
+   "id": "ev418"
   },
   {
    "org": "알바천국",
@@ -6269,7 +6326,7 @@ window.KKAEAL_DATA = {
    "minutes": 5,
    "url": "https://event.alba.co.kr/event/721",
    "added": "2026-12-13",
-   "id": "ev415"
+   "id": "ev419"
   },
   {
    "org": "인사혁신처",
@@ -6283,8 +6340,8 @@ window.KKAEAL_DATA = {
    "method": "네이버 블로그",
    "minutes": 2,
    "url": "https://blog.naver.com/mirae_saram/224498301174",
-   "added": "2026-12-19",
-   "id": "ev416"
+   "added": "2026-12-20",
+   "id": "ev420"
   },
   {
    "org": "좋은생각사람들",
@@ -6299,7 +6356,7 @@ window.KKAEAL_DATA = {
    "minutes": 25,
    "url": "https://www.positive.co.kr/",
    "added": "2026-12-15",
-   "id": "ev417"
+   "id": "ev421"
   },
   {
    "org": "서울도서관",
@@ -6314,7 +6371,7 @@ window.KKAEAL_DATA = {
    "minutes": 8,
    "url": "https://news.seoul.go.kr/culture/archives/535410",
    "added": "2026-12-13",
-   "id": "ev418"
+   "id": "ev422"
   },
   {
    "org": "주최 미확인",
@@ -6329,7 +6386,7 @@ window.KKAEAL_DATA = {
    "minutes": 2,
    "url": "https://docs.google.com/forms/d/e/1FAIpQLSeSbyeT2X-Q6PBTZndxiKVq2ain0B17uskw4u-wFkR1hBB4dg/viewform?fbzx=-509638077751924536",
    "added": "2026-12-13",
-   "id": "ev419"
+   "id": "ev423"
   },
   {
    "org": "상하농원",
@@ -6344,7 +6401,7 @@ window.KKAEAL_DATA = {
    "minutes": 15,
    "url": "https://m.site.naver.com/2mJvG",
    "added": "2026-12-15",
-   "id": "ev420"
+   "id": "ev424"
   }
  ]
 };
