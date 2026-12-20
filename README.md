@@ -29,7 +29,7 @@ og.png       # SNS 공유 미리보기 이미지
 
 ## 광고
 
-- `AD SLOT 1`(상단 고정) · `AD SLOT 2`(목록 인근) — 인스타그램 DM `@kkaeal.news`(https://www.instagram.com/kkaeal.news/)로 문의.
+- `AD SLOT 1`(이벤트 목록 바로 아래 대표 자리) · `AD SLOT 2`(목록 아래 두 번째 자리) — 인스타그램 DM `@kkaeal.news`(https://www.instagram.com/kkaeal.news/)로 문의.
 - 애드센스: `index.html`의 `<!-- AdSense Slot: … -->` 자리에 승인 후 광고 단위 코드를 넣으면 됩니다. 넣기 전에는 화면에서 접혀 보이지 않습니다.
 
 ## 데이터
