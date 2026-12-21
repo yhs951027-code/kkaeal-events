@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+<title>이벤트 응모 기록장 만드는 법 — 당첨 놓치지 않는 구글 시트 11칸 | 깨알줍줍</title>
+<meta name="description" content="응모만 하고 발표를 놓치면 당첨돼도 받지 못합니다. 구글 시트로 응모일·마감·발표일·결과·유효기간을 한눈에 관리하는 기록장 양식과 D-day 수식, 조건부 서식 설정법을 정리했습니다." />
+<meta name="theme-color" content="#FAF8F3" />
+<meta property="og:type" content="article" />
+<meta property="og:title" content="이벤트 응모 기록장 만드는 법 — 당첨 놓치지 않는 구글 시트 11칸 | 깨알줍줍" />
+<meta property="og:description" content="응모만 하고 발표를 놓치면 당첨돼도 받지 못합니다. 구글 시트로 응모일·마감·발표일·결과·유효기간을 한눈에 관리하는 기록장 양식과 D-day 수식, 조건부 서식 설정법을 정리했습니다." />
+<meta property="og:site_name" content="깨알줍줍" />
+<meta property="og:url" content="https://kkaeal.xyz/guide/event-entry-tracker/" />
+<meta property="og:image" content="https://kkaeal.xyz/og.png" />
+<meta property="og:image:width" content="2400" />
+<meta property="og:image:height" content="1260" />
+<meta property="og:locale" content="ko_KR" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta property="article:published_time" content="2026-12-21T09:00:00+09:00" />
+<meta property="article:modified_time" content="2026-12-21T09:00:00+09:00" />
+<meta property="article:section" content="참여 가이드" />
+<link rel="canonical" href="https://kkaeal.xyz/guide/event-entry-tracker/" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 30 30'%3E%3Crect width='30' height='30' rx='9' fill='%2315130E'/%3E%3Cellipse cx='10.5' cy='12' rx='2.6' ry='4' fill='%23F4B73F' transform='rotate(-18 10.5 12)'/%3E%3Cellipse cx='19.5' cy='12' rx='2.6' ry='4' fill='%23F4B73F' transform='rotate(18 19.5 12)'/%3E%3Ccircle cx='15' cy='21.5' r='2.2' fill='%23F4B73F' opacity='.6'/%3E%3C/svg%3E" />
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin />
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css" />
+<link rel="stylesheet" href="../../styles.css" />
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-5320064819312406" crossorigin="anonymous"></script>
+<!-- GA4 -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-JWBC90PJ47"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-JWBC90PJ47');
+</script>
+</head>
+<body>
+<a class="skip-link" href="#content">본문으로 바로가기</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="../../" aria-label="깨알줍줍 홈">
+      <svg class="brand-mark" viewBox="0 0 30 30" aria-hidden="true">
+        <rect width="30" height="30" rx="9" fill="currentColor"/>
+        <ellipse cx="10.6" cy="11.8" rx="2.5" ry="3.9" fill="var(--brand)" transform="rotate(-18 10.6 11.8)"/>
+        <ellipse cx="19.4" cy="11.8" rx="2.5" ry="3.9" fill="var(--brand)" transform="rotate(18 19.4 11.8)" opacity=".85"/>
+        <circle cx="15" cy="21.4" r="2.1" fill="var(--brand)" opacity=".55"/>
+      </svg>
+      <span class="brand-text">
+        <span class="brand-name">깨알줍줍</span>
+        <span class="brand-sub">by 깨알뉴스</span>
+      </span>
+    </a>
+    <nav class="head-nav" aria-label="주요 메뉴">
+      <a class="head-link" href="../../#list">이벤트</a>
+      <a class="head-link" href="../../columns/">칼럼</a>
+      <a class="head-link is-current" href="../" aria-current="page">참여 가이드</a>
+      <a class="head-link" href="../../#ad">광고주 모집</a>
+      <a class="head-link" href="../../about.html">소개</a>
+      <a class="head-ig" href="https://www.instagram.com/kkaeal.news/" target="_blank" rel="noopener noreferrer">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2.2c3.2 0 3.6 0 4.9.1 1.2.1 1.9.2 2.4.4.6.2 1 .5 1.5 1s.8.9 1 1.5c.2.5.3 1.2.4 2.4.1 1.3.1 1.7.1 4.4s0 3.1-.1 4.4c-.1 1.2-.2 1.9-.4 2.4-.2.6-.5 1-1 1.5s-.9.8-1.5 1c-.5.2-1.2.3-2.4.4-1.3.1-1.7.1-4.9.1s-3.6 0-4.9-.1c-1.2-.1-1.9-.2-2.4-.4-.6-.2-1-.5-1.5-1s-.8-.9-1-1.5c-.2-.5-.3-1.2-.4-2.4C2.2 15.1 2.2 14.7 2.2 12s0-3.1.1-4.4c.1-1.2.2-1.9.4-2.4.2-.6.5-1 1-1.5s.9-.8 1.5-1c.5-.2 1.2-.3 2.4-.4C8.4 2.2 8.8 2.2 12 2.2Zm0 1.8c-3.1 0-3.5 0-4.8.1-1.1.1-1.6.2-1.9.3-.5.2-.8.3-1.1.6-.3.3-.5.6-.6 1.1-.1.3-.2.8-.3 1.9-.1 1.3-.1 1.7-.1 4.8s0 3.5.1 4.8c.1 1.1.2 1.6.3 1.9.2.5.3.8.6 1.1.3.3.6.5 1.1.6.3.1.8.2 1.9.3 1.3.1 1.7.1 4.8.1s3.5 0 4.8-.1c1.1-.1 1.6-.2 1.9-.3.5-.2.8-.3 1.1-.6.3-.3.5-.6.6-1.1.1-.3.2-.8.3-1.9.1-1.3.1-1.7.1-4.8s0-3.5-.1-4.8c-.1-1.1-.2-1.6-.3-1.9-.2-.5-.3-.8-.6-1.1-.3-.3-.6-.5-1.1-.6-.3-.1-.8-.2-1.9-.3-1.3-.1-1.7-.1-4.8-.1Zm0 3.1a4.9 4.9 0 1 1 0 9.8 4.9 4.9 0 0 1 0-9.8Zm0 1.8a3.1 3.1 0 1 0 0 6.2 3.1 3.1 0 0 0 0-6.2Zm5.1-2.9a1.15 1.15 0 1 1 0 2.3 1.15 1.15 0 0 1 0-2.3Z"/></svg>
+        <span>@kkaeal.news</span>
+      </a>
+    </nav>
+  </div>
+</header>
+
+<main id="content">
+  <article class="col-article">
+    <section class="page-hero col-hero">
+      <div class="wrap">
+        <nav class="page-crumb" aria-label="위치">
+          <a href="../../">깨알줍줍</a><span aria-hidden="true">›</span>
+          <a href="../">참여 가이드</a><span aria-hidden="true">›</span>
+          <span>응모 기록장</span>
+        </nav>
+        <div class="col-hero-pill"><span class="col-cat col-cat-tip">참여 가이드</span><span class="col-min">6분 읽기</span></div>
+        <h1 class="page-title">이벤트 응모 기록장 만드는 법 — 당첨 놓치지 않는 구글 시트 11칸</h1>
+        <p class="page-lede">응모만 하고 발표를 놓치면 당첨돼도 받지 못합니다. 구글 시트로 응모일·마감·발표일·결과·유효기간을 한눈에 관리하는 기록장 양식과 D-day 수식, 조건부 서식 설정법을 정리했습니다.</p>
+        <div class="page-meta">
+          <span>2026.12.21 작성</span>
+          <span>깨알뉴스</span>
+          <span>마감 없는 상시 가이드</span>
+        </div>
+        <div class="col-tags col-hero-tags"><span class="col-tag">#응모기록</span><span class="col-tag">#구글시트</span><span class="col-tag">#당첨확인</span><span class="col-tag">#이벤트관리</span><span class="col-tag">#쌀먹</span></div>
+      </div>
+    </section>
+
+    <section class="page-body">
+      <div class="wrap page-grid">
+        <div class="prose col-prose">
+<h2 id="sec-1">당첨돼도 못 받는 사람이 생각보다 많습니다</h2>
+<p>하루에 이벤트 3~4개씩 응모하다 보면 일주일만 지나도 어디에 응모했는지 기억나지 않습니다. 그 사이 당첨 공지가 올라오고, 정해진 기간 안에 연락하거나 정보를 다시 입력하지 않으면 당첨이 취소됩니다. 실제로 많은 이벤트가 "당첨 안내 후 ○일 이내 회신이 없으면 당첨 취소"를 조건으로 겁니다.</p>
+<p>해결책은 거창하지 않습니다. <strong>응모할 때 한 줄씩 적어 두는 기록장</strong>이면 됩니다. 구글 시트로 만들면 휴대폰에서도 바로 열 수 있습니다.</p>
+
+<h2 id="sec-2">기록장에 넣을 11칸</h2>
+<div class="table-wrap"><table><thead><tr><th>칸</th><th>적는 내용</th><th>왜 필요한가</th></tr></thead><tbody>
+<tr><td>A 응모일</td><td data-label="적는 내용">2026-12-21</td><td data-label="왜 필요한가">당첨 문의할 때 응모 시점을 말해야 함</td></tr>
+<tr><td>B 주최</td><td data-label="적는 내용">○○시청, ○○카드</td><td data-label="왜 필요한가">당첨 문자가 왔을 때 진짜인지 대조</td></tr>
+<tr><td>C 이벤트명</td><td data-label="적는 내용">연말 정책 설문</td><td data-label="왜 필요한가">공지 검색용</td></tr>
+<tr><td>D 원문 링크</td><td data-label="적는 내용">공지 주소</td><td data-label="왜 필요한가">발표 공지를 다시 찾기 위해</td></tr>
+<tr><td>E 마감일</td><td data-label="적는 내용">2026-12-24</td><td data-label="왜 필요한가">추가 응모(댓글 수정 등) 가능 기간 확인</td></tr>
+<tr><td>F 발표일</td><td data-label="적는 내용">2026-12-31</td><td data-label="왜 필요한가">이날 확인 알림을 걸기 위해</td></tr>
+<tr><td>G 발표 방법</td><td data-label="적는 내용">문자 / 공지 / DM</td><td data-label="왜 필요한가">공지 발표면 직접 찾아봐야 함</td></tr>
+<tr><td>H 응모 계정·번호</td><td data-label="적는 내용">인스타 부계정, 010-…-1234</td><td data-label="왜 필요한가">어느 계정으로 응모했는지 헷갈리지 않게</td></tr>
+<tr><td>I 경품</td><td data-label="적는 내용">커피 쿠폰 / 5,000원</td><td data-label="왜 필요한가">5만 원 초과면 세금 서류 준비</td></tr>
+<tr><td>J 결과</td><td data-label="적는 내용">대기 / 당첨 / 미당첨</td><td data-label="왜 필요한가">당첨률 확인, 잘 맞는 이벤트 유형 파악</td></tr>
+<tr><td>K 쿠폰 유효기간</td><td data-label="적는 내용">2027-02-28</td><td data-label="왜 필요한가">경품 쿠폰은 연장이 안 되는 경우가 많음</td></tr>
+</tbody></table></div>
+<p>처음엔 칸이 많아 보이지만, 응모 직후 브라우저 탭을 닫기 전에 복사해 붙여 넣으면 한 줄에 30초면 끝납니다.</p>
+
+<h2 id="sec-3">바로 쓰는 머리글 한 줄</h2>
+<p>구글 시트 새 문서의 A1 칸을 누르고 아래 한 줄을 붙여 넣은 뒤, 메뉴의 <strong>데이터 → 텍스트를 열로 분할</strong>을 누르면 11칸이 한 번에 만들어집니다.</p>
+<pre><code>응모일,주최,이벤트명,원문 링크,마감일,발표일,발표 방법,응모 계정·번호,경품,결과,쿠폰 유효기간</code></pre>
+
+<h2 id="sec-4">D-day가 자동으로 계산되게 하기</h2>
+<p>L열에 "발표까지", M열에 "쿠폰 만료까지"를 추가하고 2행에 아래 수식을 넣은 뒤 아래로 끌어 복사합니다.</p>
+<pre><code>L2: =IF(F2="","",F2-TODAY())
+M2: =IF(K2="","",K2-TODAY())</code></pre>
+<p>숫자가 0이면 오늘, 음수면 이미 지난 날입니다. 셀 서식을 "숫자"로 바꿔야 날짜가 아닌 일수로 보입니다.</p>
+
+<h2 id="sec-5">놓치지 않게 색 칠하기 (조건부 서식)</h2>
+<ol>
+<li>L열 전체를 선택하고 <strong>서식 → 조건부 서식</strong>을 엽니다.</li>
+<li>형식 규칙을 "맞춤 수식"으로 고르고 <code>=AND(L1&lt;&gt;"",L1&lt;=1)</code>을 입력한 뒤 빨간 배경을 지정합니다. 발표 하루 전부터 빨갛게 표시됩니다.</li>
+<li>M열도 같은 방법으로 <code>=AND(M1&lt;&gt;"",M1&lt;=7)</code>에 노란 배경을 지정합니다. 쿠폰 만료 일주일 전부터 눈에 띕니다.</li>
+<li>J열(결과)은 "텍스트에 포함" 규칙으로 "당첨"일 때 초록 배경을 주면 받은 경품이 한눈에 보입니다.</li>
+</ol>
+
+<h2 id="sec-6">한 달 써 보면 보이는 것들</h2>
+<ul>
+<li><strong>당첨이 잘 나오는 유형</strong>: 결과 칸을 모아 보면 설문·퀴즈·댓글 중 나에게 맞는 유형이 보입니다. 당첨 인원이 많고 로그인 없이 끝나는 설문은 응모 대비 당첨률이 높은 편입니다.</li>
+<li><strong>발표 확인 습관</strong>: 매주 일요일 밤 L열이 0 이하인 줄만 훑어보면 발표를 놓치지 않습니다.</li>
+<li><strong>연말 세금 정리</strong>: I열에서 5만 원 넘는 경품만 골라 두면, 원천징수 영수증을 챙기거나 다음 해 5월 종합소득세 신고 여부를 판단할 때 편합니다.</li>
+</ul>
+<p>깨알줍줍의 이벤트 카드에는 주최·마감·원문 링크가 이미 정리돼 있어서, 응모 후 그대로 복사해 기록장에 붙여 넣기 좋습니다.</p>
+
+          <div class="col-note">
+            <p><b>제도와 약관은 바뀔 수 있습니다.</b> 이 글은 2026.12.21 기준으로 정리했습니다. 실제 적용은 각 주최 측·발행사 공지와 약관을 우선해 확인하세요. 틀린 내용을 발견하면 <a href="../../contact.html">문의하기</a>로 알려 주세요.</p>
+          </div>
+
+          <div class="page-cta">
+            <a class="btn btn-primary" href="../../#list">오늘 마감 이벤트 보기</a>
+            <a class="btn btn-ghost" href="../">참여 가이드 전체 보기</a>
+          </div>
+        </div>
+
+        <aside class="col-aside">
+          <nav class="toc" aria-label="이 글의 목차">
+            <p class="toc-title">이 글의 목차</p>
+            <ol><li><a href="#sec-1">당첨돼도 못 받는 사람이 생각보다 많습니다</a></li><li><a href="#sec-2">기록장에 넣을 11칸</a></li><li><a href="#sec-3">바로 쓰는 머리글 한 줄</a></li><li><a href="#sec-4">D-day가 자동으로 계산되게 하기</a></li><li><a href="#sec-5">놓치지 않게 색 칠하기 (조건부 서식)</a></li><li><a href="#sec-6">한 달 써 보면 보이는 것들</a></li></ol>
+          </nav>
+        </aside>
+      </div>
+
+      <div class="wrap">
+        <section class="col-related" aria-labelledby="relatedTitle">
+          <h2 class="col-section-title" id="relatedTitle">다른 참여 가이드</h2>
+          <div class="col-grid">
+        <a class="col-card" href="../gifticon-expiry-refund/">
+          <div class="col-card-top"><span class="col-cat col-cat-tip">참여 가이드</span><span class="col-date">2026.12.21</span></div>
+          <h3 class="col-title">경품으로 받은 기프티콘, 유효기간 연장·환불이 안 되는 이유와 대처법</h3>
+          <p class="col-sum">내 돈으로 산 기프티콘은 기간이 지나도 90~95%를 돌려받지만, 이벤트 경품으로 받은 쿠폰은 연장·환불이 막힌 경우가 많습니다. 차이와 확인 방법, 당첨 직후 할 일을 정리했습니다.</p>
+          <div class="col-card-foot"><span class="col-tags"><span class="col-tag">#기프티콘</span><span class="col-tag">#유효기간</span><span class="col-tag">#상품권환불</span></span><span class="col-min">6분</span></div>
+        </a>
+        <a class="col-card" href="../privacy-consent-form-reading/">
+          <div class="col-card-top"><span class="col-cat col-cat-tip">참여 가이드</span><span class="col-date">2026.12.21</span></div>
+          <h3 class="col-title">이벤트 응모할 때 나오는 개인정보 동의서, 이 4줄만 읽으면 됩니다</h3>
+          <p class="col-sum">설문·경품 이벤트의 개인정보 수집·이용 동의서에서 꼭 봐야 할 4가지(목적·항목·보유기간·거부권), 필수와 선택 동의의 차이, 제3자 제공과 주민등록번호 요구를 판단하는 기준을 정리했습니다.</p>
+          <div class="col-card-foot"><span class="col-tags"><span class="col-tag">#개인정보동의</span><span class="col-tag">#이벤트응모</span><span class="col-tag">#개인정보보호법</span></span><span class="col-min">7분</span></div>
+        </a>
+          </div>
+        </section>
+      </div>
+    </section>
+  </article>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap footer-inner">
+    <div class="footer-brand">
+      <p class="footer-logo">깨알줍줍</p>
+      <p class="footer-desc">매일 아침, 참여할 만한 이벤트만 골라 담습니다.<br />깨알뉴스(@kkaeal.news)가 운영합니다.</p>
+      <div class="footer-links">
+        <a href="https://www.instagram.com/kkaeal.news/" target="_blank" rel="noopener noreferrer">인스타그램</a>
+        <a href="https://www.threads.net/@kkaeal.news" target="_blank" rel="noopener noreferrer">쓰레드</a>
+        <a href="../../columns/">칼럼</a>
+        <a href="../../guide/">참여 가이드</a>
+        <a href="../../about.html">소개</a>
+        <a href="../../about.html#ad">광고·제휴 안내</a>
+        <a href="../../privacy.html">개인정보처리방침</a>
+        <a href="../../contact.html">문의하기</a>
+      </div>
+    </div>
+    <div class="footer-legal">
+      <p>본 페이지는 정보 제공용이며, 각 이벤트의 응모 조건·경품·일정은 주최 기관의 공지가 우선합니다.</p>
+      <p>로그인 필요 여부와 소요 시간은 참고용입니다. 개인정보는 각 주최 측 폼에서만 수집됩니다.</p>
+      <p>광고·제휴로 게재되는 내용에는 AD 표기를 붙입니다. 광고비를 받은 이벤트는 ‘광고’ 또는 ‘AD’로 구분해 표시합니다.</p>
+      <p class="copyright">© 2026 깨알뉴스 · 문의 <a href="https://www.instagram.com/kkaeal.news/" target="_blank" rel="noopener noreferrer">@kkaeal.news</a> · 기준일 <span>2026.12.21</span></p>
+    </div>
+  </div>
+</footer>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "Article",
+ "headline": "이벤트 응모 기록장 만드는 법 — 당첨 놓치지 않는 구글 시트 11칸",
+ "description": "응모만 하고 발표를 놓치면 당첨돼도 받지 못합니다. 구글 시트로 응모일·마감·발표일·결과·유효기간을 한눈에 관리하는 기록장 양식과 D-day 수식, 조건부 서식 설정법을 정리했습니다.",
+ "datePublished": "2026-12-21",
+ "dateModified": "2026-12-21",
+ "inLanguage": "ko",
+ "articleSection": "참여 가이드",
+ "keywords": "응모기록, 구글시트, 당첨확인, 이벤트관리, 쌀먹",
+ "author": {
+  "@type": "Organization",
+  "name": "깨알뉴스",
+  "url": "https://www.instagram.com/kkaeal.news/"
+ },
+ "publisher": {
+  "@type": "Organization",
+  "name": "깨알줍줍",
+  "url": "https://kkaeal.xyz/"
+ },
+ "mainEntityOfPage": {
+  "@type": "WebPage",
+  "@id": "https://kkaeal.xyz/guide/event-entry-tracker/"
+ },
+ "image": "https://kkaeal.xyz/og.png"
+}
+</script>
+<script type="application/ld+json">
+{
+ "@context": "https://schema.org",
+ "@type": "BreadcrumbList",
+ "itemListElement": [
+  {
+   "@type": "ListItem",
+   "position": 1,
+   "name": "깨알줍줍",
+   "item": "https://kkaeal.xyz/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 2,
+   "name": "참여 가이드",
+   "item": "https://kkaeal.xyz/guide/"
+  },
+  {
+   "@type": "ListItem",
+   "position": 3,
+   "name": "이벤트 응모 기록장 만드는 법 — 당첨 놓치지 않는 구글 시트 11칸",
+   "item": "https://kkaeal.xyz/guide/event-entry-tracker/"
+  }
+ ]
+}
+</script>
+</body>
+</html>
