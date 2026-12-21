@@ -11,7 +11,7 @@
 ## 구성
 
 ```
-index.html   # 화면 구조 · 광고주 모집 슬롯 · 참여 가이드
+index.html   # 화면 구조 · 이벤트 목록(정적 프리렌더) · 칼럼 미리보기 · 참여 가이드 · 광고주 모집 슬롯
 about.html   # 소개 · 이벤트 검수 기준 · 광고·제휴 안내
 privacy.html # 개인정보처리방침 (쿠키 · Google AdSense)
 contact.html # 광고·제보 문의
@@ -29,7 +29,7 @@ og.png       # SNS 공유 미리보기 이미지
 
 ## 광고
 
-- `AD SLOT 1`(이벤트 목록 바로 아래 대표 자리) · `AD SLOT 2`(목록 아래 두 번째 자리) — 인스타그램 DM `@kkaeal.news`(https://www.instagram.com/kkaeal.news/)로 문의.
+- `AD SLOT 1`(페이지 하단 대표 자리) · `AD SLOT 2`(페이지 하단 두 번째 자리) — 인스타그램 DM `@kkaeal.news`(https://www.instagram.com/kkaeal.news/)로 문의.
 - 애드센스: `index.html`의 `<!-- AdSense Slot: … -->` 자리에 승인 후 광고 단위 코드를 넣으면 됩니다. 넣기 전에는 화면에서 접혀 보이지 않습니다.
 
 ## 데이터
