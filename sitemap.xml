@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://kkaeal.xyz/columns/</loc>
-    <lastmod>2026-12-20</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -249,6 +249,12 @@
   <url>
     <loc>https://kkaeal.xyz/columns/year-end-week-9-events-377/</loc>
     <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kkaeal.xyz/columns/kncap-ev3-baemin-50/</loc>
+    <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
