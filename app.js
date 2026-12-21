@@ -425,7 +425,8 @@
     const inc = counted !== day;
 
     const ctrl = typeof AbortController === 'function' ? new AbortController() : null;
-    const timer = ctrl ? setTimeout(() => ctrl.abort(), 6000) : null;
+    // 카운터(abacus)가 느릴 때 4~8초 걸리는 경우가 있어 15초까지 기다린다 (2026-12-21).
+    const timer = ctrl ? setTimeout(() => ctrl.abort(), 15000) : null;
 
     fetch(`${API}/${inc ? 'hit' : 'get'}/${NS}/d-${day}`, {
       cache: 'no-store',
