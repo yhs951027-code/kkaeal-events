@@ -32,7 +32,7 @@
   </url>
   <url>
     <loc>https://kkaeal.xyz/columns/</loc>
-    <lastmod>2026-12-23</lastmod>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>daily</changefreq>
     <priority>0.9</priority>
   </url>
@@ -327,6 +327,12 @@
   <url>
     <loc>https://kkaeal.xyz/columns/year-end-final-week-8-events-175/</loc>
     <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://kkaeal.xyz/columns/korail-best-service-vote-500/</loc>
+    <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
     <priority>0.8</priority>
   </url>
