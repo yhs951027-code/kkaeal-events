@@ -22,7 +22,7 @@
   const sortEl = $('#sort');
   const chipsEl = $('#chips');
 
-  const TYPE_LABEL = { quiz: '퀴즈·설문', sns: 'SNS·댓글', contest: '공모', trial: '체험단' };
+  const TYPE_LABEL = { quiz: '퀴즈·설문', sns: 'SNS·댓글', contest: '공모', trial: '체험단', coupon: '쿠폰·혜택' };
 
   const state = { filter: 'all', q: '', sort: 'deadline', shown: PAGE };
 
@@ -52,13 +52,15 @@
     return String(s || '').toLowerCase().replace(/\s+/g, '').replace(/[()[\]{}·・,.]/g, '');
   }
 
-  function ddayText(n) {
+  function ddayText(n, ev) {
+    if (ev && ev.ongoing) return '상시';
     if (n < 0) return '마감';
     if (n === 0) return 'D-DAY';
     return 'D-' + n;
   }
 
-  function ddayClass(n) {
+  function ddayClass(n, ev) {
+    if (ev && ev.ongoing) return '';
     if (n < 0) return 'd-closed';
     if (n === 0) return 'd-today';
     if (n <= 3) return 'd-soon';
@@ -88,6 +90,7 @@
       case 'sns': return domestic && ev.type === 'sns';
       case 'quiz': return domestic && ev.type === 'quiz';
       case 'contest': return domestic && (ev.type === 'contest' || ev.type === 'trial');
+      case 'coupon': return domestic && ev.type === 'coupon';
       default: return true;
     }
   }
@@ -152,7 +155,7 @@
         <div class="card-top">
           <span class="org">${esc(ev.org)}</span>
           ${glBadge}
-          <span class="dday ${ddayClass(n)}">${ddayText(n)}</span>
+          <span class="dday ${ddayClass(n, ev)}">${ddayText(n, ev)}</span>
         </div>
         <h3 class="card-title">${esc(ev.title)}</h3>
         <p class="reward"><span class="ico" aria-hidden="true">${isGlobal ? '🎟️' : '🎁'}</span><span>${esc(ev.reward)}</span></p>
@@ -182,7 +185,7 @@
 
     const filterName = {
       all: '전체 이벤트', today: '오늘 마감', nologin: '로그인 없이 참여',
-      sns: 'SNS·댓글', quiz: '퀴즈·설문', contest: '공모·체험단',
+      sns: 'SNS·댓글', quiz: '퀴즈·설문', contest: '공모·체험단', coupon: '쿠폰·혜택',
       global: '글로벌 디지털 경품',
     }[state.filter];
 
@@ -203,6 +206,7 @@
       ['sns', (ev) => ev.scope !== 'global' && ev.type === 'sns'],
       ['quiz', (ev) => ev.scope !== 'global' && ev.type === 'quiz'],
       ['contest', (ev) => ev.scope !== 'global' && (ev.type === 'contest' || ev.type === 'trial')],
+      ['coupon', (ev) => ev.scope !== 'global' && ev.type === 'coupon'],
       ['global', (ev) => ev.scope === 'global'],
     ];
     const counts = {};
@@ -241,7 +245,7 @@
         <a href="${esc(ev.url)}" target="_blank" rel="noopener noreferrer">
           <span class="p-org">${esc(ev.org)}</span>
           <span class="p-title">${esc(ev.title)}</span>
-          <span class="p-dday">${ddayText(n)}</span>
+          <span class="p-dday">${ddayText(n, ev)}</span>
         </a>
       </li>`).join('');
   }
@@ -478,7 +482,7 @@
     initInviteCopy();
     initVisitorCount();
     const fromHash = location.hash.replace('#', '');
-    if (['today', 'nologin', 'sns', 'quiz', 'contest', 'global'].includes(fromHash)) {
+    if (['today', 'nologin', 'sns', 'quiz', 'contest', 'coupon', 'global'].includes(fromHash)) {
       setFilter(fromHash, { hash: false });
     } else {
       setFilter('all', { hash: false });

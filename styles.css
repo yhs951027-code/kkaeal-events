@@ -31,6 +31,8 @@
   --contest-ink: #8f5600;
   --trial-bg: #e6f6f6;
   --trial-ink: #0a686d;
+  --coupon-bg: #ffe9f1;
+  --coupon-ink: #a21a52;
   --gl-bg: #e6f3fb;
   --gl-ink: #0b5b83;
 
@@ -71,6 +73,8 @@
     --contest-ink: #f5c477;
     --trial-bg: #102e2f;
     --trial-ink: #7fd9de;
+    --coupon-bg: #3a1827;
+    --coupon-ink: #ff9fc4;
     --gl-bg: #0d2a39;
     --gl-ink: #8bd2ef;
 
@@ -827,6 +831,8 @@ html.is-clean-bar-off .clean-bar { display: none; }
 .tag.t-sns { background: var(--sns-bg); color: var(--sns-ink); }
 .tag.t-contest { background: var(--contest-bg); color: var(--contest-ink); }
 .tag.t-trial { background: var(--trial-bg); color: var(--trial-ink); }
+.tag.t-coupon { background: var(--coupon-bg); color: var(--coupon-ink); }
+.tag.t-survey { background: var(--quiz-bg); color: var(--quiz-ink); }
 
 /* ---------- 글로벌(해외 디지털 경품) 카드 ---------- */
 .card.is-global {
