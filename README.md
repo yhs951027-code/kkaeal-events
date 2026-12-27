@@ -42,7 +42,7 @@ event_portal/
 
 | 구분 | 내용 |
 |---|---|
-| 헤더 | 브랜드 · `@kkaeal.news` 인스타 연결 · 광고/제보 링크 |
+| 헤더 | 브랜드 · `@kkaeal.news` 틱톡 연결 · 광고/제보 링크 |
 | 히어로 | 통계(전체 / 오늘 마감 / 로그인 없이 / 이번 주 마감) + 오늘 방문 횟수 배지 + 오늘 마감 3건 미리보기 |
 | 광고 슬롯 | 상단 안내 바(참여 가이드 칼럼·공식 출처) + 페이지 하단 `[AD SLOT 1]` 광고주님 모십니다 + `[AD SLOT 2]` 뮤즈 초대코드(46Z1LL) |
 | 필터 | 전체 · 오늘 마감 · 로그인 없이 · SNS·댓글 · 퀴즈·설문 · 공모·체험단 · 쿠폰·혜택 · 🌐 글로벌 (개수 실시간 표시) |
@@ -69,13 +69,13 @@ D-day는 **방문자 기준 오늘 날짜로 매번 계산**되므로, 마감이
 ## 광고주 모집 슬롯 & 애드센스
 
 **광고 자리**
-- `AD SLOT 1` (`.ad-feature`, `#ad-inquiry`) — 「광고주님 모십니다」, 칼럼·참여 가이드 아래 페이지 하단 대표 자리. 인스타 DM 문의 버튼 1개.
+- `AD SLOT 1` (`.ad-feature`, `#ad-inquiry`) — 「광고주님 모십니다」, 칼럼·참여 가이드 아래 페이지 하단 대표 자리. 틱톡 문의 버튼 1개.
 - `AD SLOT 2` (`.ad-slot.ad-muse`, `#ad-muse`) — 운영자 메타 뮤즈(Muse) 초대코드 「46Z1LL」 홍보 카드, 페이지 하단 두 번째 자리.
   - 코드 버튼(`#museCode`, `data-copy="46Z1LL"`) 클릭 → 클립보드 복사 + 「복사됨!」·토스트 피드백 (`app.js`의 `initInviteCopy`).
   - 가입 링크 `https://muse.ai/join`(새 탭, `rel="noopener noreferrer"`), 48시간 내 입력 안내, `AD ·` 제휴 고지 포함.
 - 헤더 아래 **상단 안내 바**(`#noticeBar`)는 매일 갱신되는 참여 가이드 칼럼과 공식 출처 검증 안내를 띄운다(닫기 버튼 있음, 새로고침하면 다시 나옴). 만료된 자체 이벤트 공지는 넣지 않는다.
 - **홈 섹션 순서(2026-12-21)**: 히어로 → 필터 → 이벤트 목록(`#list`, `#grid`에 상위 12건 정적 프리렌더) → 칼럼·가이드(`#columns`) → 참여 가이드(`#guide`) → 안내 → 광고 슬롯(`#ad`). `build_data.py`가 매 빌드마다 `<!-- grid:start -->`~`<!-- grid:end -->` 사이에 정적 카드와 초기 카운트를 채운다.
-- 문의 채널: 인스타그램 DM `@kkaeal.news` (https://www.instagram.com/kkaeal.news/) · 사이트 https://kkaeal.xyz/ — 사이트에는 개인 이메일을 노출하지 않는다.
+- 문의 채널: 틱톡 메시지 `@kkaeal.news` (https://www.tiktok.com/@kkaeal.news) · 사이트 https://kkaeal.xyz/ — 사이트에는 개인 이메일을 노출하지 않는다.
 
 **애드센스 슬롯 붙이는 법**
 1. `index.html`에서 `<!-- AdSense Slot: list-bottom -->` / `article-mid` 주석을 찾는다.
