@@ -164,7 +164,7 @@ python3 _build/build_columns.py --check-only                       # 개인정�
   reward: "커피 쿠폰 400명",         // 경품
   deadline: "2026-12-13",           // 마감 (YYYY-MM-DD). 상시 이벤트는 2099-12-31 + ongoing:true (카드에 '상시' 표시)
   announce: "12/23 발표",            // 발표일 (없으면 "")
-  type: "quiz",                     // quiz | survey | sns | contest | trial | coupon(쿠폰·혜택)
+  type: "quiz",                     // quiz(퀴즈·설문) | sns | contest | trial | coupon(쿠폰·혜택) — 'survey'는 빌드 때 quiz로 정규화
   login: "yes",                     // no | yes | check
   loginLabel: "네이버 로그인",
   method: "네이버폼",

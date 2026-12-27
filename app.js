@@ -22,7 +22,11 @@
   const sortEl = $('#sort');
   const chipsEl = $('#chips');
 
-  const TYPE_LABEL = { quiz: '퀴즈·설문', sns: 'SNS·댓글', contest: '공모', trial: '체험단', coupon: '쿠폰·혜택' };
+  // 'survey'는 예전 extra_events.json 표기 — '퀴즈·설문'(quiz)으로 합쳐 보여준다 (2026-12-27)
+  const TYPE_LABEL = { quiz: '퀴즈·설문', survey: '퀴즈·설문', sns: 'SNS·댓글', contest: '공모', trial: '체험단', coupon: '쿠폰·혜택' };
+  for (const ev of DATA.events) {
+    if (ev.type === 'survey') ev.type = 'quiz';
+  }
 
   const state = { filter: 'all', q: '', sort: 'deadline', shown: PAGE };
 
@@ -88,7 +92,7 @@
       case 'today': return n === 0;
       case 'nologin': return ev.login === 'no';
       case 'sns': return domestic && ev.type === 'sns';
-      case 'quiz': return domestic && ev.type === 'quiz';
+      case 'quiz': return domestic && (ev.type === 'quiz' || ev.type === 'survey');
       case 'contest': return domestic && (ev.type === 'contest' || ev.type === 'trial');
       case 'coupon': return domestic && ev.type === 'coupon';
       default: return true;
@@ -204,7 +208,7 @@
       ['today', (ev, n) => n === 0],
       ['nologin', (ev) => ev.login === 'no'],
       ['sns', (ev) => ev.scope !== 'global' && ev.type === 'sns'],
-      ['quiz', (ev) => ev.scope !== 'global' && ev.type === 'quiz'],
+      ['quiz', (ev) => ev.scope !== 'global' && (ev.type === 'quiz' || ev.type === 'survey')],
       ['contest', (ev) => ev.scope !== 'global' && (ev.type === 'contest' || ev.type === 'trial')],
       ['coupon', (ev) => ev.scope !== 'global' && ev.type === 'coupon'],
       ['global', (ev) => ev.scope === 'global'],
