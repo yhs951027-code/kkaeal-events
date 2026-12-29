@@ -103,10 +103,10 @@
       </div>
 
       <dl class="hero-stats" id="heroStats">
-        <div class="stat"><dt>전체</dt><dd data-stat="all">240<small>개</small></dd></div>
-        <div class="stat"><dt>오늘 마감</dt><dd data-stat="today">18<small>개</small></dd></div>
-        <div class="stat"><dt>로그인 없이</dt><dd data-stat="nologin">98<small>개</small></dd></div>
-        <div class="stat"><dt>이번 주 마감</dt><dd data-stat="week">174<small>개</small></dd></div>
+        <div class="stat"><dt>전체</dt><dd data-stat="all">232<small>개</small></dd></div>
+        <div class="stat"><dt>오늘 마감</dt><dd data-stat="today">10<small>개</small></dd></div>
+        <div class="stat"><dt>로그인 없이</dt><dd data-stat="nologin">101<small>개</small></dd></div>
+        <div class="stat"><dt>이번 주 마감</dt><dd data-stat="week">167<small>개</small></dd></div>
       </dl>
 
       <!-- 오늘 방문 횟수: 실제 카운터 API 값이 올 때만 보입니다(실패 시 숨김) -->
@@ -147,11 +147,11 @@
       </div>
 
       <div class="chips" id="chips" role="group" aria-label="카테고리 필터">
-        <button class="chip is-active" data-filter="all" type="button">전체 <b>240</b></button>
-        <button class="chip" data-filter="today" type="button">오늘 마감 <b>18</b></button>
-        <button class="chip" data-filter="nologin" type="button">로그인 없이 <b>98</b></button>
-        <button class="chip" data-filter="sns" type="button">SNS·댓글 <b>32</b></button>
-        <button class="chip" data-filter="quiz" type="button">퀴즈·설문 <b>129</b></button>
+        <button class="chip is-active" data-filter="all" type="button">전체 <b>232</b></button>
+        <button class="chip" data-filter="today" type="button">오늘 마감 <b>10</b></button>
+        <button class="chip" data-filter="nologin" type="button">로그인 없이 <b>101</b></button>
+        <button class="chip" data-filter="sns" type="button">SNS·댓글 <b>27</b></button>
+        <button class="chip" data-filter="quiz" type="button">퀴즈·설문 <b>126</b></button>
         <button class="chip" data-filter="contest" type="button">공모·체험단 <b>39</b></button>
         <button class="chip" data-filter="coupon" type="button">쿠폰·혜택 <b>33</b></button>
         <button class="chip chip-global" data-filter="global" type="button">🌐 글로벌 <b>7</b></button>
@@ -163,22 +163,62 @@
   <section class="list-wrap" id="list">
     <div class="wrap">
       <div class="list-head">
-        <p class="result" id="result" aria-live="polite"><b>240</b>개 전체 이벤트</p>
-        <p class="updated" id="updated">2026.12.28 기준</p>
+        <p class="result" id="result" aria-live="polite"><b>232</b>개 전체 이벤트</p>
+        <p class="updated" id="updated">2026.12.29 기준</p>
       </div>
 
       <!-- 정적 미리보기: build_data.py가 매 빌드마다 상위 12건으로 갱신 (크롤러·초기 렌더용, app.js가 로드되면 필터 결과로 교체) -->
       <div class="grid" id="grid">
         <!-- grid:start -->
-        <a class="card is-today" href="https://www.instagram.com/p/DgZg5DAkrpZ/" target="_blank" rel="noopener noreferrer"
-           aria-label="12월 게시물에 친구 태그하고 도미노피자 받자 — 경상남도 원문 열기">
+        <a class="card is-today" href="https://linkareer.com/activity/368502" target="_blank" rel="noopener noreferrer"
+           aria-label="&#39;스타트업에 날개를!&#39; 대국민 AI 영상 공모전 — 한국벤처투자 원문 열기">
           <div class="card-top">
-            <span class="org">경상남도</span>
+            <span class="org">한국벤처투자</span>
             
             <span class="dday d-today">D-DAY</span>
           </div>
-          <h3 class="card-title">12월 게시물에 친구 태그하고 도미노피자 받자</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>도미노피자 필라델피아 치즈 스테이크 오리지널 M+콜라 125L (1명) · 메가MGC커피 HOT 고구마라떼 (10명)</span></p>
+          <h3 class="card-title">&#39;스타트업에 날개를!&#39; 대국민 AI 영상 공모전</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>총 500만원</span></p>
+          
+          <div class="tags">
+            <span class="tag t-contest">공모</span>
+            <span class="tag t-no">구글폼 접수</span>
+            <span class="tag">약 15분</span>
+          </div>
+          <div class="card-foot">
+            <span class="announce">발표일 미정</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card is-today" href="https://form.naver.com/response/4uyajkjGD3r" target="_blank" rel="noopener noreferrer"
+           aria-label="1분이면 끝! 씨울프에게 바란다 — 씨울프(시울프마린) 원문 열기">
+          <div class="card-top">
+            <span class="org">씨울프(시울프마린)</span>
+            
+            <span class="dday d-today">D-DAY</span>
+          </div>
+          <h3 class="card-title">1분이면 끝! 씨울프에게 바란다</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>편의점 상품권 3,000원권 (30명 추첨) · 팽창식 구명조끼 HS-CP03 (베스트 의견 2명)</span></p>
+          
+          <div class="tags">
+            <span class="tag t-quiz">퀴즈·설문</span>
+            <span class="tag t-no">로그인 없이</span>
+            <span class="tag">약 1분</span>
+          </div>
+          <div class="card-foot">
+            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 12/30</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card is-today" href="https://www.instagram.com/p/DhO0plTpw0v" target="_blank" rel="noopener noreferrer"
+           aria-label="2026 지식재산처 콘텐츠 베스트 어워즈 댓글 이벤트 — 지식재산처 원문 열기">
+          <div class="card-top">
+            <span class="org">지식재산처</span>
+            
+            <span class="dday d-today">D-DAY</span>
+          </div>
+          <h3 class="card-title">2026 지식재산처 콘텐츠 베스트 어워즈 댓글 이벤트</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>투썸플레이스 1만원권 × 25명</span></p>
           
           <div class="tags">
             <span class="tag t-sns">SNS·댓글</span>
@@ -186,19 +226,99 @@
             <span class="tag">약 3분</span>
           </div>
           <div class="card-foot">
+            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>12/31 발표</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card is-today" href="https://docs.google.com/forms/d/e/1FAIpQLSccPDL1PzMDJzkNRHQfZ01r7cyCkC8oDC97LMxNY1AkNpKQVA/viewform" target="_blank" rel="noopener noreferrer"
+           aria-label="2026년 알기 쉬운 입법예고 만족도 조사 — 법제처 원문 열기">
+          <div class="card-top">
+            <span class="org">법제처</span>
+            
+            <span class="dday d-today">D-DAY</span>
+          </div>
+          <h3 class="card-title">2026년 알기 쉬운 입법예고 만족도 조사</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>커피 기프티콘 (10명 추첨)</span></p>
+          
+          <div class="tags">
+            <span class="tag t-quiz">퀴즈·설문</span>
+            <span class="tag t-no">로그인 없이</span>
+            <span class="tag">약 3분</span>
+          </div>
+          <div class="card-foot">
             <span class="announce">발표일 미정</span>
             <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="card is-today" href="https://blog.naver.com/wonju_city/224506793048" target="_blank" rel="noopener noreferrer"
-           aria-label="1인 가구 생활실태 설문하고 기프티콘 받자 — 원주시 원문 열기">
+        <a class="card is-today" href="https://docs.google.com/forms/d/e/1FAIpQLSdtogpS8OlCVRXD0tSkSKhraArBs2tgusnXUhfwzDNZXR9e_Q/viewform" target="_blank" rel="noopener noreferrer"
+           aria-label="건설근로자공제회와 함께하는 겨울철 낱말 퀴즈이벤트 — 건설근로자공제회 원문 열기">
           <div class="card-top">
-            <span class="org">원주시</span>
+            <span class="org">건설근로자공제회</span>
             
             <span class="dday d-today">D-DAY</span>
           </div>
-          <h3 class="card-title">1인 가구 생활실태 설문하고 기프티콘 받자</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>기프티콘 (명수 미정)</span></p>
+          <h3 class="card-title">건설근로자공제회와 함께하는 겨울철 낱말 퀴즈이벤트</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>메가커피 상품권 (참여자 중 추첨·인원 미표기)</span></p>
+          
+          <div class="tags">
+            <span class="tag t-quiz">퀴즈·설문</span>
+            <span class="tag t-no">로그인 없이</span>
+            <span class="tag">약 3분</span>
+          </div>
+          <div class="card-foot">
+            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 12/30</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card is-today" href="https://form.naver.com/response/AfJ4VwFUBhq" target="_blank" rel="noopener noreferrer"
+           aria-label="국가해양환경 온라인 교육센터 이용만족도·교육과정 설문조사 — 해양환경공단 원문 열기">
+          <div class="card-top">
+            <span class="org">해양환경공단</span>
+            
+            <span class="dday d-today">D-DAY</span>
+          </div>
+          <h3 class="card-title">국가해양환경 온라인 교육센터 이용만족도·교육과정 설문조사</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>커피 쿠폰 (90명) · 케이크 쿠폰 (10명)</span></p>
+          
+          <div class="tags">
+            <span class="tag t-quiz">퀴즈·설문</span>
+            <span class="tag t-no">로그인 없이</span>
+            <span class="tag">약 6분</span>
+          </div>
+          <div class="card-foot">
+            <span class="announce">발표일 미정</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card is-today" href="https://council.jongno.go.kr/council/bbs/BBSMSTR_000000000523/view.do?applyCode=&amp;categoryId=&amp;delCode=&amp;dept=&amp;deptId=&amp;dong=&amp;edate=&amp;gubun=&amp;menuNo=400037&amp;nttId=247533" target="_blank" rel="noopener noreferrer"
+           aria-label="종로구의회 홍보캐릭터 공모전 (캐릭터 및 명칭) — 서울특별시 종로구의회 (의회사무국 홍보팀) 원문 열기">
+          <div class="card-top">
+            <span class="org">서울특별시 종로구의회 (의회사무국 홍보팀)</span>
+            
+            <span class="dday d-today">D-DAY</span>
+          </div>
+          <h3 class="card-title">종로구의회 홍보캐릭터 공모전 (캐릭터 및 명칭)</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>총 250만원·4명(팀): 대상 1명 150만원 · 최우수 1명 50만원 · 우수 2명 각 25만원 + 참가상 커피쿠폰(1만원 상당)</span></p>
+          
+          <div class="tags">
+            <span class="tag t-contest">공모</span>
+            <span class="tag t-no">로그인 없이</span>
+            <span class="tag">약 20분</span>
+          </div>
+          <div class="card-foot">
+            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>2027년 2월 중 발표</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card is-today" href="https://blog.naver.com/marketagency/224509633817" target="_blank" rel="noopener noreferrer"
+           aria-label="지식배움터 AI 강의 수료하고 스탠바이미 받자 — 소상공인시장진흥공단 원문 열기">
+          <div class="card-top">
+            <span class="org">소상공인시장진흥공단</span>
+            
+            <span class="dday d-today">D-DAY</span>
+          </div>
+          <h3 class="card-title">지식배움터 AI 강의 수료하고 스탠바이미 받자</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>LG 스탠바이미 2 (3명) · 풀리오 마사지기 (6명) · 치킨 모바일 쿠폰 (90명) · 커피 쿠폰 (2000명)</span></p>
           
           <div class="tags">
             <span class="tag t-quiz">퀴즈·설문</span>
@@ -210,115 +330,15 @@
             <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="card is-today" href="https://docs.google.com/forms/d/e/1FAIpQLSeZEkNvsSC-AUp7UPAo_0B0KoZo0xmlur5A40WGzwvPJ0XlSg/viewform" target="_blank" rel="noopener noreferrer"
-           aria-label="2026 경기문화재단 고객소통채널 이용자 만족도 조사 — 경기문화재단 원문 열기">
+        <a class="card is-today" href="https://www.instagram.com/p/DgcL38YE88a/" target="_blank" rel="noopener noreferrer"
+           aria-label="커피 받아야 할 웃긴 이유 댓글로 커피 타자 — 달쑤 원문 열기">
           <div class="card-top">
-            <span class="org">경기문화재단</span>
+            <span class="org">달쑤</span>
             
             <span class="dday d-today">D-DAY</span>
           </div>
-          <h3 class="card-title">2026 경기문화재단 고객소통채널 이용자 만족도 조사</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>GS25 모바일 상품권 2,000원권 (300명 추첨)</span></p>
-          
-          <div class="tags">
-            <span class="tag t-quiz">퀴즈·설문</span>
-            <span class="tag t-no">로그인 없이</span>
-            <span class="tag">약 6분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 12/31</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="https://forms.gle/XSigYBiSt4qH7t6a8" target="_blank" rel="noopener noreferrer"
-           aria-label="2026 생활체육포털 홈페이지 만족도조사 — 서울특별시(체육진흥과) 원문 열기">
-          <div class="card-top">
-            <span class="org">서울특별시(체육진흥과)</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">2026 생활체육포털 홈페이지 만족도조사</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>모바일 커피 쿠폰 × 50명</span></p>
-          
-          <div class="tags">
-            <span class="tag t-quiz">퀴즈·설문</span>
-            <span class="tag t-no">로그인 없이</span>
-            <span class="tag">약 2분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>12/28 발표</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="https://form.naver.com/response/FfwrcEo28VW" target="_blank" rel="noopener noreferrer"
-           aria-label="2026년 국립호남권생물자원관 SNS 이용 만족도 조사 — 국립호남권생물자원관 원문 열기">
-          <div class="card-top">
-            <span class="org">국립호남권생물자원관</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">2026년 국립호남권생물자원관 SNS 이용 만족도 조사</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>메가커피 HOT 아메리카노 (50명)</span></p>
-          
-          <div class="tags">
-            <span class="tag t-sns">SNS·댓글</span>
-            <span class="tag t-yes">인스타그램 계정</span>
-            <span class="tag">약 5분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 12/30</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="https://form.naver.com/response/21n108KCN4j" target="_blank" rel="noopener noreferrer"
-           aria-label="2026년 부천시를 빛낸 탄소중립 뉴스 시민투표 — 부천시 원문 열기">
-          <div class="card-top">
-            <span class="org">부천시</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">2026년 부천시를 빛낸 탄소중립 뉴스 시민투표</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>작은 에코백 (100명 추첨)</span></p>
-          
-          <div class="tags">
-            <span class="tag t-quiz">퀴즈·설문</span>
-            <span class="tag t-no">로그인 없이</span>
-            <span class="tag">약 3분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce">발표일 미정</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="https://www.thinkcontest.com/thinkgood/user/contest/view.do?contest_pk=113151" target="_blank" rel="noopener noreferrer"
-           aria-label="2027 국가유산 재난안전 공모전 — 국가유산청 원문 열기">
-          <div class="card-top">
-            <span class="org">국가유산청</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">2027 국가유산 재난안전 공모전</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>총 1,000만원(동영상·포스터 부문)</span></p>
-          
-          <div class="tags">
-            <span class="tag t-contest">공모</span>
-            <span class="tag t-yes">공모전 홈페이지</span>
-            <span class="tag">약 20분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 02/03</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="https://www.instagram.com/p/Df9DyRwktBY/" target="_blank" rel="noopener noreferrer"
-           aria-label="경상일보 팔로우하고 나에게 응원 남겨 경품 받자 — 경상일보 원문 열기">
-          <div class="card-top">
-            <span class="org">경상일보</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">경상일보 팔로우하고 나에게 응원 남겨 경품 받자</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>컴포즈커피 아메리카노 (60명) · 투썸플레이스 스초생 케이크 (20명) · 올리브영 모바일 상품권 1만원권 (20명) · 굽네치킨 기프티콘 (10명) · 농협 상품권 3만원권 (10명) · 삼성 무빙스타일 M5 (2명)</span></p>
+          <h3 class="card-title">커피 받아야 할 웃긴 이유 댓글로 커피 타자</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>커피 교환권 (15명)</span></p>
           
           <div class="tags">
             <span class="tag t-sns">SNS·댓글</span>
@@ -330,83 +350,63 @@
             <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="card is-today" href="https://www.ebs.co.kr/customer/service/event/progressionofevent/1354589277556" target="_blank" rel="noopener noreferrer"
-           aria-label="고객만족도 설문조사 참여하고 네이버페이 받자 — EBS 원문 열기">
+        <a class="card is-today" href="https://form.naver.com/response/EvI2yz9ZKV7" target="_blank" rel="noopener noreferrer"
+           aria-label="코로나 피해 소상공인 특별채무조정 프로그램 정식 명칭 공모 — 한국자산관리공사(캠코) 원문 열기">
           <div class="card-top">
-            <span class="org">EBS</span>
+            <span class="org">한국자산관리공사(캠코)</span>
             
             <span class="dday d-today">D-DAY</span>
           </div>
-          <h3 class="card-title">고객만족도 설문조사 참여하고 네이버페이 받자</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>네이버페이 5천원권 (400명)</span></p>
-          
-          <div class="tags">
-            <span class="tag t-quiz">퀴즈·설문</span>
-            <span class="tag t-check">누리집 참여</span>
-            <span class="tag">약 2분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce">발표일 미정</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="https://linkareer.com/activity/369897" target="_blank" rel="noopener noreferrer"
-           aria-label="곤충요리 숏폼 공모전 — 원광대학교 앵커사업단 원문 열기">
-          <div class="card-top">
-            <span class="org">원광대학교 앵커사업단</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">곤충요리 숏폼 공모전</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>총 170만원(1등 100만원)</span></p>
+          <h3 class="card-title">코로나 피해 소상공인 특별채무조정 프로그램 정식 명칭 공모</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>최우수 200만원(1명) · 우수 20만원(3명) · 커피쿠폰 100명</span></p>
           
           <div class="tags">
             <span class="tag t-contest">공모</span>
-            <span class="tag t-no">누리집 접수</span>
-            <span class="tag">약 15분</span>
+            <span class="tag t-yes">네이버 로그인</span>
+            <span class="tag">약 10분</span>
+          </div>
+          <div class="card-foot">
+            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>1/20 발표</span>
+            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
+          </div>
+        </a>
+        <a class="card" href="https://form.naver.com/response/6Fgizf0uFa7" target="_blank" rel="noopener noreferrer"
+           aria-label="&#39;모두의AI 칭찬왕&#39; 신청 — 모두의 AI 활용 사례 공모 — 과학기술정보통신부·정보통신산업진흥원(NIPA) 원문 열기">
+          <div class="card-top">
+            <span class="org">과학기술정보통신부·정보통신산업진흥원(NIPA)</span>
+            
+            <span class="dday d-soon">D-1</span>
+          </div>
+          <h3 class="card-title">&#39;모두의AI 칭찬왕&#39; 신청 — 모두의 AI 활용 사례 공모</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>상품권 3만원 (150건 선정)</span></p>
+          
+          <div class="tags">
+            <span class="tag t-contest">공모</span>
+            <span class="tag t-no">로그인 없이</span>
+            <span class="tag">약 5분</span>
           </div>
           <div class="card-foot">
             <span class="announce">발표일 미정</span>
             <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
-        <a class="card is-today" href="https://blog.naver.com/doowontechuniv/224521937142" target="_blank" rel="noopener noreferrer"
-           aria-label="두원공대 능력고사 이벤트 — 두원공과대학교 원문 열기">
+        <a class="card" href="https://www.bucheon.go.kr/site/program/gosi/view?ancmt_mgt_no=108811&amp;menuid=148002003001" target="_blank" rel="noopener noreferrer"
+           aria-label="(가칭)소사도서관 명칭 공모 — 부천시 (별빛마루도서관) 원문 열기">
           <div class="card-top">
-            <span class="org">두원공과대학교</span>
+            <span class="org">부천시 (별빛마루도서관)</span>
             
-            <span class="dday d-today">D-DAY</span>
+            <span class="dday d-soon">D-1</span>
           </div>
-          <h3 class="card-title">두원공대 능력고사 이벤트</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>편의점 모바일 교환권 1만원권 (11명 추첨)</span></p>
+          <h3 class="card-title">(가칭)소사도서관 명칭 공모</h3>
+          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>최종 후보 제안자 4명에게 소정의 기념품 (위비티 정리 기준 / 부천시 공고 원문 첨부 공고문의 세부 시상 미확인)</span></p>
           
           <div class="tags">
-            <span class="tag t-quiz">퀴즈·설문</span>
-            <span class="tag t-yes">인스타그램 계정</span>
+            <span class="tag t-contest">공모</span>
+            <span class="tag t-no">로그인 없이</span>
             <span class="tag">약 3분</span>
           </div>
           <div class="card-foot">
-            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 12/29</span>
-            <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
-          </div>
-        </a>
-        <a class="card is-today" href="http://sabo.samchully.co.kr/202612/event.php" target="_blank" rel="noopener noreferrer"
-           aria-label="삼천리 온라인 사보 퀴즈 풀고 커피받자 — 삼천리 원문 열기">
-          <div class="card-top">
-            <span class="org">삼천리</span>
-            
-            <span class="dday d-today">D-DAY</span>
-          </div>
-          <h3 class="card-title">삼천리 온라인 사보 퀴즈 풀고 커피받자</h3>
-          <p class="reward"><span class="ico" aria-hidden="true">🎁</span><span>메기커피 기프티콘 (20명)</span></p>
-          
-          <div class="tags">
-            <span class="tag t-quiz">퀴즈·설문</span>
-            <span class="tag t-check">누리집 참여</span>
-            <span class="tag">약 2분</span>
-          </div>
-          <div class="card-foot">
-            <span class="announce">발표일 미정</span>
+            <span class="announce"><svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M5 1v1.2h6V1h1.5v1.2H14a1 1 0 0 1 1 1V14a1 1 0 0 1-1 1H2a1 1 0 0 1-1-1V3.2a1 1 0 0 1 1-1h1.5V1H5Zm8 5.3H3V13h10V6.3Z"/></svg>발표 01/22</span>
             <span class="go">원문 보기 <span aria-hidden="true">↗</span></span>
           </div>
         </a>
@@ -673,7 +673,7 @@
       <p>본 페이지는 정보 제공용이며, 각 이벤트의 응모 조건·경품·일정은 주최 기관의 공지가 우선합니다.</p>
       <p>로그인 필요 여부와 소요 시간은 참고용입니다. 개인정보는 각 주최 측 폼에서만 수집됩니다.</p>
       <p>광고·제휴로 게재되는 내용에는 AD 표기를 붙입니다. 광고비를 받은 이벤트는 ‘광고’ 또는 ‘AD’로 구분해 표시합니다.</p>
-      <p class="copyright">© 2026 깨알뉴스 · 문의 <a href="https://www.tiktok.com/@kkaeal.news" target="_blank" rel="noopener noreferrer">@kkaeal.news</a> · 데이터 기준 <span id="footDate">2026.12.28</span></p>
+      <p class="copyright">© 2026 깨알뉴스 · 문의 <a href="https://www.tiktok.com/@kkaeal.news" target="_blank" rel="noopener noreferrer">@kkaeal.news</a> · 데이터 기준 <span id="footDate">2026.12.29</span></p>
     </div>
   </div>
 </footer>
